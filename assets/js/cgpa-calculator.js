@@ -17,6 +17,10 @@
   var PRESETS = {
     cbse:   { label: "CBSE / CISCE (India, 10-point)", scale: 10, formula: "Percentage = CGPA × 9.5",
               fwd: function (c) { return c * 9.5; }, rev: function (p) { return p / 9.5; } },
+    scale4: { label: "USA & Canada — 4.0 GPA scale", scale: 4, formula: "Percentage = GPA × 25",
+              fwd: function (c) { return c * 25; }, rev: function (p) { return p / 25; } },
+    au:     { label: "Australia — 7.0 GPA scale", scale: 7, formula: "Percentage = (GPA ÷ 7) × 100",
+              fwd: function (c) { return c / 7 * 100; }, rev: function (p) { return p / 100 * 7; } },
     vtu:    { label: "VTU — Visvesvaraya Technological University", scale: 10, formula: "Percentage = (CGPA − 0.75) × 10",
               fwd: function (c) { return (c - 0.75) * 10; }, rev: function (p) { return p / 10 + 0.75; } },
     anna:   { label: "Anna University", scale: 10, formula: "Percentage = CGPA × 10",
@@ -31,8 +35,6 @@
               fwd: function (c) { return 7.1 * c + 11; }, rev: function (p) { return (p - 11) / 7.1; } },
     hec:    { label: "HEC Pakistan (4.00 scale — band table)", scale: 4, bands: true,
               formula: "HEC band table (a CGPA band maps to a percentage range)" },
-    scale4: { label: "Generic 4.0 scale (linear)", scale: 4, formula: "Percentage = CGPA ÷ 4 × 100",
-              fwd: function (c) { return c * 25; }, rev: function (p) { return p / 25; } },
     custom: { label: "Custom multiplier", scale: 10, custom: true,
               formula: "Percentage = (CGPA − subtract) × multiplier" }
   };
@@ -99,6 +101,7 @@
   function fmt(n, dp) {
     return String(Math.round(n * Math.pow(10, dp)) / Math.pow(10, dp));
   }
+  function shortLabel(P) { return P.label.replace(/ scale$/, ""); }
   function setMode(m) {
     mode = m;
     fwdBtn.classList.toggle("on", m === "fwd");
@@ -137,7 +140,7 @@
           " sits in the " + fmt(r.lo, 0) + "–" + fmt(r.hi, 0) + "% band (midpoint " + fmt(r.mid, 1) + "%). " + P.formula + ".";
       } else {
         bigEl.textContent = fmt(r.value, 2) + "%";
-        noteEl.textContent = P.formula + "  →  " + fmt(v, 2) + " CGPA = " + fmt(r.value, 2) + "% on the " + P.label + " scale.";
+        noteEl.textContent = P.formula + "  →  " + fmt(v, 2) + " CGPA = " + fmt(r.value, 2) + "% on the " + shortLabel(P) + " scale.";
       }
     } else {
       if (r.band) {
@@ -146,7 +149,7 @@
           fmt(r.lo, 2) + "–" + fmt(r.hi, 2) + ". " + P.formula + ".";
       } else {
         bigEl.textContent = fmt(r.value, 2);
-        noteEl.textContent = P.formula + "  →  " + fmt(v, 2) + "% = a CGPA of " + fmt(r.value, 2) + " on the " + P.label + " scale.";
+        noteEl.textContent = P.formula + "  →  " + fmt(v, 2) + "% = a CGPA of " + fmt(r.value, 2) + " on the " + shortLabel(P) + " scale.";
       }
     }
   }
