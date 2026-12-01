@@ -2,7 +2,7 @@
 
 > ToolPixi is a free collection of online tools — image compressors, PDF tools, calculators and converters — that run 100% in your browser. Your files never leave your device: no uploads, no servers, no sign-ups.
 
-ToolPixi at https://toolpixi.com/ offers 140 free browser-based tools across 5 categories: image compression and conversion, PDF merge/split/compress, date and age calculators, countdowns, and everyday converters. No sign-up, no upload — processing happens on your device.
+ToolPixi at https://toolpixi.com/ offers 143 free browser-based tools across 5 categories: image compression and conversion, PDF merge/split/compress, date and age calculators, countdowns, and everyday converters. No sign-up, no upload — processing happens on your device.
 
 ## Key pages
 
@@ -18,7 +18,7 @@ ToolPixi at https://toolpixi.com/ offers 140 free browser-based tools across 5 c
 - PDF Tools: 21 tools — including JPG to PDF, Merge PDF, Split PDF, PDF to JPG, Compress PDF. Build, merge, split and shrink PDFs — right in your browser.
 - Date & Time Tools: 20 tools — including Age Calculator, Age on a Specific Date, Days Between Dates, Days Until Christmas, Christmas Countdown. Ages, countdowns and date differences, calculated instantly.
 - Text & Generator Tools: 19 tools — including Word Counter, QR Code Generator, Barcode Generator, Random Number Generator, Case Converter. Word counts, QR codes, thumbnails and random numbers.
-- Converters & Calculators: 43 tools — including Unit Converter, BMI Calculator, Percentage Calculator, Tip Calculator, Discount Calculator. Units, BMI, percentages and everyday money maths.
+- Converters & Calculators: 46 tools — including Unit Converter, BMI Calculator, Percentage Calculator, Tip Calculator, Discount Calculator. Units, BMI, percentages and everyday money maths.
 
 ## All tools
 
@@ -162,6 +162,9 @@ ToolPixi at https://toolpixi.com/ offers 140 free browser-based tools across 5 c
 - [Video to GIF](https://toolpixi.com/video-to-gif/): Turn the best seconds of a video into an animated GIF — trim, size and download in your browser.
 - [Photo Collage Maker](https://toolpixi.com/photo-collage-maker/): Arrange your photos into a clean grid collage and download it as PNG or JPG.
 - [Word to PDF](https://toolpixi.com/word-to-pdf/): Convert a Word (.docx) document into a PDF — layout, tables and images kept.
+- [CGPA to Percentage Calculator](https://toolpixi.com/cgpa-to-percentage-calculator/): Turn a CGPA into a percentage — and back — with CBSE, VTU, Anna, GTU, JNTU, Mumbai University, HEC and custom formulas.
+- [Minecraft Circle Generator](https://toolpixi.com/minecraft-circle-generator/): Draw a perfect block circle or ellipse of any size — block counts, row-by-row counts and a PNG to build from.
+- [PayPal Fee Calculator](https://toolpixi.com/paypal-fee-calculator/): See PayPal’s fee and what you actually receive on any payment — plus reverse mode: how much to charge to receive an exact amount.
 
 ## Privacy promise
 
