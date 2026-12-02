@@ -1041,7 +1041,7 @@ pre.out.show{display:block}
 .lang-btn .lang-code{display:none}
 .lang-chev{transition:transform .18s}
 .lang-menu[open ] .lang-chev{transform:rotate(180deg)}
-.lang-panel{position:absolute;top:calc(100% + 8px);right:0;min-width:196px;max-width:calc(100vw - 20px);
+.lang-panel{position:absolute;top:calc(100% + 8px);right:0;width:230px;max-width:calc(100vw - 24px);
   background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);
   padding:6px;z-index:90}
 .lang-item{display:flex;align-items:center;gap:9px;padding:8px 10px;border-radius:9px;
@@ -1064,3 +1064,89 @@ pre.out.show{display:block}
 [data-theme="dark"] .lang-panel{background:var(--card);box-shadow:0 24px 60px rgba(0,0,0,.55)}
 [data-theme="dark"] .lang-item:hover{background:#14333a}
 [data-theme="dark"] .lang-item.is-current{background:rgba(45,212,191,.15)}
+
+/* ---------- Mobile header fit (2026-12-02) ----------
+   Measured root cause of the phone "zoomed on load" bug: with the
+   language switcher added, the header row (logo 118.5 + Menu pill
+   102.6 + Toolbox 39.3 + theme 38 + switcher 85.9 + gaps/padding)
+   totalled 448px — 88px past a 360px viewport — so the browser shrank
+   the page to fit, and the fixed cookie banner (sized to the inflated
+   layout viewport) fell off the real screen. Below 640px the row is
+   slimmed deliberately: icon-only Menu (its aria-label still announces
+   "Open menu" / "Close menu"), a slightly smaller logo, tighter gaps
+   and paddings, and the Toolbox count becomes a corner badge so a
+   user WITH favourites gets exactly the same fit as one without.
+   Desktop and the 880–1500px collapse rules above are untouched. */
+@media (max-width:639px){
+  .site-header>.wrap{gap:8px;padding-left:12px;padding-right:12px}
+  .logo{font-size:18px;gap:6px}
+  .logo-mark,.logo-mark svg{width:28px;height:28px}
+  .menu-btn{padding:8px 10px}
+  .menu-btn .menu-btn-label{display:none}
+  .toolbox-btn{position:relative;padding:8px 9px}
+  .toolbox-btn .tb-count{position:absolute;top:-7px;right:-7px;box-shadow:0 0 0 2px #fff}
+  [data-theme="dark"] .toolbox-btn .tb-count{box-shadow:0 0 0 2px #0d1d21}
+  .theme-btn{width:36px;height:36px}
+  .lang-btn{padding:8px 9px;gap:5px}
+}
+
+/* ---------- Localized all-tools head row (2026-12-02) ----------
+   Second overflow found behind the Spanish "zoomed" load: in the
+   homepage All-Tools panels, a group head row (icon + title + count
+   pill + "View all") needs ~352px in Spanish — the pill
+   ("47 herramientas") and link are nowrap and unshrinkable — versus
+   268px available on a 360px phone, inflating the page to 398px.
+   English fits on one row and is left pixel-identical; non-English
+   locales wrap the head instead: on phones the title takes the first
+   row (wrapping inside it) and the count pill + View-all share the
+   second row. At wider widths wrap only triggers if a locale's row
+   genuinely does not fit, instead of spilling out of the panel. */
+html:not([lang="en"]) .at-head{flex-wrap:wrap}
+@media (max-width:639px){
+  html:not([lang="en"]) .at-title{flex:1 1 120px;min-width:0}
+}
+
+/* ---------- Desktop header fit (2026-12-02) ----------
+   Measured on the pre-fix build: the header row was already at
+   capacity before the language switcher added 90–122px to it, so at
+   laptop widths the row now spills past the wrap and, on tool pages
+   (1080px wrap), past the viewport itself — EN totals: 1111px of
+   content at a 1024px viewport (85px page overflow), 1403px at 1280
+   on tool pages (138px over); ES, whose nav labels run ~40% longer,
+   totals 1412px at 1024 (385px over). Every control stays; the row
+   is sized to its container instead: the full nav yields to the menu
+   button under 960px, nav links run tighter through the crowded
+   band, the two secondary links (Guides / About — still in the
+   footer) drop out only in the tightest band, the header search
+   narrows, and the header band itself gets a wider cap than the
+   content wrap from 1280 up. Non-English locales keep the menu
+   button until 1600, where a 1560px header cap finally gives their
+   longer nav room; their Toolbox stays star-only there. */
+@media (min-width:880px) and (max-width:959px){
+  .main-nav{display:none}
+  .menu-btn{display:inline-flex}
+}
+@media (min-width:880px) and (max-width:1279px){
+  .site-header>.wrap{gap:6px}
+  .main-nav>.nav-item>.nav-link,.main-nav>.nav-plain{padding:8px 6px;font-size:12.5px}
+}
+@media (min-width:880px) and (max-width:1099px){
+  .main-nav>.nav-plain{display:none}
+}
+@media (min-width:1280px){
+  .site-header>.wrap{max-width:1280px}
+  .main-nav>.nav-item>.nav-link,.main-nav>.nav-plain{padding:8px 7px;font-size:13px}
+  .head-search input{width:112px}
+}
+@media (min-width:1600px){
+  .site-header>.wrap{max-width:1440px}
+}
+@media (min-width:880px) and (max-width:1599px){
+  html:not([lang="en"]) .main-nav{display:none}
+  html:not([lang="en"]) .menu-btn{display:inline-flex}
+}
+@media (min-width:1600px){
+  html:not([lang="en"]) .site-header>.wrap{max-width:1560px}
+  html:not([lang="en"]) .main-nav>.nav-item>.nav-link,html:not([lang="en"]) .main-nav>.nav-plain{padding:8px 6px;font-size:12.5px}
+  html:not([lang="en"]) .toolbox-btn .tb-label{display:none}
+}
