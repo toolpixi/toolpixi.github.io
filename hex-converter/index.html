@@ -10,6 +10,9 @@
 <title>Hex Converter — Hex to Decimal, Text, Binary & RGB Colours</title>
 <meta name="description" content="Free online hex converter: hexadecimal to decimal, binary and plain text (hex-encoded ASCII), and hex colours to RGB with a live preview.">
 <link rel="canonical" href="https://toolpixi.com/hex-converter/">
+<link rel="alternate" hreflang="en" href="https://toolpixi.com/hex-converter/">
+<link rel="alternate" hreflang="es" href="https://toolpixi.com/es/hex-converter/">
+<link rel="alternate" hreflang="x-default" href="https://toolpixi.com/hex-converter/">
 <script>if(location.hostname.slice(-10)==="github.io"){location.replace("https://toolpixi.com"+location.pathname+location.search+location.hash);}</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ToolPixi">
@@ -361,7 +364,7 @@
 </div>
 <script>(function(){var b=document.getElementById("menu-btn"),p=document.getElementById("menu-panel"),s=document.getElementById("menu-scrim"),c=document.getElementById("menu-close");if(!b||!p)return;var lbl=b.querySelector(".menu-btn-label"),isOpen=false,timer=null;function open(){isOpen=true;if(timer){clearTimeout(timer);timer=null;}p.hidden=false;if(s)s.hidden=false;void p.offsetWidth;p.classList.add("open");if(s)s.classList.add("open");document.documentElement.style.overflow="hidden";b.setAttribute("aria-expanded","true");b.setAttribute("aria-label","Close menu");if(lbl)lbl.textContent="Close";}function close(){if(!isOpen)return;isOpen=false;p.classList.remove("open");if(s)s.classList.remove("open");document.documentElement.style.overflow="";b.setAttribute("aria-expanded","false");b.setAttribute("aria-label","Open menu");if(lbl)lbl.textContent="Menu";timer=setTimeout(function(){if(!isOpen){p.hidden=true;if(s)s.hidden=true;}timer=null;},300);}b.addEventListener("click",function(){if(isOpen)close();else open();});if(c)c.addEventListener("click",function(){close();b.focus();});if(s)s.addEventListener("click",close);p.addEventListener("click",function(e){if(e.target.closest("a"))close();});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&isOpen){close();b.focus();}});})();</script>
 <script>(function(){var root=document.documentElement;function cur(){return root.getAttribute("data-theme")==="dark"?"dark":"light";}function sync(){var d=cur()==="dark";document.querySelectorAll("[data-theme-toggle]").forEach(function(el){if(el.classList.contains("mp-theme")){el.setAttribute("aria-checked",d?"true":"false");el.classList.toggle("on",d);}else{el.setAttribute("aria-pressed",d?"true":"false");el.setAttribute("aria-label",d?"Switch to light mode":"Switch to dark mode");}});}function toggle(){var n=cur()==="dark"?"light":"dark";root.setAttribute("data-theme",n);try{localStorage.setItem("tp-theme",n);}catch(e){}sync();}document.querySelectorAll("[data-theme-toggle]").forEach(function(el){el.addEventListener("click",function(){toggle();});});sync();})();</script>
-</header>
+<span class="lang-switch"><a href="/hex-converter/" aria-current="true">English</a><a href="/es/hex-converter/">Español</a></span></header>
 <main class="wrap">
 <div class="fav-row"><button type="button" class="fav-toggle" data-fav="hex-converter" aria-pressed="false"><span class="fs-glyph" aria-hidden="true">☆</span><span class="fs-text">Save to my Toolbox</span></button></div><div class="page-head"><h1>Hex Converter</h1><p class="lede">Paste a hexadecimal number — get its decimal and binary forms. Paste a hex colour and get its RGB values with a live preview.</p></div><div class="tool-panel" id="hex-converter">
   <div class="field"><label>Hexadecimal number or colour <span class="hint">(0x and # prefixes are fine)</span></label>

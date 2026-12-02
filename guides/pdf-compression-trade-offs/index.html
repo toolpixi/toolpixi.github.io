@@ -10,6 +10,9 @@
 <title>PDF Compression Trade-offs: Smaller Files vs Clarity and Selectable Text | ToolPixi Guides</title>
 <meta name="description" content="What PDF compression actually changes — image resolution, clarity, print quality — what it must never change (selectable text, form fields, signatures)">
 <link rel="canonical" href="https://toolpixi.com/guides/pdf-compression-trade-offs/">
+<link rel="alternate" hreflang="en" href="https://toolpixi.com/guides/pdf-compression-trade-offs/">
+<link rel="alternate" hreflang="es" href="https://toolpixi.com/es/guides/pdf-compression-trade-offs/">
+<link rel="alternate" hreflang="x-default" href="https://toolpixi.com/guides/pdf-compression-trade-offs/">
 <script>if(location.hostname.slice(-10)==="github.io"){location.replace("https://toolpixi.com"+location.pathname+location.search+location.hash);}</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ToolPixi">
@@ -361,7 +364,7 @@
 </div>
 <script>(function(){var b=document.getElementById("menu-btn"),p=document.getElementById("menu-panel"),s=document.getElementById("menu-scrim"),c=document.getElementById("menu-close");if(!b||!p)return;var lbl=b.querySelector(".menu-btn-label"),isOpen=false,timer=null;function open(){isOpen=true;if(timer){clearTimeout(timer);timer=null;}p.hidden=false;if(s)s.hidden=false;void p.offsetWidth;p.classList.add("open");if(s)s.classList.add("open");document.documentElement.style.overflow="hidden";b.setAttribute("aria-expanded","true");b.setAttribute("aria-label","Close menu");if(lbl)lbl.textContent="Close";}function close(){if(!isOpen)return;isOpen=false;p.classList.remove("open");if(s)s.classList.remove("open");document.documentElement.style.overflow="";b.setAttribute("aria-expanded","false");b.setAttribute("aria-label","Open menu");if(lbl)lbl.textContent="Menu";timer=setTimeout(function(){if(!isOpen){p.hidden=true;if(s)s.hidden=true;}timer=null;},300);}b.addEventListener("click",function(){if(isOpen)close();else open();});if(c)c.addEventListener("click",function(){close();b.focus();});if(s)s.addEventListener("click",close);p.addEventListener("click",function(e){if(e.target.closest("a"))close();});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&isOpen){close();b.focus();}});})();</script>
 <script>(function(){var root=document.documentElement;function cur(){return root.getAttribute("data-theme")==="dark"?"dark":"light";}function sync(){var d=cur()==="dark";document.querySelectorAll("[data-theme-toggle]").forEach(function(el){if(el.classList.contains("mp-theme")){el.setAttribute("aria-checked",d?"true":"false");el.classList.toggle("on",d);}else{el.setAttribute("aria-pressed",d?"true":"false");el.setAttribute("aria-label",d?"Switch to light mode":"Switch to dark mode");}});}function toggle(){var n=cur()==="dark"?"light":"dark";root.setAttribute("data-theme",n);try{localStorage.setItem("tp-theme",n);}catch(e){}sync();}document.querySelectorAll("[data-theme-toggle]").forEach(function(el){el.addEventListener("click",function(){toggle();});});sync();})();</script>
-</header>
+<span class="lang-switch"><a href="/guides/pdf-compression-trade-offs/" aria-current="true">English</a><a href="/es/guides/pdf-compression-trade-offs/">Español</a></span></header>
 <main class="wrap">
 <div class="page-head"><h1>PDF Compression Trade-offs: Smaller Files vs Clarity and Selectable Text</h1><p class="lede">Compression is a bargain, not a spell. This guide itemises what you are trading, so the bargain is a good one.</p></div><section class="section">
 <h2>Where a PDF's weight actually lives</h2>
