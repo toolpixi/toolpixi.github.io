@@ -1,0 +1,87 @@
+/* ToolPixi — Image to Text (OCR).
+   Tesseract.js runs fully in the browser: engine, worker and English
+   language data are all self-hosted under /assets/vendor/tesseract/
+   and loaded lazily — only when the first image is dropped in. The
+   image itself never leaves the device. */
+(function () {
+  var panel = document.getElementById("image-to-text");
+  if (!panel) return;
+  function el(id) { return document.getElementById(id); }
+
+  var VENDOR = "/assets/vendor/tesseract";
+  var workerPromise = null;
+
+  function loadEngine() {
+    if (!workerPromise) {
+      workerPromise = new Promise(function (resolve, reject) {
+        function start() {
+          Tesseract.createWorker("eng", "1", {
+            workerPath: VENDOR + "/worker.min.js",
+            corePath: VENDOR + "/core",
+            langPath: VENDOR,
+            gzip: true,
+            cacheMethod: "none",
+            logger: function (m) {
+              if (m.status === "टेक्स्ट पढ़ा जा रहा है") {
+                el("it-progress").style.display = "block";
+                el("it-progress").value = Math.round((m.progress || 0) * 100);
+                el("it-status").textContent = "टेक्स्ट पढ़ा जा रहा है… " + Math.round((m.progress || 0) * 100) + "%";
+              } else if (m.status) {
+                el("it-status").textContent = "OCR इंजन लोड हो रहा है… (" + m.status + ")";
+              }
+            }
+          }).then(resolve, reject);
+        }
+        if (window.Tesseract) return start();
+        var s = document.createElement("script");
+        s.src = VENDOR + "/tesseract.min.js";
+        s.onload = start;
+        s.onerror = reject;
+        document.head.appendChild(s);
+      });
+      workerPromise.catch(function () { workerPromise = null; });
+    }
+    return workerPromise;
+  }
+
+  tpDropzone("it-drop", "it-file", { accept: "image/*", onFiles: function (files) {
+    if (!files.length) return;
+    var file = files[0];
+    tpHideError("it-err");
+    el("it-result").style.display = "none";
+    el("it-progress").style.display = "none";
+    el("it-status").textContent = "OCR इंजन लोड हो रहा है — पहली बार यह एक बार डाउनलोड होता है (लगभग 10 MB)…";
+    var thumb = el("it-thumb");
+    thumb.src = URL.createObjectURL(file);
+    thumb.style.display = "block";
+
+    loadEngine().then(function (worker) {
+      el("it-status").textContent = "टेक्स्ट पढ़ा जा रहा है…";
+      return worker.recognize(file);
+    }).then(function (res) {
+      var text = (res && res.data && res.data.text || "").trim();
+      el("it-progress").style.display = "none";
+      if (!text) {
+        el("it-status").textContent = "";
+        tpShowError("it-err", "उस इमेज में पढ़ने लायक टेक्स्ट नहीं मिला। साफ़, सीधा, हाई-कंट्रास्ट टेक्स्ट सबसे अच्छा रहता है।");
+        return;
+      }
+      el("it-out").value = text;
+      var words = text.split(/\s+/).filter(Boolean).length;
+      el("it-meta").textContent = words + " शब्द · " + text.length + " अक्षर — पूरी तरह आपके डिवाइस पर पढ़े गए।";
+      el("it-status").textContent = "";
+      el("it-result").style.display = "block";
+    }).catch(function () {
+      el("it-progress").style.display = "none";
+      el("it-status").textContent = "";
+      tpShowError("it-err", "OCR इंजन चल नहीं सका। अपना कनेक्शन जाँचें (इंजन इस साइट से एक बार लोड होता है) और फिर कोशिश करें।");
+    });
+  }});
+
+  el("it-copy").addEventListener("click", function () {
+    tpCopyWithFeedback(el("it-copy"), el("it-out").value);
+  });
+  el("it-download").addEventListener("click", function () {
+    tpDownload(new Blob([el("it-out").value], { type: "text/plain" }), "extracted-text.txt");
+  });
+})();
