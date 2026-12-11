@@ -417,7 +417,7 @@ async function tpTesseractCreate(onProgress) {
       }
       const out = await doc.save();
       tpDownload(new Blob([out], { type: "application/pdf" }), fileName + "-cropped.pdf");
-      showNote("Xong — PDF đã cắt của bạn đã tải xuống. Mọi thứ bên ngoài khung đã bị cắt bỏ.");
+      showNote("Done — your cropped PDF has downloaded. The pages now show only the area inside your box.");
     } catch (e) {
       fail("Cắt tệp này không thành công. Có thể nó bị hỏng hoặc được bảo vệ bằng mật khẩu.");
     }

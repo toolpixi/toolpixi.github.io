@@ -417,7 +417,7 @@ async function tpTesseractCreate(onProgress) {
       }
       const out = await doc.save();
       tpDownload(new Blob([out], { type: "application/pdf" }), fileName + "-cropped.pdf");
-      showNote("Selesai — PDF Anda yang dipangkas telah diunduh. Semua yang berada di luar kotak telah dipotong.");
+      showNote("Done — your cropped PDF has downloaded. The pages now show only the area inside your box.");
     } catch (e) {
       fail("Pemangkasan gagal untuk file ini. File mungkin rusak atau dilindungi kata sandi.");
     }

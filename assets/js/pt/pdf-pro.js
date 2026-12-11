@@ -417,7 +417,7 @@ async function tpTesseractCreate(onProgress) {
       }
       const out = await doc.save();
       tpDownload(new Blob([out], { type: "application/pdf" }), fileName + "-cropped.pdf");
-      showNote("Pronto — seu PDF recortado foi baixado. Tudo fora da caixa foi aparado.");
+      showNote("Done — your cropped PDF has downloaded. The pages now show only the area inside your box.");
     } catch (e) {
       fail("Falha no recorte deste arquivo. Ele pode estar danificado ou protegido por senha.");
     }
