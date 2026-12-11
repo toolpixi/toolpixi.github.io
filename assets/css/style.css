@@ -1150,3 +1150,10 @@ html:not([lang="en"]) .at-head{flex-wrap:wrap}
   html:not([lang="en"]) .main-nav>.nav-item>.nav-link,html:not([lang="en"]) .main-nav>.nav-plain{padding:8px 6px;font-size:12.5px}
   html:not([lang="en"]) .toolbox-btn .tb-label{display:none}
 }
+
+/* Editor's Picks (2026-12-11 curation pass) */
+.pick-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+.pick-card h3{margin:0 0 6px;font-size:16px}
+.pick-card h3 a{color:var(--ink);text-decoration:none}
+.pick-card h3 a:hover{color:var(--primary-dark);text-decoration:underline}
+.pick-card p{margin:0;font-size:14px;line-height:1.55;color:var(--muted)}
