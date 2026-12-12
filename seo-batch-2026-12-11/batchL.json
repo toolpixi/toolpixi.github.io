@@ -1,0 +1,432 @@
+{
+ "add-text-to-pdf": {
+  "competitors": [
+   "s-pdf.com — 'How to Add Text to a PDF for Free (Even Forms)'; click-and-type, no sign-up/no watermark, FAQ 'How do I type on a PDF for free?' (https://s-pdf.com/blog/how-to-add-text-to-a-pdf)",
+   "doceasepdf.com — 'Add Text to PDF Free | Type on Any PDF or Flat Form'; flat/scanned PDFs, white-out route, no upload (https://doceasepdf.com/add-text-to-pdf)",
+   "theomnikit.com — 'Add Text to PDF'; click page and type, white boxes, nothing uploaded, FAQ 'How do I add text to a PDF for free?' (https://theomnikit.com/files/add-text-to-pdf)",
+   "cloudinary.com — 'Add Text to PDF'; upload, place text, download, no watermarks (https://cloudinary.com/tools/add-text-to-pdf)"
+  ],
+  "keywords": [
+   "add text to pdf",
+   "add text to pdf online free",
+   "type on pdf",
+   "how to add text to a pdf",
+   "fill pdf form without fields",
+   "write on pdf online"
+  ],
+  "title": "Add Text to PDF Online Free — Type on Any Page, No Upload | ToolPixi",
+  "meta": "Add text to a PDF online free: click anywhere on the page, type, set size and colour, and download. Works on flat forms — no sign-up, no upload.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to add text to a PDF online for free</h2><p>Open your PDF above, click the exact spot where the words should start, type your text, choose a size (12–48 pt) and colour, then press <strong>Add text</strong>. Repeat on any page — a name on page 1, a date on page 3 — and download the finished PDF. Because you type on top of the page, it works even on flat, scanned or exported forms that have no fillable fields to click into.</p><p>Two honest limits: this adds new text over the page, it does not edit or reflow the words already printed there — tick the whiteout option to cover an old value with white before typing the new one over it. Everything runs in your browser, so the document is never uploaded. To sign next to your typed date use <a href=\"/sign-pdf/\">Sign PDF</a>, to stamp every page use <a href=\"/add-watermark-to-pdf/\">Add Watermark to PDF</a>, and to shrink the finished file use <a href=\"/compress-pdf/\">Compress PDF</a>.</p></section>",
+  "faqs": [
+   [
+    "How do I type on a PDF for free?",
+    "Open the PDF above, click where the text should start, type your words, set the size and colour, and press Add text. Add as many pieces as you need, then download — free, with no sign-up and no upload."
+   ],
+   [
+    "Can I fill in a PDF form that has no fillable fields?",
+    "Yes. The text is placed on top of the page at the spot you click, so flat, scanned and exported forms work the same as any other PDF — no form fields are needed."
+   ],
+   [
+    "Can I change or delete text already in the PDF?",
+    "Not directly — this tool adds new text over the page rather than editing the original words. Tick the whiteout option to cover the old text with a white box first, then type the replacement over the same spot."
+   ]
+  ],
+  "truth": "Current title 'Add Text to PDF Online Free — Type on Any PDF Page' (no | ToolPixi suffix). JS verified (pdf-render.js + pdf.js/pdf-lib): click-to-place text, sizes 12/18/24/36/48pt, black/navy/red/green, optional whiteout rectangle, multiple pieces across pages, Helvetica, downloads '-with-text.pdf', all in browser, encrypted/damaged PDFs error. No drag-to-move, no font choice."
+ },
+ "add-watermark-to-pdf": {
+  "competitors": [
+   "noadstools.com — 'Watermark PDF Online — Free, No Upload'; H2 'Stamping DRAFT across every page', FAQ 'How do I add a CONFIDENTIAL stamp to a PDF?' (https://noadstools.com/watermark-pdf/)",
+   "vastiko.app — 'Watermark PDF Online — Free, In Your Browser'; stamp DRAFT/CONFIDENTIAL across every page, diagonal/header/footer (https://vastiko.app/tools/watermark-pdf/)",
+   "rahatools.com — 'Add Watermark to PDF Free – Stamp Text or Logo Across Pages'; FAQ 'How do I add a watermark to a PDF for free?' (https://rahatools.com/watermark-pdf)",
+   "fixwatermark.com — 'Watermark PDF online, in your browser'; Draft/Confidential marks, 'a label, not a lock' (https://fixwatermark.com/pdf/)"
+  ],
+  "keywords": [
+   "add watermark to pdf",
+   "watermark pdf online free",
+   "add draft watermark to pdf",
+   "confidential stamp pdf",
+   "how to add a watermark to a pdf"
+  ],
+  "title": "Add Watermark to PDF Online Free — DRAFT or CONFIDENTIAL | ToolPixi",
+  "meta": "Add a watermark to a PDF online free: stamp DRAFT, CONFIDENTIAL or your own text across every page. Set size, colour and opacity — no upload, no sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to add a watermark to a PDF for free</h2><p>Choose your PDF, type the watermark text — <strong>DRAFT</strong>, <strong>CONFIDENTIAL</strong>, COPY or your own name — pick the size, colour and opacity, choose diagonal (45°) or horizontal, and press <strong>Add watermark</strong>. The same stamp is drawn across <strong>every page</strong> in one pass and the watermarked PDF downloads straight away, with your original file untouched.</p><p>Keep the opacity low (around 20–35%) so the text underneath stays easy to read, and remember what a watermark is: a clear label that tells honest readers how to treat the document, not a lock — anyone with a PDF editor can remove page content, so use a password if the file truly needs restricting. The stamping happens in your browser and the PDF is never uploaded. Related: <a href=\"/add-text-to-pdf/\">Add Text to PDF</a> for typing on one page, <a href=\"/protect-pdf/\">Protect PDF</a> for a password, and <a href=\"/image-watermark/\">Image Watermark</a> for photos.</p></section>",
+  "faqs": [
+   [
+    "How do I add a DRAFT or CONFIDENTIAL watermark to a PDF?",
+    "Type DRAFT or CONFIDENTIAL as the watermark text, keep the diagonal angle, set a low opacity so the page text stays readable, and press Add watermark — every page gets the stamp in one pass."
+   ],
+   [
+    "Does the watermark go on every page?",
+    "Yes. The stamp is applied to all pages of the PDF at the same size, colour, opacity and angle. There is no page-range option, so split the PDF first if only part of it needs marking."
+   ],
+   [
+    "Is a PDF watermark a security feature?",
+    "No — it is a label, not a lock. It signals draft or confidential status to honest readers, but it can be removed with a PDF editor. For real restriction, password-protect the file instead."
+   ]
+  ],
+  "truth": "Current title 'Add Watermark to PDF Online Free — Text Watermark | ToolPixi'. JS verified (pdf-tools.js/pdf-lib): TEXT only (no logo), every page, diagonal 45 or horizontal, size 12-200pt, grey/black/red/blue, opacity clamped 5-80%, Helvetica, in-browser, password-protected/corrupt PDFs error. No page range, no tiling, no preview."
+ },
+ "image-watermark": {
+  "competitors": [
+   "omyimage.com — 'Watermark Image Online - Free'; text/logo, position/opacity/rotation, browser-only (https://omyimage.com/watermark-image)",
+   "imagematrix.net — 'Add Watermark'; single position or full-coverage tile, batch ZIP, FAQ 'Is the watermark tool really free?' (https://imagematrix.net/en/add-watermark-to-image)",
+   "utilhub.io — 'Watermark Image — Text & Tiled, Free'; FAQ 'How do I add a watermark to a photo without Photoshop?' (https://utilhub.io/image-tools/watermark-image)",
+   "pixeltools.io — 'Watermark maker — free batch tool'; text/logo, tile mode, nothing uploaded (https://pixeltools.io/watermark)"
+  ],
+  "keywords": [
+   "add watermark to image",
+   "watermark photo online free",
+   "watermark maker",
+   "how to add a watermark to a photo",
+   "copyright watermark on photo"
+  ],
+  "title": "Add Watermark to Image Online Free — Photo Watermark Maker | ToolPixi",
+  "meta": "Add a watermark to a photo online free: type your name or © line, pick position, size and opacity, preview live and download. No upload, no sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to add a watermark to a photo online</h2><p>Drop in your photo, type the watermark — your name, website or a copyright line like <strong>© Your Name 2026</strong> — then choose a position (bottom right is the classic corner mark; centre is harder to crop out), set the size and opacity, and watch the live preview update as you adjust. Download as JPG for sharing, PNG for lossless quality, or WebP for the smallest file.</p><p>The mark is white text with a dark outline, so it stays readable on bright skies and dark backgrounds alike, and the photo is stamped on your own device — it is never uploaded, which matters when the whole point is stopping the unmarked original circulating. One photo at a time, text only: for a document use <a href=\"/add-watermark-to-pdf/\">Add Watermark to PDF</a>, to shrink the result use <a href=\"/image-compressor/\">Image Compressor</a>, and to combine marked photos use <a href=\"/photo-collage-maker/\">Photo Collage Maker</a>.</p></section>",
+  "faqs": [
+   [
+    "How do I add a watermark to a photo without Photoshop?",
+    "Drop the photo above, type your name or copyright line, pick a position, size and opacity in the live preview, then download. It runs in your browser — no software, account or upload needed."
+   ],
+   [
+    "Where should I put a watermark on a photo?",
+    "Bottom right is the discreet brand-mark spot; centre at lower opacity is harder to crop out for previews and proofs. Around 40–60% opacity reads clearly without spoiling the picture."
+   ],
+   [
+    "Can I watermark with my logo instead of text?",
+    "This tool stamps text only — a name, website or © line. Type your brand name as the watermark text; logo-image watermarks and batch watermarking are not supported here."
+   ]
+  ],
+  "truth": "Current title 'Add Watermark to Image — Free Online Watermark Maker' (no suffix). JS verified (image-tools.js canvas): one image, TEXT only (white, dark outline, bold system font), 5 positions (4 corners+centre), size % of width, opacity slider, live preview, PNG/JPG/WebP download at original dimensions, in-browser. No logo, tile, rotation or batch."
+ },
+ "compress-jpg-to-100kb": {
+  "competitors": [
+   "jpgtoolskit.org — 'Compress JPG to 100KB, 50KB, or Any Size — Free, No Upload'; FAQ 'How do I compress a JPG to exactly 100KB?' (https://jpgtoolskit.org/compress-jpg)",
+   "krawly.io — 'Compress Image Online — JPG, PNG, WebP, No Upload'; H2 'Compress image to 100KB, 50KB or 20KB', target-size presets (https://krawly.io/convert/compress-image)",
+   "picscompressor.online — 'Free Image Compressor – Reduce JPG, PNG & WebP to Any KB'; 100KB form-limit use case (https://picscompressor.online/)",
+   "nasrtech.dev — 'Image Compressor — Compress JPG, PNG and WebP Online'; H2 'Compress an image to 100KB (or any size limit)' (https://www.nasrtech.dev/image-compressor)"
+  ],
+  "keywords": [
+   "compress jpg to 100kb",
+   "compress image to 100kb",
+   "reduce jpg size to 100kb online",
+   "photo size 100kb for form",
+   "how to compress a jpg to exactly 100kb"
+  ],
+  "title": "Compress JPG to 100KB Online Free — For Upload Forms | ToolPixi",
+  "meta": "Compress a JPG to 100KB online free — the size job, exam and government upload forms ask for. At or under 100KB, in your browser, no sign-up or upload.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to compress a JPG to 100KB for an upload form</h2><p>Drop in your photo — the <strong>100 KB</strong> target is already selected on this page — and press <strong>Compress image</strong>. The tool re-encodes the picture as a JPG, searching for the highest quality that lands <strong>at or under 100KB</strong>, then shows the original size, the new size and how much you saved before you download. JPG, PNG, WebP and most other image formats are accepted; the result is always a JPG, the format forms expect.</p><p>100KB is a maximum, not an exact size — a result of 87KB passes a “maximum 100KB” rule just as well, and if your photo is already under 100KB the tool hands back your original unchanged instead of making it bigger. Very detailed photos have a quality floor and can occasionally land just over; if yours does, try the 50 KB target or a slightly smaller crop first. Everything happens in your browser, so ID photos and application pictures are never uploaded. Other targets: <a href=\"/compress-image-to-50kb/\">Compress Image to 50KB</a>, <a href=\"/image-compressor/\">Image Compressor</a> for general shrinking, and <a href=\"/passport-photo-maker/\">Passport Photo Maker</a> if the form also fixes the dimensions.</p></section>",
+  "faqs": [
+   [
+    "How do I compress a JPG to exactly 100KB?",
+    "Drop the photo above with the 100 KB target selected and press Compress image. The tool finds the highest JPG quality that fits at or under 100KB — forms set a maximum, so landing just under is exactly what you want."
+   ],
+   [
+    "Why does my form ask for a photo under 100KB?",
+    "Job portals, exam boards and government sites cap upload size to keep submissions fast and storage small. 100KB is the most common photo limit, which is why this page is preset to it."
+   ],
+   [
+    "Will compressing to 100KB ruin my photo quality?",
+    "For a normal phone photo, no — at form-display size the difference is hard to spot. The tool keeps the highest quality that fits and only reduces dimensions if quality alone cannot reach the target."
+   ]
+  ],
+  "truth": "Current title 'Compress JPG to 100KB — Free Online Photo Compressor' (no suffix). JS verified (image-tools.js tpCompressToKB): 100KB chip preset on this page (also 20/50/200/500/1MB/custom), one image, output JPG, at-or-under target search, already-under returns original unchanged, honest over-target note for detailed photos, in-browser."
+ },
+ "compress-video-for-discord": {
+  "competitors": [
+   "meadowtools.com — 'Video Compressor: Compress Video to 10MB, 25MB or Any Size'; notes Discord free cap was 10MB, now 20MB (https://meadowtools.com/audio-video/video-compressor)",
+   "miniwebtool.com — 'Free Online Video Compressor'; presets labelled Discord/WhatsApp/email, in-browser (https://miniwebtool.com/video-compressor/)",
+   "mrsdownloader.com — 'Video Compressor – Compress Video to 10MB, 25MB, Any Size'; 8/10MB Discord presets (https://mrsdownloader.com/video-compressor/)",
+   "xconvert.com — 'Compress a Video for Discord: 20 MB Free, 50 MB Nitro Basic'; current limits read from Discord help pages Nov 2026 (https://www.xconvert.com/blog/compress-a-video-for-discord)"
+  ],
+  "keywords": [
+   "compress video for discord",
+   "discord video too large",
+   "compress video under 20mb discord",
+   "discord file size limit",
+   "how to compress a video for discord"
+  ],
+  "title": "Compress Video for Discord — Under the 20MB Free Limit | ToolPixi",
+  "meta": "Compress a video for Discord free: shrink a clip toward about 10MB, safely under Discord's 20MB free upload limit. In your browser — no upload, no sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to compress a video for Discord (20MB free limit)</h2><p>Discord’s free upload limit is now <strong>20MB per file</strong> (raised from 10MB in August 2026; Nitro Basic allows 50MB and Nitro up to 1GB) — so the old “under 10MB or 25MB” advice is out of date. Drop your clip above, keep the <strong>For Discord</strong> preset, and press Compress Video: the tool works out the bitrate from your clip’s length and re-encodes it toward <strong>about 10MB</strong> as an MP4, comfortably under the free limit with room to spare.</p><p>The re-encoding runs entirely in your browser (a one-time engine download of about 30MB, then cached), so the video is never uploaded — but that also means long clips take real time and memory, and a very long video can land over the target; trimming to the best moment first helps more than any setting. For general shrinking use the <a href=\"/video-compressor/\">Video Compressor</a> presets, to keep only the sound use <a href=\"/mp4-to-mp3/\">MP4 to MP3</a>, and for a silent looping clip use <a href=\"/video-to-gif/\">Video to GIF</a>.</p></section>",
+  "faqs": [
+   [
+    "What is Discord's file size limit for videos?",
+    "20MB per file on a free account since August 2026 (up from 10MB), 50MB with Nitro Basic and up to 1GB with Nitro. Boosted servers raise it further for everyone in that server."
+   ],
+   [
+    "How do I compress a video to under 20MB for Discord?",
+    "Drop the clip above, keep the For Discord preset and press Compress Video. It calculates the bitrate from the clip length and re-encodes toward about 10MB — safely under the 20MB free limit."
+   ],
+   [
+    "Why does Discord say my file is too powerful?",
+    "That message means the file is over your per-file upload limit. Compress it here first, or trim it shorter — Discord checks the original file size before any compression of its own."
+   ]
+  ],
+  "truth": "Current title 'Compress Video for Discord — Free, Shrink Video | ToolPixi'; current meta already says 20MB free/50MB Basic but says 500MB Nitro (outdated). JS verified (ffmpeg-tools.js ffmpeg.wasm, self-hosted): Discord preset aims ~10MB (bitrate=10MB*8/duration-96k audio, max 1280px wide, H.264/AAC MP4), ~30MB engine download once, in-browser, no exact-size guarantee, long videos may overshoot/run out of memory. Discord limits verified via search Nov-Dec 2026 sources: free 20MB since Aug 2026, Nitro Basic 50MB, Nitro 1GB since Oct 2026."
+ },
+ "mp4-to-mp3": {
+  "competitors": [
+   "letrelay.com — 'MP4 to MP3 Converter: Free, No Upload, No Limits'; quality guide 192kbps music / 128kbps speech (https://www.letrelay.com/tools/mp4-to-mp3)",
+   "timothe.ai — 'Convert MP4 to MP3 online, free'; extract audio in browser, ~30MB converter download (https://timothe.ai/tools/audio-mp4-to-mp3)",
+   "remove-audio.com — 'MP4 to MP3 Converter, Free Online, No Upload'; H2 'How to convert an MP4 to MP3' (https://remove-audio.com/tools/mp4-to-mp3)",
+   "meetrix.io — 'MP4 to MP3 Converter'; 128/192/320 kbps choice, no upload (https://meetrix.io/features/mp4-to-mp3/)"
+  ],
+  "keywords": [
+   "mp4 to mp3",
+   "mp4 to mp3 converter",
+   "extract audio from video",
+   "convert mp4 to mp3 online free",
+   "how to convert mp4 to mp3"
+  ],
+  "title": "MP4 to MP3 Converter Online Free — Extract Audio, No Upload | ToolPixi",
+  "meta": "Convert MP4 to MP3 online free: extract the audio from a video at 128, 192 or 320 kbps, right in your browser. No upload, no sign-up, no watermark.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to convert MP4 to MP3 and extract the audio</h2><p>Drop in your video, pick a quality — <strong>192 kbps</strong> suits most music and lectures, 128 kbps is plenty for speech and voice notes, 320 kbps is the maximum MP3 can hold — and press <strong>Convert to MP3</strong>. The picture is discarded and only the sound is kept, which is why a several-hundred-MB video becomes a small audio file: at 192 kbps, roughly 1.4MB per minute.</p><p>The conversion runs on your own device with an in-browser engine (a one-time download of about 30MB, then cached), so the video is never uploaded — handy for lectures, meetings and personal recordings. MP4, WebM, MOV and other common video files work; only convert videos you own or have the right to use, and note a higher bitrate than the original audio cannot add detail that was never there. To shrink the video itself use <a href=\"/video-compressor/\">Video Compressor</a>, for a silent clip use <a href=\"/video-to-gif/\">Video to GIF</a>, and to record new audio use <a href=\"/screen-recorder/\">Screen Recorder</a>.</p></section>",
+  "faqs": [
+   [
+    "How do I convert an MP4 to MP3 for free?",
+    "Drop the video above, choose 192 kbps for music or 128 kbps for speech, and press Convert to MP3. The audio downloads as an MP3 — free, with no sign-up and no upload."
+   ],
+   [
+    "Which MP3 quality should I choose: 128, 192 or 320 kbps?",
+    "192 kbps is the sweet spot for music and lectures, 128 kbps keeps speech clear in a smaller file, and 320 kbps is the MP3 maximum. Going above the video's original audio quality only makes the file bigger."
+   ],
+   [
+    "Can I extract audio from MOV or WebM files too?",
+    "Yes — MP4, WebM, MOV and other common video files are accepted, and the sound comes out as an MP3 the same way. Only convert videos you own or have the right to use."
+   ]
+  ],
+  "truth": "Current title 'MP4 to MP3 Converter — Extract Audio from Video Free Online' (no suffix). JS verified (ffmpeg-tools.js ffmpeg.wasm): accepts video/*+audio/*, -vn libmp3lame at 128/192/320kbps, one file, ~30MB engine once, in-browser, memory limits on very large files. No trim, no batch, no track choice."
+ },
+ "video-compressor": {
+  "competitors": [
+   "laxis.com — 'Video Compressor: Compress Video Free, No Upload'; quality or target size, smaller MP4 (https://www.laxis.com/tools/video-compressor/)",
+   "fastsavemedia.com — 'Compress Video Online, Reduce MP4 File Size in Your Browser'; CRF levels table, FFmpeg engine note (https://fastsavemedia.com/video-tools/video-compressor)",
+   "miniwebtool.com — 'Free Online Video Compressor - Reduce File Size, No Signup'; target-size presets (https://miniwebtool.com/video-compressor/)",
+   "meadowtools.com — 'Video Compressor: Compress Video to 10MB, 25MB or Any Size'; exact-size fitting (https://meadowtools.com/audio-video/video-compressor)"
+  ],
+  "keywords": [
+   "video compressor",
+   "compress video online free",
+   "reduce video file size",
+   "compress mp4",
+   "how to make a video file smaller"
+  ],
+  "title": "Video Compressor Online Free — Compress MP4, No Upload | ToolPixi",
+  "meta": "Compress a video online free in your browser: shrink an MP4 toward 10MB for Discord or much smaller for email and uploads. No upload, no sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to compress a video and reduce its file size</h2><p>Drop in your video and pick a preset: <strong>For Discord</strong> aims for about 10MB by calculating the bitrate from the clip’s length, <strong>Balanced</strong> keeps quality up to 1280px wide for general sharing, and <strong>Much smaller</strong> caps the picture at 854px for the smallest file. Press Compress Video and the re-encoded MP4 downloads with the before-and-after sizes shown, so you can see exactly how much you saved.</p><p>Compression is lossy — a smaller file always trades away some picture detail, and an already-compressed clip may barely shrink — so keep your original. The work happens on your device with an in-browser engine (about 30MB, downloaded once), meaning nothing is uploaded but long videos take real time and memory. For Discord’s current 20MB free limit see <a href=\"/compress-video-for-discord/\">Compress Video for Discord</a>; to keep only the sound use <a href=\"/mp4-to-mp3/\">MP4 to MP3</a>, and for a short silent loop use <a href=\"/video-to-gif/\">Video to GIF</a>.</p></section>",
+  "faqs": [
+   [
+    "How do I make a video file smaller for free?",
+    "Drop the video above, choose Balanced for quality or Much smaller for the tiniest file, and press Compress Video. The smaller MP4 downloads with the size saving shown — free and with no upload."
+   ],
+   [
+    "How much smaller will my video get?",
+    "It depends on the source: a high-bitrate phone or screen recording often shrinks by half or more, while an already-compressed clip may change little. The Discord preset targets about 10MB from the clip's length."
+   ],
+   [
+    "Does compressing a video reduce its quality?",
+    "Yes, some — smaller files hold less picture detail, most visible in fast motion and fine text. Balanced keeps the loss mild; keep your original file either way, because compression cannot be undone."
+   ]
+  ],
+  "truth": "Current title 'Video Compressor — Compress MP4 Free Online | ToolPixi'. JS verified (ffmpeg-tools.js): 3 presets only — Discord ~10MB target, Balanced CRF28 max1280px, Much smaller CRF32 max854px; H.264/AAC MP4 out; ~30MB engine; in-browser. No custom target size, no trim, no batch."
+ },
+ "video-to-gif": {
+  "competitors": [
+   "letrelay.com — 'MP4 to GIF Converter: Free, High Quality, No Upload'; trim, size fitting under 10MB (https://www.letrelay.com/tools/mp4-to-gif)",
+   "videotogif.github.io — 'Free Video to GIF Converter – No Upload, 100% Private'; FAQ 'Is this video to GIF converter really free?' (https://videotogif.github.io/en/)",
+   "imageonline.io — 'Video to GIF Converter'; start/end handles, frame rate and width (https://imageonline.io/video-to-gif/)",
+   "media-manipulator.com — 'Video to GIF Converter Online (Free)'; trim to under ~10 seconds advice (https://www.media-manipulator.com/tools/convert-video-to-animated-gif)"
+  ],
+  "keywords": [
+   "video to gif",
+   "mp4 to gif converter",
+   "convert video to gif online free",
+   "how to make a gif from a video",
+   "animated gif maker from video"
+  ],
+  "title": "Video to GIF Converter Online Free — MP4 to Animated GIF | ToolPixi",
+  "meta": "Convert a video to GIF online free: trim the best seconds, pick 240–480px width, and download a looping animated GIF. In your browser — no upload.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to convert a video to an animated GIF</h2><p>Drop in your clip, set the <strong>Start</strong> and <strong>End</strong> seconds to keep just the moment that matters, choose a width — 480px for sharpness, 360px or 240px for a lighter file — and press <strong>Convert to GIF</strong>. The result loops forever at 10 frames per second, the classic GIF look, and downloads ready to drop into a chat, post or document. Slices are capped at <strong>15 seconds</strong>, and shorter is almost always better: GIF has no real video compression, so every extra second and pixel multiplies the file size.</p><p>GIFs have no sound — that is the format, not a fault — so if the audio matters, keep the video and shrink it with the <a href=\"/video-compressor/\">Video Compressor</a> instead. Conversion runs in your browser with a one-time engine download of about 30MB, and your clip is never uploaded. To build a GIF from still photos use <a href=\"/gif-maker/\">GIF Maker</a>, and to extract the sound use <a href=\"/mp4-to-mp3/\">MP4 to MP3</a>.</p></section>",
+  "faqs": [
+   [
+    "How do I make a GIF from a video for free?",
+    "Drop the clip above, set the start and end seconds (up to 15 seconds), pick a width and press Convert to GIF. The looping animated GIF downloads — free, with no sign-up or upload."
+   ],
+   [
+    "Why is my GIF file so large?",
+    "GIF stores frames with almost no video compression, so length, width and busy motion all inflate it. Shorten the slice and drop to 360px or 240px wide — that usually cuts the size dramatically."
+   ],
+   [
+    "Can a GIF have sound?",
+    "No — the GIF format has no audio track at all. If the sound matters, compress the video itself instead and share the MP4."
+   ]
+  ],
+  "truth": "Current title 'Video to GIF — Convert Video to Animated GIF Free Online' (no suffix). JS verified (video-gif.js ffmpeg.wasm): start/end trim, 15s cap, fixed 10fps, widths 240/360/480, infinite loop, size estimate, ~30MB engine, in-browser. No captions, speed or fps control."
+ },
+ "screen-recorder": {
+  "competitors": [
+   "screen-record.app — 'Free Online Screen Recorder — Record Screen, Webcam & Audio to MP4'; screen/window/tab + mic (https://www.screen-record.app/)",
+   "openworkstand.com — 'Screen Recorder Online — Record Your Screen with Audio, Free'; mic + system audio, WebM/MP4 (https://www.openworkstand.com/screen-recorder)",
+   "mecanik.dev — 'Screen Recorder Online - Free, No Download, No Watermark'; FAQ 'Can it record my voice?' (https://mecanik.dev/en/tools/screen-recorder/)",
+   "dagotools.com — 'Free Online Screen Recorder with Audio'; getDisplayMedia + MediaRecorder explained (https://dagotools.com/en/tools/screen-recorder/)"
+  ],
+  "keywords": [
+   "screen recorder",
+   "record screen online free",
+   "online screen recorder with microphone",
+   "how to record your screen",
+   "screen recorder no install"
+  ],
+  "title": "Screen Recorder Online Free — Record Screen & Mic, No Install | ToolPixi",
+  "meta": "Free online screen recorder: record your screen, window or tab with optional microphone in your browser, then download the video. No install, no upload.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to record your screen online, free and with no install</h2><p>Tick <strong>Record my microphone</strong> if you want narration, press <strong>Start recording</strong>, and your browser asks what to share — the whole screen, one window, or a single tab. Recording begins the moment you choose; press Stop when you are done, preview the result, and download the video. It is ideal for tutorials, bug reports, lessons and quick demos, and nothing is uploaded: the recording is assembled in your browser and saved straight to your device.</p><p>Honest limits: this needs Chrome, Edge or Firefox on a computer — phone browsers do not let web pages record the screen, so use your phone’s built-in recorder there. Tab audio can be captured in Chrome when you share a tab, but macOS does not let any browser capture whole-system audio. Most browsers save <strong>WebM</strong> (MP4 where supported), and because the video is held in memory until you stop, record long sessions in parts. Afterwards, shrink the file with the <a href=\"/video-compressor/\">Video Compressor</a>, clip a moment into a <a href=\"/video-to-gif/\">GIF</a>, or pull the narration out with <a href=\"/mp4-to-mp3/\">MP4 to MP3</a>.</p></section>",
+  "faqs": [
+   [
+    "How do I record my screen for free without installing anything?",
+    "Press Start recording above, choose the screen, window or tab in your browser's sharing dialog, and press Stop when finished. The video downloads from your browser — no install, account or upload."
+   ],
+   [
+    "Can the screen recorder capture my voice and computer sound?",
+    "Yes to voice: tick Record my microphone and allow access. Computer sound depends on the browser — Chrome can capture a shared tab's audio, while macOS blocks whole-system audio capture for every browser."
+   ],
+   [
+    "Why won't the screen recorder work on my phone?",
+    "Phone and tablet browsers don't allow web pages to record the screen. Use the built-in recorder instead — Control Centre on iPhone, Quick Settings on Android — and record here on a computer."
+   ]
+  ],
+  "truth": "Current title 'Screen Recorder — Record Your Screen Online Free, No Install' (no suffix). JS verified (screen-recorder.js getDisplayMedia+MediaRecorder): screen/window/tab picker, optional mic (getUserMedia), optional tab/system audio request, WebM (VP9/VP8/Opus) or MP4 where supported, in-memory until stop, desktop browsers only. No webcam overlay, no pause/resume, no trim."
+ },
+ "qr-code-scanner": {
+  "competitors": [
+   "qrfixer.app — 'Free Online QR Code Scanner — Image, Blurry QR & Screenshot'; camera + image upload, in-browser (https://qrfixer.app/scan)",
+   "neoreader.com — 'QR Code Scanner Online: Free, Image or Camera'; H2 'Scan a QR code from an image or screenshot' (https://neoreader.com/qr-scanner)",
+   "qrdx.dev — 'QR Code Scanner Online'; camera or screenshot/photo, decoded on device (https://qrdx.dev/scan)",
+   "robincestudio.com — 'QR Code Scanner – Read QR Codes From Image or Camera'; FAQ 'How do I scan a QR code from an image online for free?' (https://robincestudio.com/tools/qr-code-scanner/)"
+  ],
+  "keywords": [
+   "qr code scanner",
+   "scan qr code online",
+   "qr code scanner from image",
+   "scan qr code from screenshot",
+   "how to scan a qr code on a laptop"
+  ],
+  "title": "QR Code Scanner Online Free — Scan From Image or Camera | ToolPixi",
+  "meta": "Free QR code scanner online: scan a QR code or barcode from a saved image or screenshot, or with your camera. Decoded on your device — nothing is uploaded.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to scan a QR code from an image, screenshot or camera</h2><p>If the code is already on your screen — in a screenshot, a chat message or a saved photo — your phone camera cannot point at itself, so drop the image above instead and the scanner reads it instantly, showing the link or text it contains with Copy and Open link buttons. If the code is in the real world, press <strong>Scan with camera</strong>, allow access, and hold the code in view until it is read. Switch the mode to <strong>Barcode</strong> to read EAN, UPC and Code 128 product barcodes the same way.</p><p>Decoding happens entirely on your device — the image and camera frames are never uploaded — and links never open until you tap, so you can check where a code leads before following it. A sharp, straight-on image with the whole code in frame reads best; blurry or cropped codes may not decode. To make your own code use the <a href=\"/qr-code-generator/\">QR Code Generator</a>, for product labels the <a href=\"/barcode-generator/\">Barcode Generator</a>, and to read plain text from a photo use <a href=\"/image-to-text/\">Image to Text</a>.</p></section>",
+  "faqs": [
+   [
+    "How do I scan a QR code from a screenshot or saved image?",
+    "Drop the screenshot or photo into the box above and the code is decoded on your device, showing the link or text inside. No app and no upload — ideal for codes sent in chats or email."
+   ],
+   [
+    "How do I scan a QR code on a laptop without an app?",
+    "Either upload or drop an image of the code, or press Scan with camera and hold the code up to your webcam. Both work in the browser on Windows, Mac and Chromebook."
+   ],
+   [
+    "Can this scanner read barcodes as well as QR codes?",
+    "Yes — switch the mode to Barcode to read EAN, UPC, Code 128 and similar product barcodes from an image or the camera, decoded on your device like QR codes."
+   ]
+  ],
+  "truth": "Current title 'QR Code Scanner — Scan QR Codes & Barcodes Online Free' (no suffix). JS verified (qr-scanner.js jsQR + ZXing): image drop/upload AND live camera, QR + 1D barcode modes, result text + copy + open-link (http/https only), on-device decoding. No paste-from-clipboard, no batch/multi-code."
+ },
+ "photo-collage-maker": {
+  "competitors": [
+   "imageonline.io — 'Photo Collage Maker'; grid/featured/strip layouts, FAQ 'Is the collage maker free?' (https://imageonline.io/collage-maker/)",
+   "paletoo.com — 'Collage maker — free photo collages online'; FAQ 'Is there a free online collage maker with no watermark?' (https://paletoo.com/create/collage-maker)",
+   "piknova.com — 'Photo Collage Maker - Free Online | Templates & Grids'; how-to steps, no signup (https://www.piknova.com/tools/collage-maker)",
+   "imageflowlab.com — 'Photo Collage Maker – Free Photo Grids Online'; FAQ 'How do I make a photo collage for free?' (https://www.imageflowlab.com/photo-collage-maker)"
+  ],
+  "keywords": [
+   "photo collage maker",
+   "make a collage online free",
+   "photo grid maker",
+   "how to make a photo collage",
+   "collage maker no watermark"
+  ],
+  "title": "Photo Collage Maker Online Free — Photo Grid, No Watermark | ToolPixi",
+  "meta": "Free photo collage maker online: pick a grid, drop in your photos, adjust spacing and background, download a 1200×900 PNG or JPG. No sign-up or upload.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to make a photo collage online for free</h2><p>Pick a layout — <strong>Four grid</strong> (2×2) for an equal round-up, <strong>Hero + two</strong> when one photo should lead, <strong>Side by side</strong> for before-and-after, or the row and column strips — then drop in your photos and they fill the cells in the order you added them. Adjust the gap and background colour, and download the finished collage as a <strong>1200 × 900</strong> PNG or JPG, big enough for social posts, slides and listings.</p><p>Photos are centre-cropped to fit their cells, so leave a little room around faces near an edge; extra photos beyond the grid are kept and appear when you switch to a layout with more cells. To rearrange, clear and re-add in the order you want. Everything is drawn on a canvas in your browser — photos are never uploaded and no watermark is added. Before posting, protect the result with <a href=\"/image-watermark/\">Image Watermark</a>, trim a single shot with the <a href=\"/image-cropper/\">Image Cropper</a>, or resize it with the <a href=\"/image-resizer/\">Image Resizer</a>.</p></section>",
+  "faqs": [
+   [
+    "How do I make a photo collage for free?",
+    "Choose a layout above, drop in your photos, adjust the gap and background, then download the PNG or JPG. It is free, needs no account, adds no watermark and never uploads your photos."
+   ],
+   [
+    "What size is the finished collage?",
+    "1200 × 900 pixels — a 4:3 landscape image that suits social posts, slides, marketplace listings and small prints, and sends anywhere without a resize step."
+   ],
+   [
+    "Can I rearrange the photos in the grid?",
+    "Photos fill the cells in the order you added them. To change the order, press Clear photos and add them again in the sequence you want; extra photos are kept when you switch layouts."
+   ]
+  ],
+  "truth": "Current title 'Photo Collage Maker — Make a Collage Online Free | ToolPixi'. JS verified (collage.js canvas): 6 layouts (grid4/hero/side2/trio/rows/columns), fixed 1200x900 output, centre cover-crop, gap+background colour, PNG/JPG download, in-browser. No drag-reposition, text, stickers or shape choices; max 4 cells."
+ },
+ "km-to-miles": {
+  "competitors": [
+   "calcarena.com — 'Km to Miles Converter: 1 km = 0.6213712 mi'; 5K/10K/marathon examples, conversion table (https://calcarena.com/converters/kilometers-to-miles-calculator.html)",
+   "calculatorsuite.com — 'Kilometers to Miles'; worked example 10 km = 6.2137 miles, reference table (https://calculatorsuite.com/convert/distance/km-to-miles)",
+   "calcrobin.com — 'km to Miles Converter (and Miles to km)'; divide by 1.609344, 10 km is 6.21 miles (https://calcrobin.com/converters/units/km_to_miles_converter/)",
+   "miniwebtool.com — 'Km to Miles Converter'; FAQ 'How many miles is a 5K and a 10K?' (https://miniwebtool.com/km-to-miles-converter/)"
+  ],
+  "keywords": [
+   "km to miles",
+   "kilometers to miles converter",
+   "how many miles is 10 km",
+   "5k in miles",
+   "convert km to miles"
+  ],
+  "title": "Km to Miles Converter — 1 km = 0.621371 Miles, Free Online | ToolPixi",
+  "meta": "Convert km to miles instantly: 1 km = 0.621371 miles, so 10 km = 6.21 miles and a 5K = 3.11 miles. Free converter with common distances — no sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>How many miles is 10 km? (km to miles formula)</h2><p>Multiply kilometres by <strong>0.621371</strong> to get miles — or type the distance above and read the answer instantly. The landmarks: <strong>1 km = 0.62 miles</strong>, a <strong>5K race = 3.11 miles</strong>, <strong>10 km = 6.21 miles</strong>, 100 km = 62.14 miles, and a marathon’s 42.195 km = 26.22 miles. Because a mile is longer than a kilometre, the miles number is always the smaller one — if your answer grew, you converted the wrong way.</p><p>The factor is exact, not an estimate: a mile is defined as precisely 1.609344 km, so 1 km = 1 ÷ 1.609344 = 0.621371 miles. For a quick mental check, multiply by 0.6 and add a little (10 km ≈ 6 miles, a touch low), or use the ×5÷8 shortcut (10 km ≈ 6.25, a touch high). The same factor converts speeds, so 100 km/h = 62.14 mph. Going the other way? Use <a href=\"/miles-to-km/\">Miles to Km</a>, or the <a href=\"/unit-converter/\">Unit Converter</a> for every other distance.</p></section>",
+  "faqs": [
+   [
+    "How many miles is 10 km?",
+    "10 km = 6.21 miles (6.2137 exactly). Multiply kilometres by 0.621371: 10 × 0.621371 = 6.21371 miles — a 10K race is just over 6.2 miles."
+   ],
+   [
+    "How many miles is a 5K?",
+    "A 5K is 3.11 miles (5 × 0.621371 = 3.1069). A half marathon of 21.0975 km is 13.11 miles, and a full marathon of 42.195 km is 26.22 miles."
+   ],
+   [
+    "How do I convert km to miles in my head?",
+    "Multiply by 0.6 for a quick low estimate, or by 5 and divide by 8 for a slightly high one (within 0.6%). For an exact answer multiply by 0.621371, as this converter does."
+   ]
+  ],
+  "truth": "Current title 'Km to Miles Converter — Kilometres to Miles, Free Online' (no suffix). Verified: pair-converter data-cat=distance km->miles, 1 km = 0.621371 miles shown on page, converters.js in-browser, common-distances table. Math checked: 5K=3.11, 10km=6.2137, marathon 42.195km=26.2188."
+ },
+ "miles-to-km": {
+  "competitors": [
+   "effortlessmath.com — 'Miles to KM Converter'; multiply by 1.609344, chart with 10 mi = 16.09 km (https://www.effortlessmath.com/math-topics/miles-to-km-converter/)",
+   "speedometera.com — 'miles to km'; FAQ 'How far is 10 miles in km?', exact factors (https://speedometera.com/miles-to-km/)",
+   "navopas.com — 'Miles to KM Converter'; worked example 10 miles = 16.09344 km (https://navopas.com/miles-to-km/)",
+   "miniwebtool.com — 'Miles to Km Converter'; formula steps, driving & running chart (https://miniwebtool.com/miles-to-km-converter/)"
+  ],
+  "keywords": [
+   "miles to km",
+   "miles to kilometers converter",
+   "how many km is 10 miles",
+   "convert miles to km",
+   "1 mile in km"
+  ],
+  "title": "Miles to Km Converter — 1 Mile = 1.609344 km, Free Online | ToolPixi",
+  "meta": "Convert miles to km instantly: 1 mile = 1.609344 km, so 10 miles = 16.09 km and 100 miles = 160.93 km. Free converter with common distances — no sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>How many km is 10 miles? (miles to km formula)</h2><p>Multiply miles by <strong>1.609344</strong> to get kilometres — or type the distance above and read the answer instantly. The landmarks: <strong>1 mile = 1.61 km</strong>, <strong>10 miles = 16.09 km</strong>, 26.2 miles (a marathon) = 42.16 km, 60 miles = 96.56 km, and <strong>100 miles = 160.93 km</strong>. Because a mile is longer than a kilometre, the km number is always the bigger one — if your answer shrank, you divided instead of multiplying, the classic mix-up.</p><p>The factor is exact by definition: since 1959 the international mile is precisely 1,609.344 metres, so there is no rounding hidden in the conversion itself. For a quick mental estimate multiply by 1.6 (10 miles ≈ 16 km, just 0.6% low), or add half and a tenth. The same factor converts speeds, so 60 mph = 96.56 km/h. Going the other way? Use <a href=\"/km-to-miles/\">Km to Miles</a>, or the <a href=\"/unit-converter/\">Unit Converter</a> for feet, yards and every other distance.</p></section>",
+  "faqs": [
+   [
+    "How many km is 10 miles?",
+    "10 miles = 16.09 km (16.09344 exactly). Multiply miles by 1.609344: 10 × 1.609344 = 16.09344 km."
+   ],
+   [
+    "How many kilometres is 1 mile?",
+    "1 mile = 1.609344 km exactly — the international mile is defined as 1,609.344 metres, so 5 miles = 8.05 km and 100 miles = 160.93 km."
+   ],
+   [
+    "How do I convert miles to km in my head?",
+    "Multiply by 1.6 for a quick estimate (about 0.6% low), or add half the miles plus a tenth: 10 + 5 + 1 = 16 km against the exact 16.09. For precision multiply by 1.609344."
+   ]
+  ],
+  "truth": "Current title 'Miles to Km Converter — Miles to Kilometres, Free Online' (no suffix). Verified: pair-converter miles->km, 1 mile = 1.609344 km shown, converters.js in-browser, common-distances table. Math checked: 10mi=16.09344, 100mi=160.9344, 60mph=96.56064 km/h."
+ }
+}

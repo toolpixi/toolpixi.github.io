@@ -1,0 +1,337 @@
+{
+  "background-remover": {
+    "competitors": [
+      "transparentbackground.org — 'Remove Background from Image Free Online | PNG Tool' (full-size PNG, no sign-up, browser-based)",
+      "cutbg.org — 'Background Remover — Remove Background from Image' (free and unlimited, runs in your browser, transparent PNG)",
+      "codeshack.io — 'Image Background Remover' (U-2-Net in browser, full resolution, no watermark; calls out remove.bg 612x612 free cap)",
+      "nextgdesign.com — 'Background Remover — Free Transparent PNG, No Upload'"
+    ],
+    "keywords": [
+      "remove background from image",
+      "background remover free online",
+      "transparent background maker",
+      "remove bg free no sign up",
+      "background remover no watermark",
+      "transparent PNG maker"
+    ],
+    "title": "Remove Background from Image Free Online | ToolPixi",
+    "meta": "Remove the background from any image free online — AI runs in your browser, no upload, no sign-up, no watermark. Download a full-size transparent PNG.",
+    "quick_answer_html": "<section class=\"section\"><h2>Remove background from image free — transparent PNG, no upload</h2>\n<p>Add a photo above and press <strong>Remove background</strong>: the AI finds the main subject — a person, product, pet or logo — and turns everything behind it transparent, ready to download as a PNG you can drop onto a white product page, a poster or another photo. There is no sign-up, no credit balance and no watermark, and the download is full size (long edge up to 4096 px), not a shrunken preview.</p>\n<p>Unlike most free background removers, your photo is never uploaded: the segmentation model (ISNet, the same family rembg uses) downloads once — about 46 MB, then cached — and runs inside your browser tab, so it can take a while on a phone. One image at a time, and one clear subject works best. Afterwards, shrink the cutout for an upload form with the <a href=\"/image-compressor/\">image compressor</a>, set exact pixels with the <a href=\"/image-resizer/\">image resizer</a>, or flatten it onto white via <a href=\"/png-to-jpg/\">PNG to JPG</a>.</p></section>",
+    "faqs": [
+      [
+        "How do I remove the background from an image for free?",
+        "Add your photo above, press Remove background, then download the transparent PNG. It is free with no sign-up and no watermark, and the AI runs in your browser so the photo is never uploaded."
+      ],
+      [
+        "Is this background remover really free, with no watermark?",
+        "Yes. There is no account, no credit system and no watermark, and the PNG downloads at full size (long edge capped at 4096 px) because the processing happens on your own device."
+      ],
+      [
+        "Does my photo get uploaded to a server?",
+        "No. The AI model (about 46 MB) downloads to your browser once and is cached; every cutout is then calculated locally, so your image never leaves your device."
+      ]
+    ],
+    "truth": "Current: title 'Background Remover — Remove Image Background Free Online' (no | ToolPixi), H1 'Background Remover'; build.py SEO_OVERRIDES yes, FAQ_TOPUPS yes, QUICK_ANSWER no. JS (assets/js/bg-remove.js): real AI — ISNet general-use int8 ONNX model self-hosted at /assets/models/isnet-general-use-int8.onnx, run via ONNX Runtime Web (wasm, 1 thread) entirely in-browser; model ~46 MB one-time download then cached. Single image only (files[0]), accept image/*; inference at 1024x1024, alpha matte applied to original, output PNG with transparency, long edge capped 4096px. No batch, no brush/erase-restore, no background colour replacement, no watermark, no sign-up. Slow on phones (status text warns)."
+  },
+  "jpg-to-pdf": {
+    "competitors": [
+      "filexl.com — 'Combine Images into One PDF: Merge JPG and PNG' (up to 100 pictures, drag to reorder, no upload)",
+      "pixellize.io — 'Image to PDF Converter Free, No Watermark' (merge JPG/PNG/WebP/HEIC into one PDF, no signup)",
+      "pdfcatalyst.com — 'JPG to PDF — combine images into one PDF' (lossless JPG re-embed, drag to reorder)",
+      "iformat.io — 'Combine Images into One PDF - Free Tool' (up to 50 images, fit-to-image or A4/Letter)"
+    ],
+    "keywords": [
+      "jpg to pdf",
+      "convert jpg to pdf online free",
+      "combine images into one pdf",
+      "images to pdf converter",
+      "multiple jpg to pdf",
+      "image to pdf no watermark"
+    ],
+    "title": "JPG to PDF — Convert & Combine Images into One PDF | ToolPixi",
+    "meta": "Convert JPG to PDF free online: combine multiple JPG, PNG or WebP images into one PDF, fit-to-image or A4 pages. No sign-up, no watermark, no upload.",
+    "quick_answer_html": "<section class=\"section\"><h2>Convert JPG to PDF online free — combine images into one PDF</h2>\n<p>Add your JPG photos above — PNG and WebP work too, mixed in the same batch — and each image becomes one page of a single PDF, in the order you added them. Choose <strong>Fit to image</strong> and every page is exactly the photo's size with no white borders (a 3000 × 2000 px photo makes a 2250 × 1500 pt page); choose <strong>A4</strong> and each photo is centred on a standard A4 page with margins, the right choice for documents you will print or submit.</p>\n<p>JPG and PNG files are embedded exactly as they are — no re-compression, so there is no quality loss and the PDF is roughly the sum of your image sizes: ten 3 MB phone photos make about a 30 MB PDF. Everything is built in your browser with no sign-up and no watermark, so ID scans and certificates never leave your device. Too big to email afterwards? Run it through <a href=\"/compress-pdf/\">compress PDF</a>; joining two finished files is <a href=\"/merge-pdf/\">merge PDF</a>, and the reverse trip is <a href=\"/pdf-to-jpg/\">PDF to JPG</a>.</p></section>",
+    "faqs": [
+      [
+        "How do I convert JPG to PDF online for free?",
+        "Add your JPG images above, pick fit-to-image or A4 pages, and press Create PDF. The file downloads straight away — free, with no sign-up, no watermark and no upload."
+      ],
+      [
+        "Can I combine multiple images into one PDF?",
+        "Yes. Add as many JPG, PNG or WebP images as you need and each becomes one page of a single PDF, in the order you added them. Add them in page order, as there is no drag-to-reorder step."
+      ],
+      [
+        "Will converting JPG to PDF lose quality?",
+        "No. JPG and PNG images are embedded into the PDF exactly as they are, with no second compression pass, so the pages are as sharp as the originals."
+      ]
+    ],
+    "truth": "Current: title 'JPG to PDF Converter — Free Online, No Sign-Up | ToolPixi', H1 'JPG to PDF Converter'; build.py SEO_OVERRIDES NO, FAQ_TOPUPS yes, QUICK_ANSWER no. JS (pdf-tools.js, pdf-lib): accept image/jpeg,image/png,image/webp, multiple, accumulates across drops, clear button; NO reorder/rotate UI (order = add order). JPG/PNG embedded byte-for-byte (embedJpg/embedPng, lossless); WebP re-encoded to JPEG q0.92 via canvas. Page modes: fit = page px*0.75 pt (96dpi), A4 = centred, 36pt margins, never upscales (scale capped at 1). Output images-to-pdf.pdf, no watermark/sign-up/upload. No stated file-count/size cap in code."
+  },
+  "image-compressor": {
+    "competitors": [
+      "1mbcompress.com — 'Compress Image to Exact KB Size' (50KB/100KB/200KB/500KB/custom, binary search, batch up to 20)",
+      "quicktoolsultra.com — 'Image Compressor – Compress to 50KB, 100KB' (exact KB for exam/job forms, no upload)",
+      "imagemagixonline.com — 'Image Compressor: Reduce Image Size in KB Online' (target-size mode, 10KB-2MB presets)",
+      "gecdesigns.com — 'Image Compressor – Compress JPG, PNG & WebP to 100KB Free' (exact target KB, batch 40)"
+    ],
+    "keywords": [
+      "compress image to 50kb",
+      "compress image to 100kb",
+      "image compressor online free",
+      "reduce image size in kb",
+      "compress jpg to 200kb",
+      "photo size reducer for form"
+    ],
+    "title": "Compress Image to 50KB, 100KB or 200KB Online | ToolPixi",
+    "meta": "Compress an image to an exact size — 20KB, 50KB, 100KB, 200KB, 500KB, 1MB or any KB you type. Free, no sign-up, photo never leaves your device.",
+    "quick_answer_html": "<section class=\"section\"><h2>Compress image to 50KB, 100KB or any exact KB size</h2>\n<p>Pick the limit your form demands — 20KB for a signature, 50KB for a passport photo, 100KB for most job and exam applications, 200KB, 500KB, 1MB, or type any custom KB target — add your image, and the compressor finds the highest JPEG quality that fits under that ceiling. A 4 MB phone photo squeezed to 100KB comes out about 97.6% smaller, and if quality alone cannot reach the target, the dimensions shrink step by step until it fits.</p>\n<p>It works on one image at a time, entirely in your browser: no upload, no sign-up, no watermark. Two honest details — the output is always a JPG (transparent PNG areas become white), and if your image is already under the target you get your original file back unchanged rather than a bigger re-encode. Preset pages exist for the two commonest limits: <a href=\"/compress-image-to-50kb/\">compress image to 50KB</a> and <a href=\"/compress-image-to-100kb/\">compress image to 100KB</a>; for exact pixel dimensions instead of file size, use the <a href=\"/image-resizer/\">image resizer</a>.</p></section>",
+    "faqs": [
+      [
+        "How do I compress an image to 100KB or 50KB?",
+        "Choose the 100KB or 50KB preset above (or type a custom KB target), add your image and press Compress image. The tool automatically finds the best quality that fits under the limit and shows the before/after sizes before you download."
+      ],
+      [
+        "Will compressing to an exact KB size ruin the quality?",
+        "It keeps the highest quality that fits your target, so a 50KB passport photo stays clear at form size. Very small targets on busy, detailed photos can show softness — that is the physical floor of JPEG, and the tool tells you the real resulting size."
+      ],
+      [
+        "Is the image compressor free and private?",
+        "Yes — free, no sign-up, no watermark, and compression runs in your browser, so your photo is never uploaded to a server."
+      ]
+    ],
+    "truth": "Current: title 'Image Compressor to 20KB, 50KB, 100KB, 200KB or 1MB' (no | ToolPixi), H1 'Compress Image to 50KB, 100KB, 200KB or 1MB'; build.py SEO yes, FAQ yes, QUICK_ANSWER yes (parent may replace). JS (image-tools.js tpCompressToKB): chips 20/50/100/200/500/1024KB + custom; SINGLE image only (multiple:false) — competitors batch, do not claim batch. Binary-search JPEG quality 0.04-0.95 at full size (7 steps), then downscale rounds (max 6, floor scale 0.09); target = KB*1024 bytes; stops early within 92-100% of target. Output always JPG on white background (transparency lost), name *-compressed.jpg. If original already <= target or re-encode bigger, returns original unchanged with note. No upload/watermark/sign-up."
+  },
+  "webp-to-jpg": {
+    "competitors": [
+      "unsentools.com — 'WebP to JPG converter free online, no upload' (batch, ZIP download)",
+      "devapt.com — 'WebP to JPG Converter – Free, Batch, No Upload' (quality setting, ZIP)",
+      "nimzoa.com — 'WebP to JPG Converter – Free Online' (batch up to 30, quality 1-100, background colour)",
+      "xconvert.com — 'WebP Converter — Convert WebP Files Online Free' (server-side, batch ZIP)"
+    ],
+    "keywords": [
+      "webp to jpg",
+      "convert webp to jpg online free",
+      "webp to jpeg converter",
+      "batch webp to jpg",
+      "webp image won't open",
+      "save webp as jpg"
+    ],
+    "title": "WebP to JPG Converter — Free Online, Batch | ToolPixi",
+    "meta": "Convert WebP to JPG online free — batch-convert saved .webp images into JPGs every app, printer and upload form accepts. No sign-up, nothing uploaded.",
+    "quick_answer_html": "<section class=\"section\"><h2>Convert WebP to JPG online free — batch, no upload</h2>\n<p>Saved an image from a website and got a .webp file your app, printer or upload form refuses to open? Add one WebP image or a whole batch above, pick a quality — 95% best, 92% high, 85% balanced or 75% smaller file — and each one downloads as a standard JPG that works everywhere. Conversion runs in your browser, so nothing is uploaded and there is no sign-up or watermark.</p>\n<p>Two things worth knowing: JPG has no transparency, so see-through areas of a WebP become white, and an animated WebP converts to a single still JPG frame. Converting back also cannot restore detail the original WebP compression already discarded — 92% quality keeps the re-encode effectively invisible. Need the transparency kept? Use <a href=\"/webp-to-png/\">WebP to PNG</a> instead; going the other way for a faster website is <a href=\"/png-to-webp/\">PNG to WebP</a>, and oversized results shrink with the <a href=\"/image-compressor/\">image compressor</a>.</p></section>",
+    "faqs": [
+      [
+        "How do I convert WebP to JPG for free?",
+        "Add your .webp files above, choose a quality (92% suits most photos) and press Convert & download. Each image saves as a JPG — free, with no sign-up and no upload."
+      ],
+      [
+        "Can I convert multiple WebP files to JPG at once?",
+        "Yes. Select or drop a whole batch of WebP images together and they convert one after another, each downloading as its own JPG file."
+      ],
+      [
+        "Why won't my WebP image open, and will JPG fix it?",
+        "WebP is a web format many desktop apps, printers and upload forms still reject. JPG opens in virtually every app and form, which is exactly what this conversion gives you."
+      ]
+    ],
+    "truth": "Current: title 'WebP to JPG Converter — Free Online | ToolPixi', H1 same minus brand; build.py SEO yes, FAQ yes, QUICK_ANSWER no. JS (image-tools.js img-convert, data-mime image/jpeg): accept image/* multiple=true, batch converts sequentially, EACH file downloads individually (250ms apart) — NO ZIP. Quality select 95/92/85/75%. Canvas draw at scale 1 (original dimensions), white background (transparency -> white), animated WebP -> first frame only (canvas). Wrong-mime blob guard. No sign-up/watermark/upload. Note: accept is image/* so any image converts to JPG, not only WebP."
+  },
+  "resume-builder": {
+    "competitors": [
+      "letterandcv.com — 'Free Resume Builder, No Account Needed' (live preview, selectable-text PDF, no watermark)",
+      "cvbyte.com — 'Free Resume Builder: No Sign-Up, No Watermark' (instant PDF download, unlimited resumes)",
+      "resumeearth.com — 'Free Resume Builder — No Sign-Up, No Payment' (PDF/Word, no watermark)",
+      "polyatic.com — 'Free Resume Builder: No Sign-Up, Free PDF Download' (PDF + DOCX, saved in browser)"
+    ],
+    "keywords": [
+      "free resume builder",
+      "resume builder no sign up",
+      "cv maker online free download pdf",
+      "make resume online free no watermark",
+      "resume builder download pdf"
+    ],
+    "title": "Free Resume Builder — Download PDF, No Sign-Up | ToolPixi",
+    "meta": "Free resume builder with live preview: fill in your details, pick Modern, Classic or Minimal, and download a clean A4 PDF. No sign-up, no watermark.",
+    "quick_answer_html": "<section class=\"section\"><h2>Free resume builder — make a resume online, download the PDF</h2>\n<p>Type your name, job title, contact details, summary, work experience, education and skills into the form and watch a clean A4 resume build itself in the live preview beside it. Pick one of three templates — <strong>Modern</strong> with a coloured header band, <strong>Classic</strong> formal serif, or <strong>Minimal</strong> light and spare — set your accent colour, add as many jobs and qualifications as you need, then download the PDF in one click.</p>\n<p>There is no account to create, no email wall and no watermark, and the PDF is real selectable text (not a picture of text), so recruiters and applicant-tracking software can read it. Everything is generated in your browser — your work history is never uploaded — but nothing is saved either, so download the PDF before closing the tab. Billing a client for the work instead? The <a href=\"/invoice-generator/\">invoice generator</a> makes the matching PDF invoice; scanned certificates join the application via <a href=\"/jpg-to-pdf/\">JPG to PDF</a>.</p></section>",
+    "faqs": [
+      [
+        "Is this resume builder really free, with no watermark?",
+        "Yes. All three templates download as a clean A4 PDF with no watermark, no trial and no payment step — the PDF is made in your browser, so there is no download to hold hostage."
+      ],
+      [
+        "Do I need to create an account or sign up?",
+        "No. There is no sign-up and no email field. Open the builder, type your details, and download the PDF; nothing you type is uploaded to a server."
+      ],
+      [
+        "Can I download my resume as a PDF?",
+        "Yes — one click downloads an A4 PDF with real selectable text, named after you, ready to attach to an application or print. Word/DOCX export is not offered; PDF is the format employers ask for."
+      ]
+    ],
+    "truth": "Current: title 'Resume Builder — Free CV Maker, Download PDF, No Sign-Up' (no | ToolPixi), H1 'Resume Builder'; build.py SEO yes, FAQ yes, QUICK_ANSWER no. JS (resume.js + jsPDF): fields name/title/email/phone/location/website/summary/skills, repeatable experience + education entries, 3 templates (modern/classic/minimal), accent colour picker, live HTML preview, A4 PDF with real text, multi-page flow (addPage at y>282), filename <name>-resume.pdf. NO photo upload, NO DOCX/TXT export, NO localStorage autosave (grep: none) — closing tab loses work, NO ATS check, no AI writing. No sign-up/watermark/upload."
+  },
+  "invoice-generator": {
+    "competitors": [
+      "invoicewithme.com — 'Free Invoice Generator · No Signup · No Watermark · PDF'",
+      "nethustler.com — 'Free Invoice Generator (No Sign-Up, Instant PDF)' (freelancers, 50+ currencies)",
+      "invoicing.solutions — 'Free Invoice Generator — Make a PDF Invoice Online' (live total, no email wall)",
+      "freeinvoicecreatortool.com — 'Free Invoice Creator – Create & Download PDF Invoices Online' (tax/discount, no watermark)"
+    ],
+    "keywords": [
+      "free invoice generator",
+      "invoice generator online no sign up",
+      "create invoice pdf free",
+      "invoice maker for freelancers",
+      "make an invoice online free"
+    ],
+    "title": "Free Invoice Generator — PDF Invoice Maker | ToolPixi",
+    "meta": "Free invoice generator: add your details and items, tax and discount worked out live, download a professional PDF invoice. No sign-up, no watermark.",
+    "quick_answer_html": "<section class=\"section\"><h2>Free invoice generator — create an invoice PDF online, no sign-up</h2>\n<p>Fill in who the invoice is from, who it bills, the invoice number and dates, then list each item with its quantity and rate — subtotal, discount, tax and total due are worked out live as you type. For example, 2 × $150 plus 1 × $80 gives a $380 subtotal; a 10% discount takes it to $342, and 10% tax on that makes the total due $376.20. Press download and a clean, professional A4 PDF invoice saves instantly.</p>\n<p>It bills in eight currencies (USD, EUR, GBP, INR, PKR, AED, AUD, CAD), defaults the due date to 14 days out, and takes payment notes for your bank details. There is no sign-up, no watermark and no invoice limit, and nothing you type is uploaded — the PDF is built in your browser. Honest limits: no logo upload and no saved client list, so each invoice starts from the form. Applying for the work first? Build the CV with the <a href=\"/resume-builder/\">resume builder</a>; attaching receipts to the invoice is a job for <a href=\"/merge-pdf/\">merge PDF</a>.</p></section>",
+    "faqs": [
+      [
+        "Is this invoice generator really free?",
+        "Yes — completely. Make as many invoices as you like and download each as a PDF with no watermark, no trial and no account. Everything runs in your browser."
+      ],
+      [
+        "How do I create an invoice online for free?",
+        "Enter your details and your client's, add each item with quantity and rate, set tax or discount if they apply, then download the PDF. Totals calculate as you type, and the due date defaults to 14 days from today."
+      ],
+      [
+        "Can I add tax and a discount to the invoice?",
+        "Yes. Enter a discount percentage and a tax percentage and both are applied in order — discount first, then tax on the discounted amount — and shown as separate lines on the PDF."
+      ]
+    ],
+    "truth": "Current: title 'Invoice Generator — Free PDF Invoice Maker, No Sign-Up' (no | ToolPixi), H1 'Invoice Generator'; build.py SEO yes, FAQ yes, QUICK_ANSWER yes (parent may replace). JS (invoice.js + jsPDF): from/bill-to free text, invoice number (default INV-001 in PDF), issued/due dates (today/+14d default), repeatable items desc/qty/rate, discount % then tax % on discounted subtotal (verified example 380->342->376.20), 8 currencies USD/EUR/GBP/INR/PKR/AED/AUD/CAD, notes field, A4 PDF, filename from invoice number. NO logo, NO templates choice, NO saved clients/history/localStorage, NO payment link/QR, single accent colour fixed teal. No sign-up/watermark/upload."
+  },
+  "meme-generator": {
+    "competitors": [
+      "toolboxday.com — 'Meme Generator – Drag Text Anywhere, No Watermark, Free' (own photo, PNG/JPG)",
+      "madegooddesigns.com — 'Free Meme Generator (No Watermark)' (top/bottom Impact text, no sign-up)",
+      "motionshine.com — 'Meme Generator: Captions, Stickers and Panels, No Watermark'",
+      "optipix.art — 'Meme Generator - Free, No Upload' (how to make a meme with my own picture)"
+    ],
+    "keywords": [
+      "meme generator",
+      "make a meme online free",
+      "meme maker own photo",
+      "meme generator no watermark",
+      "add text to image meme"
+    ],
+    "title": "Meme Generator — Make Memes Free, No Watermark | ToolPixi",
+    "meta": "Free meme generator: add your own photo or pick a built-in scene, write bold top and bottom text, download a clean 800×800 PNG. No watermark, no sign-up.",
+    "quick_answer_html": "<section class=\"section\"><h2>Meme generator — make a meme with your own picture, free</h2>\n<p>Drop in your own photo — or start from a built-in scene (sunset, stage spotlight, ocean, chalkboard or plain) — type the classic top and bottom text, and download the meme as a clean 800 × 800 PNG. The text is set in heavy capitals with a black outline, wraps automatically over up to three lines, and you control the size (30–96 px) and colour. No watermark, no sign-up, and your photo never leaves your device.</p>\n<p>One honest difference from the big meme sites: there is no library of famous film/TV templates here — those pictures belong to someone else — so the meme is built from your photo or an original drawn scene, which also means it is safe to post anywhere. Your photo is centre-cropped to fill the square, so keep the subject near the middle. Afterwards, animate a set of memes with the <a href=\"/gif-maker/\">GIF maker</a>, or shrink the file for a chat app with the <a href=\"/image-compressor/\">image compressor</a>.</p></section>",
+    "faqs": [
+      [
+        "How do I make a meme with my own picture?",
+        "Drop your photo into the box above, type the top and bottom text, adjust the size and colour, then download the PNG. The photo is centre-cropped to a square and is never uploaded anywhere."
+      ],
+      [
+        "Is this meme generator free and without watermark?",
+        "Yes. No account, no subscription and no watermark on the downloaded 800 × 800 PNG — the meme is drawn in your browser, so there is nothing to charge for."
+      ],
+      [
+        "Does it have famous meme templates?",
+        "No — deliberately. Instead of copied film and TV stills, you use your own photo or one of five built-in drawn scenes, so the result is original and safe to share."
+      ]
+    ],
+    "truth": "Current: title 'Meme Generator — Make Memes Online Free, No Watermark' (no | ToolPixi), H1 'Meme Generator'; build.py SEO yes, FAQ yes, QUICK_ANSWER yes (parent may replace). JS (meme.js canvas): fixed 800x800 output PNG only (no JPG), own photo centre-crop cover OR 5 code-drawn scenes (sunset/stage/ocean/chalk/plain), top+bottom text only, uppercase Arial Black 900, black outline, wrap max 3 lines each, size slider 30-96px, colour picker. NO template library, NO drag-text, NO stickers/panels, NO caption-bar style. No watermark/sign-up/upload."
+  },
+  "gif-maker": {
+    "competitors": [
+      "utilitykit.tools — 'GIF Maker from Images — Free Online Animated GIF Creator' (frame delay, loop, no watermark)",
+      "quickimagefix.com — 'GIF Maker — Make a GIF from Images or Video' (100ms smooth, 500ms-1s slideshow)",
+      "galaxyoftools.com — 'Images to GIF Maker' (per-frame delay, drag to reorder, no upload)",
+      "pixbloom.org — 'GIF Maker: Free Online Animated GIF from Images' (2+ images, width 240-800px)"
+    ],
+    "keywords": [
+      "gif maker",
+      "make gif from images online free",
+      "images to gif converter",
+      "animated gif maker no watermark",
+      "photo slideshow gif"
+    ],
+    "title": "GIF Maker — Make a GIF from Images Free Online | ToolPixi",
+    "meta": "Free GIF maker: turn photos into a looping animated GIF, set frame timing and width, download instantly. No sign-up, no watermark, nothing uploaded.",
+    "quick_answer_html": "<section class=\"section\"><h2>Make a GIF from images online free — animated GIF maker</h2>\n<p>Add at least two images above and they become the frames of a looping animated GIF, playing in the order you added them. Set how long each frame stays on screen — 60 ms for fast stop-motion up to 1200 ms for a slow slideshow, 400 ms by default, so ten photos at the default make a 4-second loop — pick a width (320 px for chats, 480 px balanced, 640 px large), and the finished GIF downloads automatically with a preview and file size.</p>\n<p>Every frame is centre-cropped to one shared size taken from the first image's shape, so photos of the same shape work best, and the same delay applies to all frames. Encoding happens in your browser: no upload, no sign-up, no watermark. GIFs hold at most 256 colours per frame, so photographic GIFs get heavy fast — fewer frames and the 320 px width keep chat apps happy. Starting from a clip instead? Use <a href=\"/video-to-gif/\">video to GIF</a>; shrinking the source photos first is the <a href=\"/image-compressor/\">image compressor</a>'s job.</p></section>",
+    "faqs": [
+      [
+        "How do I make a GIF from several images?",
+        "Add two or more images above, set the frame delay and width, then press Create GIF. The frames play in the order added, the GIF loops forever, and it downloads automatically — free, with no sign-up or watermark."
+      ],
+      [
+        "What frame delay should I choose?",
+        "Around 100 ms per frame looks like quick, smooth motion; the 400 ms default suits photo slideshows; 500–1200 ms gives viewers time to read text or study each picture. Ten frames at 400 ms make a 4-second loop."
+      ],
+      [
+        "Is the GIF maker free, and are my images uploaded?",
+        "Yes, free with no watermark and no account. Frames are encoded in your browser, so your images are never uploaded to a server."
+      ]
+    ],
+    "truth": "Current: title 'GIF Maker — Make a GIF from Images Online Free | ToolPixi', H1 'GIF Maker'; build.py SEO yes, FAQ yes, QUICK_ANSWER yes (parent may replace). JS (gif-maker.js + gif.js workers): images only (no video input on this page), min 2 frames, NO reorder (add order, remove button only), uniform delay slider 60-1200ms step20 default 400, width select 320/480/640, height from first image aspect, frames centre-crop cover onto black, quality 10, repeat 0 (loops forever, no loop-count option), auto-downloads animation.gif + preview. No watermark/sign-up/upload. No frame-count cap in code."
+  },
+  "barcode-generator": {
+    "competitors": [
+      "motionshine.com — 'Free Barcode Generator: EAN, UPC, Code 128 and More' (check digits added, PNG/SVG/PDF)",
+      "sometools.com — 'Barcode Generator' (UPC/EAN/Code 128/Code 39, auto check digit, PNG/SVG)",
+      "incredible.tools — 'Free barcode generator: UPC, EAN, Code 128' (check-digit calculation, print-ready)",
+      "heavytoolz.com — 'Free Online Barcode Generator: UPC, EAN & More' (type 11 digits UPC / 12 EAN, last digit added)"
+    ],
+    "keywords": [
+      "barcode generator",
+      "free barcode generator online",
+      "ean-13 barcode generator",
+      "upc barcode maker",
+      "code 128 generator",
+      "barcode maker download png"
+    ],
+    "title": "Free Barcode Generator — EAN, UPC, Code 128 | ToolPixi",
+    "meta": "Free online barcode generator: type a number, pick Code 128, EAN-13, UPC-A, Code 39 or ITF-14, check digit added for you. Download PNG or SVG, no sign-up.",
+    "quick_answer_html": "<section class=\"section\"><h2>Free barcode generator — EAN-13, UPC-A and Code 128 online</h2>\n<p>Pick the barcode type your scanner reads, type the number or text, and download the barcode as a print-ready PNG (rendered at 3× size) or a sharp SVG for design and label software. <strong>EAN-13</strong> is the retail code used worldwide and <strong>UPC-A</strong> its US/Canada counterpart; <strong>Code 128</strong> holds letters, numbers and symbols for stock, shipping and asset labels; <strong>Code 39</strong> suits badges and industrial tags; <strong>ITF-14</strong> marks shipping cartons.</p>\n<p>The check digit is worked out for you: type 12 digits for EAN-13 — for example 590123412345 — and the generator appends the correct 13th digit (7) and tells you the full encoded value; type all 13 and it verifies them instead. Bar width, height, colours and the printed number underneath are all adjustable. One honest limit: this draws a barcode for a number you already have — official retail numbers come from GS1, while internal labels can use any Code 128 value free. For phone-scannable links instead, use the <a href=\"/qr-code-generator/\">QR code generator</a>; printing the barcode on a bill is easiest via the <a href=\"/invoice-generator/\">invoice generator</a>'s PDF.</p></section>",
+    "faqs": [
+      [
+        "Is this barcode generator really free?",
+        "Yes. Every barcode type and both downloads (PNG and SVG) are free with no account, no watermark and no limit, and the barcodes can be used commercially."
+      ],
+      [
+        "Which barcode type should I choose?",
+        "EAN-13 for products sold in shops worldwide, UPC-A for US and Canadian retail, Code 128 for your own stock/shipping/asset labels with letters and numbers, Code 39 where a system asks for it, and ITF-14 for outer shipping cartons."
+      ],
+      [
+        "Do I need to calculate the check digit myself?",
+        "No. Type 12 digits for EAN-13, 11 for UPC-A or 13 for ITF-14 and the final check digit is calculated and added for you; type the full number and it is verified instead."
+      ]
+    ],
+    "truth": "Current: title 'Barcode Generator — Free Online Barcode Maker | ToolPixi', H1 'Barcode Generator'; build.py SEO yes, FAQ yes, QUICK_ANSWER no. JS (barcode.js + JsBarcode): 5 formats only CODE128/EAN13/UPC/CODE39/ITF14 (no EAN-8/ISBN/2D), single barcode at a time (no batch/list), validation with plain-English errors, check digit auto-added/verified with encoded-value note, Code128 cap 80 chars, Code39 auto-uppercase, bar width/height presets, fg/bg colour, show/hide value text, downloads PNG at 3x scale + SVG. No PDF/label sheet, no scan-back verification. No sign-up/watermark; value never uploaded."
+  },
+  "favicon-generator": {
+    "competitors": [
+      "iconeditor.org — 'Favicon Generator – Make favicon.ico Online' (PNG/JPG/WebP/SVG to favicon.ico 16/32/48)",
+      "static.app — 'Free Favicon Generator - favicon.ico & App Icons' (multi-size ico, PNG 16-512, link tags)",
+      "logofoundry.app — 'Free Favicon Generator – PNG/SVG to ICO, All Sizes' (favicon.ico 16/32/48 + apple/android icons)",
+      "sofritools.com — 'Favicon Generator — Free .ico + PNG, No Upload' (multi-size ico 16-256)"
+    ],
+    "keywords": [
+      "favicon generator",
+      "png to ico converter",
+      "make favicon.ico online free",
+      "favicon maker from image",
+      "convert png to favicon"
+    ],
+    "title": "Favicon Generator — PNG to ICO, Free Online | ToolPixi",
+    "meta": "Make a favicon.ico from any PNG, JPG or WebP image free online — one .ico with 16×16 to 256×256 sizes inside. No sign-up, image never leaves your browser.",
+    "quick_answer_html": "<section class=\"section\"><h2>Favicon generator — convert PNG to ICO (favicon.ico) free</h2>\n<p>Add your logo or image above — PNG, JPG or WebP — and press Generate to download a real <strong>favicon.ico</strong>: a genuine multi-size ICO container holding seven sizes in one file, 16, 24, 32, 48, 64, 128 and 256 pixels, so browser tabs, bookmarks and Windows shortcuts each pick the size they need instead of badly resampling one image. It is not a renamed PNG, and it is built entirely in your browser — no sign-up, no watermark, nothing uploaded.</p>\n<p>Your image is centre-cropped to a square automatically, so a square source of at least 256 × 256 px (512 × 512 for the sharpest result) works best, and bold, simple shapes survive the 16 × 16 tab size while fine detail turns to mush. Drop the file at your site root as /favicon.ico and browsers find it even without HTML; add a link tag in your head to point at it explicitly. Honest limit: this makes the .ico only — no apple-touch-icon, manifest or PNG package. Need a single-size Windows icon instead? That is <a href=\"/png-to-ico/\">PNG to ICO</a>; preparing the square source first is the <a href=\"/image-resizer/\">image resizer</a>'s job.</p></section>",
+    "faqs": [
+      [
+        "How do I convert a PNG or JPG to favicon.ico?",
+        "Add your PNG, JPG or WebP image above and press Generate favicon.ico. The download is a real multi-size .ico containing 16, 24, 32, 48, 64, 128 and 256 pixel versions — free, with no sign-up and no upload."
+      ],
+      [
+        "What size image should I use for a favicon?",
+        "A square image of at least 256 × 256 pixels, ideally 512 × 512, with a bold simple design. Non-square images are centre-cropped to a square automatically."
+      ],
+      [
+        "Where do I put the favicon.ico file?",
+        "Place it at your website root so it is reachable at yoursite.com/favicon.ico — browsers request that path automatically — and optionally add a link rel=\"icon\" tag in your page head pointing to it."
+      ]
+    ],
+    "truth": "Current: title 'Favicon Generator — PNG to ICO, Free Online | ToolPixi', H1 'Favicon Generator — PNG to ICO'; build.py SEO yes, FAQ yes, QUICK_ANSWER no. JS (image-tools.js favicon-gen + tpBuildIco): accept PNG/JPEG/WebP single file (NO SVG/GIF), centre-crop square, real ICO container (ICONDIR+entries, BMP frames <=48px, PNG frames above), sizes [16,24,32,48,64,128,256] all in one favicon.ico. NO standalone PNG downloads, NO apple-touch-icon/manifest/link-tag output, NO padding/background options, NO pixel editor. No sign-up/watermark/upload."
+  }
+}

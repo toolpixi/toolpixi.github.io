@@ -1,0 +1,443 @@
+{
+ "age-on-date": {
+  "competitors": [
+   "davidcelestin.com — 'Chronological Age Calculator'; quick answer with default dates, 'Show the maths', school cutoff/test date framing (https://davidcelestin.com/us/en/tools/calculators/age-calculator/)",
+   "minutecalc.com — title 'How Old Was I Calculator'; H2 'How to Calculate How Old You Were on a Past Date', worked-example table (https://minutecalc.com/how-old-was-i-calculator/)",
+   "vsthiran.com — title 'Free Age Calculator Online'; 'Age as of' defaults to today, cutoff/visa/insurance use cases, no sign-up (https://www.vsthiran.com/tools/calculators/age-calculator)",
+   "donein5s.com — 'Age in Years, Months and Days on Any Date'; form/cutoff framing, worked examples table (https://donein5s.com/blog/age-in-years-months-and-days/)"
+  ],
+  "keywords": [
+   "age on a specific date",
+   "how old was i on",
+   "how old will i be on",
+   "age calculator by date of birth",
+   "exact age years months days",
+   "age as of date calculator"
+  ],
+  "title": "Age on a Specific Date Calculator — How Old Was I? | ToolPixi",
+  "meta": "How old were you, or will you be, on a specific date? Enter a date of birth and any past or future date for the exact age in years, months and days. Free.",
+  "quick_answer_html": "<section class=\"section\"><h2>How old was I on a specific date?</h2><p>Enter the date of birth and the date you want the age on — a school cutoff, an exam day, a wedding, any past or future date — and press <strong>Calculate age on that date</strong>. The answer counts whole years first, then whole calendar months, then the days left over, and underneath it gives the same age as total days, weeks, months and hours, plus the next birthday after that date. Worked example: born 15 June 2000, the age on 11 December 2026 is <strong>26 years, 5 months, 26 days</strong> — 26 full years to 15 June 2026, 5 full months to 15 November, then 26 more days — which is <strong>9,675 days</strong> in total.</p><p>This is the question plain age calculators skip: not your age today, but your age on the one date a form, eligibility rule or memory actually asks about. The 'on' date can be before today (how old was I when…?) or after it (how old will I be when…?), and the counting uses real month lengths and leap years, so a boundary result is exact rather than rounded. For your age right now use the <a href=\"/age-calculator/\">Age Calculator</a>, to compare two people use the <a href=\"/age-difference-calculator/\">Age Difference Calculator</a>, and to find which weekday a date fell on use the <a href=\"/weekday-calculator/\">Weekday Calculator</a>.</p></section>",
+  "faqs": [
+   [
+    "How do I calculate how old I was on a specific date?",
+    "Enter your date of birth and the date in question above. The calculator counts full years to your last birthday before that date, then full calendar months, then the remaining days — so born 15 June 2000, you were 26 years, 5 months and 26 days old on 11 December 2026."
+   ],
+   [
+    "Can I work out how old I will be on a future date?",
+    "Yes. Pick any future date — a birthday, a retirement date, an event — and the same counting gives your exact age on that day in years, months and days, plus total days lived by then."
+   ],
+   [
+    "How is age counted for someone born on 29 February?",
+    "By calendar arithmetic: in a non-leap year the full year completes on 1 March, so someone born 29 February 2000 turns exactly 26 on 1 March 2026. Official rules for leap-day birthdays vary by country and purpose, so check the governing rule for a legal boundary."
+   ]
+  ],
+  "truth": "JS dates.js tpAgeYMD: whole years/months/days with real prev-month length borrow; outputs total days, floor weeks, total months (y*12+m), hours=days*24, born weekday, next birthday from on-date + days away. Error if on-date before DOB. Verified born 2000-06-15 on 2026-12-11 = 26y5m26d, 9675 days; leap 2000-02-29 on 2026-03-01 = 26y0m0d (node run of page JS)."
+ },
+ "days-between-dates": {
+  "competitors": [
+   "timecalculator.ca — title 'Date Calculator: Days Between Dates'; 'Include the end date' checkbox, inclusive vs exclusive H2, formula lines (https://www.timecalculator.ca/date-calculator/)",
+   "atlascalcs.com — 'Days Between Dates Calculator — Exact Day Count & Breakdown'; Count End Day toggle, weeks/business split (https://www.atlascalcs.com/days-between-calculator)",
+   "microdeck.tools — 'Days Between Dates Calculator — Age, Tenure & Duration'; inclusive vs exclusive examples table (https://microdeck.tools/tools/age-tenure-date-duration-calculator/)",
+   "allinonecalculator.net — 'Days Between Dates Calculator'; formula total=|end-start|, inclusive +1, worked example 163 days (https://allinonecalculator.net/date-time/days-between-dates-calculator)"
+  ],
+  "keywords": [
+   "days between dates calculator",
+   "how many days between two dates",
+   "date difference calculator",
+   "days between dates inclusive",
+   "count days between dates",
+   "how many weeks between two dates"
+  ],
+  "title": "Days Between Dates Calculator — Exact Count, Free | ToolPixi",
+  "meta": "How many days between two dates? Count the exact days, weeks, months and hours between any two dates, with optional inclusive counting. Free, no sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>How many days are there between two dates?</h2><p>Pick the first and second date and press <strong>Count the days</strong> — the order does not matter, the tool reports the exact calendar distance either way and tells you which date is later. The headline is whole days; underneath, the same span is shown in weeks, months, years and hours. Worked example: from 1 January 2026 to 11 December 2026 is <strong>344 days</strong> — 49.1 weeks, or 8,256 hours. That is the standard count, where the end date itself is not counted: from 1 January to 2 January is 1 day, because one midnight passes between them.</p><p>If both the first and last day belong to the period — a holiday, a contract, a school term — tick <strong>Include both the first and last day (+1)</strong> and the same example becomes 345 days. Inclusive versus exclusive is the one choice that changes the answer, so the checkbox makes it explicit instead of hiding it. Counting only working days? Use the <a href=\"/business-days-calculator/\">Business Days Calculator</a>. Counting down to a future date instead? Use <a href=\"/days-until/\">Days Until Any Date</a>, or add days to a date with the <a href=\"/date-calculator/\">Date Calculator</a>.</p></section>",
+  "faqs": [
+   [
+    "How do I count the days between two dates?",
+    "Subtract the earlier date from the later one: 11 December 2026 minus 1 January 2026 is 344 days. The calculator above does it for any pair of dates and also converts the span into weeks, months, years and hours."
+   ],
+   [
+    "Should I include the end date when counting days?",
+    "Only when both endpoints are part of the period, such as hotel nights counted as days away or a contract that says 'inclusive'. The standard gap count excludes the end date — 1 January to 2 January is 1 day — and the +1 checkbox switches to counting both days."
+   ],
+   [
+    "Does the order of the two dates matter?",
+    "No. Enter them either way round; the day count is the same and the result states which of the two dates falls later."
+   ]
+  ],
+  "truth": "JS tpDaysBetween = rounded start-of-day difference; headline abs(diff)+1 if inclusive; weeks days/7 (1dp), months days/30.44, years days/365.25, hours days*24; direction line. Verified 2026-01-01 to 2026-12-11 = 344 days, 49.1 weeks, 8256 hours; inclusive 345."
+ },
+ "days-until-christmas": {
+  "competitors": [
+   "widgetsfornotion.com — title 'Christmas Countdown 2026: Days Until Christmas'; '14 days left', sleeps/weeks/weekends boxes, key-dates table (https://www.widgetsfornotion.com/christmas-countdown)",
+   "maslonlabs.com — title 'How Many Days Until Christmas? Countdown in Days & Sleeps'; quick answer Friday Dec 25 2026, December calendar table (https://maslonlabs.com/tools/countdowns/how-many-days-until-christmas/)",
+   "calcatools.com — 'How Many Days Until Christmas? Live Countdown'; weekday-by-year table, sleeps explanation, worked example (https://calcatools.com/christmas-calculators/how-many-days-until-christmas/)",
+   "calculation-hub.com — 'Days Until Christmas: Countdown & Sleeps'; quick answers from Dec 1/Dec 24, days-vs-sleeps section (https://calculation-hub.com/date-time/christmas-countdown)"
+  ],
+  "keywords": [
+   "how many days until christmas",
+   "days until christmas 2026",
+   "how many sleeps until christmas",
+   "christmas countdown days",
+   "days left until christmas",
+   "when is christmas 2026"
+  ],
+  "title": "How Many Days Until Christmas? Live Countdown | ToolPixi",
+  "meta": "How many days until Christmas 2026? Christmas Day is Friday, 25 December — see the live countdown in days, hours, minutes and seconds. Free, no sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>How many days until Christmas 2026?</h2><p>Christmas Day 2026 falls on <strong>Friday, 25 December 2026</strong>, and the counter above shows the days left until then, ticking down live in days, hours, minutes and seconds on your own device clock. The big number counts calendar days — the midnights still to pass before Christmas morning — so it is also the number of sleeps left: on 11 December 2026 there are <strong>14 days and 14 sleeps</strong> to go, exactly two weeks, and on Christmas Eve there is 1 sleep left.</p><p>Because the countdown runs to midnight at the start of 25 December where you are, it reaches zero as Christmas Day begins in your time zone, and after the day passes it rolls over and starts counting to next year's Christmas automatically. Planning around the date — shopping deadlines, travel, school terms? Pair it with <a href=\"/days-until/\">Days Until Any Date</a> for your own deadline, count the working days left with the <a href=\"/business-days-calculator/\">Business Days Calculator</a>, or keep the festive timer open on the <a href=\"/christmas-countdown/\">Christmas Countdown</a> page.</p></section>",
+  "faqs": [
+   [
+    "How many days are there until Christmas 2026?",
+    "Count the calendar days from today to 25 December 2026. On 11 December 2026 that is 14 days — the live counter at the top of this page always shows today's exact number for your time zone."
+   ],
+   [
+    "How many sleeps until Christmas?",
+    "The same as the days left, because one sleep is one night before Christmas morning. Fourteen days out means 14 sleeps; on Christmas Eve, 24 December, there is exactly 1 sleep to go."
+   ],
+   [
+    "What day of the week is Christmas 2026?",
+    "Christmas Day, 25 December 2026, falls on a Friday. In 2027 it falls on a Saturday."
+   ]
+  ],
+  "truth": "JS fixed-event christmas: target Dec 25 local midnight, rolls to next year once passed; tpCountdownCells days=calendar days (midnights), h/m/s = remainder of today. Verified: 2026-12-25 is Friday, from 2026-12-11 = 14 days/2 weeks; 2027-12-25 Saturday."
+ },
+ "christmas-countdown": {
+  "competitors": [
+   "clevr.tools — title 'Days Until Christmas 2026: Live Countdown'; days/weeks/sleeps/weekdays boxes, FAQ 'How many sleeps until Christmas?' (https://www.clevr.tools/christmas-countdown)",
+   "widgetsfornotion.com — 'Christmas Countdown 2026: Days Until Christmas'; sleeps/weeks/weekends/hours boxes, milestone dates (https://www.widgetsfornotion.com/christmas-countdown)",
+   "maslonlabs.com — 'How Many Days Until Christmas? Countdown in Days & Sleeps'; live d/h/m/s counter, December 2026 calendar (https://maslonlabs.com/tools/countdowns/how-many-days-until-christmas/)",
+   "calcatools.com — 'How Many Days Until Christmas? Live Countdown'; year-by-year weekday table 2026 Friday, 2027 Saturday (https://calcatools.com/christmas-calculators/how-many-days-until-christmas/)"
+  ],
+  "keywords": [
+   "christmas countdown",
+   "christmas countdown 2026",
+   "countdown to christmas",
+   "how many days until christmas",
+   "sleeps until christmas",
+   "christmas timer"
+  ],
+  "title": "Christmas Countdown 2026 — Days, Hours & Seconds | ToolPixi",
+  "meta": "Christmas countdown 2026: live timer to Christmas Day, Friday 25 December 2026, in days, hours, minutes and seconds. Free — open it and it is already counting.",
+  "quick_answer_html": "<section class=\"section\"><h2>Christmas countdown 2026: how long is left?</h2><p>The timer above is counting down live to <strong>Christmas Day — Friday, 25 December 2026</strong> — in days, hours, minutes and seconds, using your own device clock so it hits zero at midnight at the start of 25 December exactly where you are. The days figure counts the midnights still to come, which is why it matches the sleeps children ask about: on 11 December 2026 the countdown reads <strong>14 days</strong> — two weeks, 14 sleeps — with the hours, minutes and seconds of today melting away underneath.</p><p>There is nothing to set up, install or sign into: open the page and it is already counting, and once Christmas Day arrives it rolls forward to next year's countdown on its own. For the plain day count and planning around deadlines, see <a href=\"/days-until-christmas/\">How Many Days Until Christmas?</a>; to count down to a birthday, trip or exam instead, build your own with <a href=\"/days-until/\">Days Until Any Date</a>, and check which weekday any date lands on with the <a href=\"/weekday-calculator/\">Weekday Calculator</a>.</p></section>",
+  "faqs": [
+   [
+    "When does the Christmas countdown reach zero?",
+    "At midnight at the start of 25 December in your own time zone — the moment Christmas Day begins where you are. Family in another time zone reach it earlier or later by their offset."
+   ],
+   [
+    "How many sleeps until Christmas 2026?",
+    "As many as the days on the counter, since each sleep is one night before Christmas morning: 14 sleeps on 11 December 2026, dropping by one each midnight to 1 sleep on Christmas Eve."
+   ],
+   [
+    "What day is Christmas Day in 2026 and 2027?",
+    "Friday, 25 December 2026, and Saturday, 25 December 2027. The weekday moves by one after a normal year and by two after a leap year."
+   ]
+  ],
+  "truth": "Same JS as days-until-christmas (fixed-event christmas, Dec 25 local, auto roll-over; days=calendar/midnights, h/m/s remainder of today, tick 500ms). NOTE: build.py list desc mentions weeks/weekends/sleeps but page shows only d/h/m/s cells — copy does not claim extra boxes. Verified Fri 25 Dec 2026, 14 days from 11 Dec 2026."
+ },
+ "days-until": {
+  "competitors": [
+   "knidox.com — title 'Days Until a Date — Countdown Calculator'; formula days=target-start, exclusive-count explanation (https://knidox.com/time/days-until/)",
+   "calcfolk.com — 'Days Until Calculator – Countdown to Any Date'; weeks+days split, weekday of the big day, worked example (https://calcfolk.com/days-until-calculator/)",
+   "utilokit.com — 'Days Until Calculator — Countdown to Any Date'; event name field, live d/h/m/s, quick-pick events (https://utilokit.com/tools/days-until)",
+   "daysathand.com — 'Days Until Calculator'; midnights explanation, popular countdowns with live day counts (https://daysathand.com/days-until-calculator/)"
+  ],
+  "keywords": [
+   "days until calculator",
+   "how many days until",
+   "countdown to a date",
+   "days until my birthday",
+   "days left until",
+   "how many days until new year"
+  ],
+  "title": "Days Until Calculator — Countdown to Any Date | ToolPixi",
+  "meta": "How many days until your date? Name the event, pick the date, and get a live countdown in days, hours, minutes and seconds. Free, instant, no sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>How many days until a date?</h2><p>Name the event if you like — a birthday, exam, wedding, trip or deadline — pick its date and press <strong>Start countdown</strong>. You get the exact days left as the headline, with a live timer underneath ticking down the hours, minutes and seconds of today. Worked example: counting from 11 December 2026 to New Year's Day, 1 January 2027, gives <strong>21 days</strong> — three exact weeks — and the result also spells out the target as Friday, January 1, 2027, so there is no ambiguity about which day you picked.</p><p>The day count is calendar days, the midnights between today and the date, which is the number people mean by 'days until': tomorrow is 1 day away whatever the clock says, and the count drops at your local midnight. Weekends and holidays are included, because it counts every day on the calendar. For a fixed festive target use <a href=\"/days-until-christmas/\">Days Until Christmas</a>, for the gap between two dates you already know use <a href=\"/days-between-dates/\">Days Between Dates</a>, and for working days only use the <a href=\"/business-days-calculator/\">Business Days Calculator</a>.</p></section>",
+  "faqs": [
+   [
+    "How do I count how many days until a date?",
+    "Subtract today's date from the target date. From 11 December 2026 to 1 January 2027 is 21 days. Enter any future date above and the countdown does the subtraction and keeps ticking live."
+   ],
+   [
+    "How many days until my birthday?",
+    "Pick your next birthday's date — this year if it is still ahead, next year if it has passed — and press Start countdown. The headline is the exact days left, with hours, minutes and seconds ticking underneath."
+   ],
+   [
+    "Does the countdown count today or the event day?",
+    "It counts the midnights in between: tomorrow is 1 day away, and on the morning of the event itself the counter reaches zero. Today is not counted; the wait is measured in nights still to pass."
+   ]
+  ],
+  "truth": "JS days-until-any: optional event name, date only (local midnight target); dua-days = tpDaysBetween(today,target); tpCountdownCells live d/h/m/s (days=calendar, h/m/s remainder of today). Past date shows negative day text and zeroed cells — copy does not claim days-ago mode. Verified 2026-12-11 to 2027-01-01 = 21 days, Friday."
+ },
+ "timer": {
+  "competitors": [
+   "datetools.com — title 'Online Timer: Countdown Timer With Alarm and Presets'; preset pages per length, keep-tab-open warning (https://datetools.com/timer)",
+   "instantfreetools.com — 'Countdown Timer: Online Timer with Alarm and Full Screen'; preset table with common uses, FAQ 'How do I set a 5-minute timer?' (https://instantfreetools.com/countdown-timer/)",
+   "xorvian.app — 'Countdown timer — online timer with alarm'; presets 1m-1h, custom h/m/s, FAQ alarm/free (https://xorvian.app/en/tools/countdown-timer)",
+   "toolboxday.com — 'Online Timer with Alarm – 5, 10 & 15 Minute Countdown'; presets 1-60 min, progress bar (https://toolboxday.com/en/calendar-time/timer/)"
+  ],
+  "keywords": [
+   "online timer",
+   "timer with alarm",
+   "countdown timer online",
+   "5 minute timer",
+   "10 minute timer",
+   "online stopwatch"
+  ],
+  "title": "Online Timer with Alarm — Free Countdown Timer | ToolPixi",
+  "meta": "Free online timer with alarm: tap a 1–60 minute preset or set hours, minutes and seconds, press Start, and hear the beep at zero. Stopwatch included.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to set an online timer with an alarm</h2><p>Tap a preset — <strong>1, 5, 10, 15, 20, 30 or 60 minutes</strong> — or type your own hours, minutes and seconds, then press <strong>Start</strong>. The big display counts down, the bar fills as time runs out, and at zero a clear beep repeats until you reset, so keep your sound on. Worked example: for a 5-minute Pomodoro break, tap <strong>5 min</strong>, press Start, and the display runs 05:00 down to 00:00 before the alarm sounds; Pause and Resume pick up exactly where you left off, because the timer measures real elapsed time rather than counting screen refreshes.</p><p>That elapsed-time measuring is what keeps it honest if you switch tabs to check a recipe or an exercise — the countdown does not drift while the tab is in the background, though the tab itself must stay open for the alarm to ring. The same page carries a lap stopwatch underneath for counting up instead; for millisecond precision and split times use the dedicated <a href=\"/stopwatch/\">Online Stopwatch</a>, and to count down days to a date rather than minutes, use <a href=\"/days-until/\">Days Until Any Date</a>.</p></section>",
+  "faqs": [
+   [
+    "How do I set a 5-minute timer with an alarm?",
+    "Tap the 5 min preset and press Start. The display counts 05:00 down to 00:00 and the alarm beep repeats until you press Reset — keep the tab open and your sound on."
+   ],
+   [
+    "Can I pause the timer and resume it?",
+    "Yes. Press Pause at any point and Resume to continue from the same reading; the timer tracks real elapsed time, so pausing and tab-switching do not make it drift."
+   ],
+   [
+    "Does the timer work if I switch tabs?",
+    "The countdown stays accurate in a background tab because it measures elapsed time from the clock, not screen refreshes. Keep the tab open, though — a closed tab or sleeping device cannot ring the alarm."
+   ]
+  ],
+  "truth": "JS timer.js: presets 1/5/10/15/20/30/60 min, h/m/s inputs, progress bar fills, pause/resume via Date.now elapsed (200ms interval), WebAudio 880Hz triple-beep repeating every 2.4s until reset/start, 'Time is up!'. Built-in stopwatch counts centiseconds MM:SS.cc with laps (total only). No keyboard/fullscreen/tab-title features — not claimed."
+ },
+ "stopwatch": {
+  "competitors": [
+   "davemi.com — title 'Online Stopwatch — Lap Times, Splits & Milliseconds'; lap vs split explanation, 4-lap worked table (https://www.davemi.com/tools/stopwatch)",
+   "libratool.com — 'Online Stopwatch — Lap Timer with Milliseconds'; performance.now explanation, worked lap example (https://libratool.com/en/tools/stopwatch)",
+   "webtoolsme.com — 'Online Stopwatch with Laps & Milliseconds'; lap/split definitions, fastest/slowest (https://WebToolsMe.com/online-stopwatch)",
+   "thetoolapp.com — 'Stopwatch Online'; millisecond accuracy, 400m lap examples table (https://thetoolapp.com/date-tools/stopwatch/)"
+  ],
+  "keywords": [
+   "online stopwatch",
+   "stopwatch with laps",
+   "millisecond stopwatch",
+   "lap timer online",
+   "stopwatch timer",
+   "split timer"
+  ],
+  "title": "Online Stopwatch with Laps & Milliseconds | ToolPixi",
+  "meta": "Free online stopwatch with millisecond precision and lap times: Start, Lap, Pause, Reset. Each lap shows its own time and the running total. No sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to use an online stopwatch with laps</h2><p>Press <strong>Start</strong> and the clock counts up from 00:00.000, shown to the millisecond from your device's high-resolution timer. Press <strong>Lap</strong> at every split — each lap is recorded with its own duration and the running total, newest first — then Pause to freeze the reading, Resume to carry on, and Reset to clear the clock and the lap list. Worked example: press Lap at 01:12.400 and again at 02:28.900 and the list shows Lap 2 as <strong>+01:16.500</strong> with a total of 02:28.900, because a lap time is the gap since the last Lap press while the total is the split from Start.</p><p>Because the stopwatch reads elapsed time from the clock instead of counting ticks, the reading stays exact even if the tab is busy; the honest limit is your own reaction time on the button, typically a fifth of a second. It suits runners checking kilometre splits, students timing practice questions and cooks watching a reduction. Counting down instead of up? Use the <a href=\"/timer/\">Online Timer</a> with its alarm and presets, or work out the span between two clock times with the <a href=\"/time-duration-calculator/\">Time Duration Calculator</a>.</p></section>",
+  "faqs": [
+   [
+    "What is the difference between a lap time and a split time?",
+    "A lap time is how long one lap took on its own — the gap between two Lap presses. The split, shown here as the total, is the whole time on the clock from Start. Lap at 01:12.400 and 02:28.900 and lap 2 is 01:16.500 with a 02:28.900 total."
+   ],
+   [
+    "How accurate is this online stopwatch?",
+    "It displays milliseconds and measures from your device's high-resolution timer, so the clock itself does not drift. The bigger error is human reaction time pressing Start and Lap, usually around 0.2 seconds."
+   ],
+   [
+    "Can I record laps while the stopwatch is paused?",
+    "Laps are recorded while it is running. Pause freezes the reading; press Resume to continue from the same time, and Reset clears both the clock and the lap list."
+   ]
+  ],
+  "truth": "JS timer.js stopwatch panel: performance.now + requestAnimationFrame, MM:SS.mmm display, lap only while running, each lap shows +split duration and total, newest first, pause/resume accumulates, reset clears. Verified lap arithmetic 148.900-72.400=76.500s."
+ },
+ "world-clock": {
+  "competitors": [
+   "travelercenter.com — 'Free World Time Zone Converter: Compare Cities at a Glance'; your time beside cities, DST followed, day/night icons (https://travelercenter.com/tools/time-zones/?place=S%C3%A3o+Paulo)",
+   "akanne.org — title 'World Clock'; five city cards with day/date/offset, DST label explanation (https://www.akanne.org/tools/technology/world-clock/)",
+   "orelogio.com — 'What time is it? Exact time with seconds'; world clock list with UTC offsets, IANA rules note (https://orelogio.com/en)",
+   "molongski.com — 'World Clock & Meeting Planner'; same-moment city times with dates and GMT offsets (https://molongski.com/world-clock-meeting-planner/)"
+  ],
+  "keywords": [
+   "world clock",
+   "what time is it in new york",
+   "current time in london",
+   "world time clock",
+   "time in dubai now",
+   "time in tokyo now"
+  ],
+  "title": "World Clock — Live Time in New York, London & More | ToolPixi",
+  "meta": "What time is it in New York, London, Dubai, Karachi, Tokyo and Sydney right now? Live world clock for 14 cities with local dates and GMT offsets. Free.",
+  "quick_answer_html": "<section class=\"section\"><h2>What time is it around the world right now?</h2><p>Open the page and every city is already showing its current time, ticking live to the second: <strong>Los Angeles, New York, Chicago, Toronto, São Paulo, London, Paris, Dubai, Karachi, Mumbai, Singapore, Hong Kong, Tokyo and Sydney</strong> — each with its local date and GMT offset underneath, so a city already into tomorrow is obvious at a glance. Worked example: when it is 9:00 AM in New York in December (GMT-5), the same moment reads 2:00 PM in London (GMT+0), 7:00 PM in Karachi (GMT+5) and 11:00 PM in Tokyo (GMT+9) — the offsets under each city are exactly those gaps.</p><p>All fourteen clocks read off your own device clock, converted properly for each zone, so daylight saving is already accounted for — New York shows GMT-4 in summer and GMT-5 in winter without you touching anything, and half-hour zones like Mumbai at GMT+5:30 are shown exactly. To convert one specific date and time between two zones, use the <a href=\"/time-zone-converter/\">Time Zone Converter</a>; for sunrise and sunset in these cities, use the <a href=\"/sunrise-sunset-calculator/\">Sunrise &amp; Sunset Calculator</a>.</p></section>",
+  "faqs": [
+   [
+    "What time is it in New York right now?",
+    "The New York card at the top of this page shows the live time to the second, with today's date in New York and its current GMT offset — GMT-5 in winter, GMT-4 during daylight saving."
+   ],
+   [
+    "Why do some cities show a different date?",
+    "Because the same moment falls on different calendar days around the world: when it is Friday evening in Karachi it can already be Saturday in Sydney while Los Angeles is still on Friday morning. Each card shows that city's own date."
+   ],
+   [
+    "Does the world clock adjust for daylight saving time?",
+    "Yes. Each city is converted with its real time-zone rules, so offsets change automatically when clocks go forward or back — London moves between GMT+0 and GMT+1, New York between GMT-5 and GMT-4."
+   ]
+  ],
+  "truth": "JS dates.js world-clock: fixed 14 cities (LA, NY, Chicago, Toronto, Sao Paulo, London, Paris, Dubai, Karachi, Mumbai, Singapore, Hong Kong, Tokyo, Sydney), Intl.DateTimeFormat per zone, seconds + full local date + shortOffset GMT label, 1s tick, device clock source. Verified Dec offsets NY-5/London0/Karachi+5/Tokyo+9 and 9AM NY = 2PM London = 7PM Karachi = 11PM Tokyo."
+ },
+ "time-zone-converter": {
+  "competitors": [
+   "asaandesk.com — 'Time Zone Calculator and Converter'; worked example 9 AM Karachi = 11 PM previous day New York, 16-city table (https://asaandesk.com/calculators/time-zone-calculator)",
+   "tooleem.com — title 'Time Zone Converter. Convert times and plan a meeting'; IANA/Intl DST handling, hour difference (https://tooleem.com/tools/time-zone-converter)",
+   "app-museum.com — 'Time Zone Converter'; swap button, date-change flagging, DST examples Tokyo/New York (https://app-museum.com/en/apps/time-zone-converter)",
+   "alphadevtools.com — 'Time Zone Converter & Meeting Planner — Compare Cities'; UTC offset and DST explanation (https://alphadevtools.com/tools/numbers-dates/time-zone-difference)"
+  ],
+  "keywords": [
+   "time zone converter",
+   "convert time between time zones",
+   "time difference calculator",
+   "what time is it in",
+   "est to gmt converter",
+   "meeting time planner"
+  ],
+  "title": "Time Zone Converter — Convert Time Between Zones | ToolPixi",
+  "meta": "Convert a date and time between 25 time zones free: daylight saving handled automatically, with the hour difference and UTC offsets shown. No sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to convert a time between time zones</h2><p>Enter the date and time as it reads in the source zone, pick the <strong>From</strong> and <strong>To</strong> zones from 25 cities and UTC, and press <strong>Convert time</strong> — or use <strong>Swap zones</strong> to check the reverse direction instantly. The result gives the matching time and full date in the target zone, how many hours ahead or behind it is, and both UTC offsets at that moment. Worked example: <strong>9:00 AM in New York on 11 December 2026 is 2:00 PM the same day in London</strong>, because New York is on Eastern Standard Time (UTC-5) in December while London is on GMT (UTC+0) — a 5-hour gap, which the result states in words.</p><p>The date matters as much as the hour: daylight saving is applied using the rules in force on the exact date you pick, so the same 9:00 AM New York meeting converts differently in July, and a conversion that crosses midnight shows the previous or next day explicitly instead of leaving you to guess. Half-hour zones are exact too — Kolkata is UTC+5:30 all year. For the current time in fourteen cities at once use the <a href=\"/world-clock/\">World Clock</a>, and for the length of a meeting or shift use the <a href=\"/time-duration-calculator/\">Time Duration Calculator</a>.</p></section>",
+  "faqs": [
+   [
+    "How do I convert 9 AM New York time to London time?",
+    "Enter the date with 09:00, set From to New York (Eastern) and To to London. In December, 9:00 AM in New York is 2:00 PM in London — London is 5 hours ahead. The converter applies daylight saving for the exact date you choose."
+   ],
+   [
+    "Why does the time difference change during the year?",
+    "Because zones that observe daylight saving move their clocks on different dates, or not at all. The gap between New York and Karachi is 10 hours in December but 9 hours in summer, so always convert with the actual date, not a remembered offset."
+   ],
+   [
+    "What does UTC+5:30 mean?",
+    "It means the local clock is 5 hours 30 minutes ahead of Coordinated Universal Time — Kolkata's offset all year. The converter shows both zones' offsets for your chosen moment so half-hour zones never cause a rounding error."
+   ]
+  ],
+  "truth": "JS dates.js tz-convert: 25 zones list, Intl-based wall-to-UTC iteration (DST correct for chosen date), outputs target time, full date, ahead/behind gap in h/m, both UTC offsets; swap button; From defaults to device zone, To London. Verified Dec: NY UTC-5, London UTC0, 9AM NY=2PM London; Karachi UTC+5 (10h ahead of NY in Dec, 9h in summer EDT)."
+ },
+ "weekday-calculator": {
+  "competitors": [
+   "cardlinks.co — title 'What Day of the Week Was I Born? Calculator'; by-hand method, why the weekday moves each year (https://cardlinks.co/what-day-was-i-born)",
+   "roberin.com — 'Day of the Week Calculator – Find the Weekday of Any Date'; examples Feb 29 2024 Thursday, Dec 25 2026 Friday (https://roberin.com/en/date-day-calculator/)",
+   "calculator.dev — 'Day Of The Week Calculator - What Day Was Any Date?'; Zeller's congruence worked example (https://calculator.dev/day-of-the-week-calculator/)",
+   "agecalculators.io — 'What Day Was I Born?'; worked-examples table of known dates (https://www.agecalculators.io/what-day-was-i-born)"
+  ],
+  "keywords": [
+   "weekday calculator",
+   "what day of the week was i born",
+   "day of the week calculator",
+   "what day was",
+   "what day of the week is",
+   "day of week for any date"
+  ],
+  "title": "Weekday Calculator — What Day of the Week Was It? | ToolPixi",
+  "meta": "What day of the week was any date — or will be? Pick a date to find its weekday instantly, from your birthday to Christmas 2026. Free, no sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>What day of the week was that date?</h2><p>Pick any date and press <strong>Find the weekday</strong> — past or future, it makes no difference. The answer gives the weekday in full, the complete date spelled out, and how far away it is from today. Worked examples: <strong>25 December 2026 falls on a Friday</strong>, 1 January 2000 was a Saturday, and 20 July 1969 — the first Moon landing — was a Sunday. Enter your own date of birth and the same lookup answers the question almost nobody knows about themselves: what day of the week you were born on.</p><p>The weekday is pure calendar arithmetic — weekdays repeat every seven days and leap years are counted exactly — so the answer never depends on your time zone or the time of day. It is also why a birthday moves one weekday later each normal year and two after a leap year. Checking whether a deadline lands on a weekend? Pair this with the <a href=\"/business-days-calculator/\">Business Days Calculator</a>, count the days to the date with <a href=\"/days-until/\">Days Until Any Date</a>, or find an exact age on that date with <a href=\"/age-on-date/\">Age on a Specific Date</a>.</p></section>",
+  "faqs": [
+   [
+    "What day of the week was I born on?",
+    "Enter your date of birth above and press Find the weekday. The result shows the weekday you were born on, the full date, and how many days ago it was."
+   ],
+   [
+    "What day of the week is Christmas 2026?",
+    "Friday. Christmas Day, 25 December 2026, falls on a Friday; in 2027 it falls on a Saturday."
+   ],
+   [
+    "Why does my birthday fall on a different weekday each year?",
+    "A normal year has 365 days — 52 weeks plus one day — so the same date moves one weekday later each year, and two weekdays later after a leap year adds 29 February in between."
+   ]
+  ],
+  "truth": "JS weekday-calc: date input parsed as local YMD, NAMES[getDay()], full formatted date, note = today / N days from now / N days ago. Verified 2026-12-25 Friday, 2000-01-01 Saturday, 1969-07-20 Sunday."
+ },
+ "business-days-calculator": {
+  "competitors": [
+   "erpray.com — title 'Business Days Calculator — Working Days Between Dates'; formula calendar minus weekends minus holidays, worked example (https://www.erpray.com/tools/business-days-calculator)",
+   "nowtimers.com — 'Business Days Calculator'; counting convention labelled, Mon-to-Fri = 4 note (https://nowtimers.com/date-calculator/business-days/)",
+   "multicalculators.com — 'Business Days Calculator'; inclusive both-ends counting, Monday to following Friday = 10 (https://multicalculators.com/business-days-calculator/)"
+  ],
+  "keywords": [
+   "business days calculator",
+   "working days between dates",
+   "how many business days",
+   "business days between two dates",
+   "working days calculator",
+   "weekdays between dates"
+  ],
+  "title": "Business Days Calculator — Working Days Between Dates | ToolPixi",
+  "meta": "Count business days between two dates, weekends excluded — for notice periods, delivery estimates and deadlines. Free and instant, no sign-up needed.",
+  "quick_answer_html": "<section class=\"section\"><h2>How many business days are there between two dates?</h2><p>Pick the start and end date and press <strong>Count business days</strong>. The calculator walks the calendar day by day, counting Monday to Friday and skipping Saturdays and Sundays, and shows the working-day total beside the plain calendar-day count so the weekend effect is visible. Worked example: from <strong>Monday 7 December 2026 to Friday 18 December 2026</strong> the standard count is <strong>9 business days</strong> out of 11 calendar days — the weekend of 12–13 December drops out, and the end date itself is not counted, the same convention as a plain day difference.</p><p>If both the first and last day are working days that belong in the count — a leave period, a project span — tick <strong>Count both the start and end dates</strong> and the example becomes 10 business days out of 12 calendar days. One honest limit: public holidays are not excluded, because they differ by country and employer, so subtract any holiday that falls on a weekday yourself. For the plain calendar gap use <a href=\"/days-between-dates/\">Days Between Dates</a>, and to check which weekday a deadline lands on use the <a href=\"/weekday-calculator/\">Weekday Calculator</a>.</p></section>",
+  "faqs": [
+   [
+    "How many business days are there between two dates?",
+    "Count the Monday-to-Friday days in the span, skipping weekends. From Monday 7 December to Friday 18 December 2026 that is 9 business days in the standard count, or 10 if you tick the box to count both the start and end dates."
+   ],
+   [
+    "Are public holidays excluded from the count?",
+    "No. Holidays differ by country, region and employer, so the calculator excludes Saturdays and Sundays only. If a public holiday falls on a weekday inside your span, subtract one day for it."
+   ],
+   [
+    "How many calendar days is 10 business days?",
+    "Usually 14 — two working weeks span two weekends. The exact figure depends on which weekday you start from, which is why the calculator shows business days and calendar days side by side."
+   ]
+  ],
+  "truth": "JS biz-days: orders dates, loops start<=d<end counting Mon-Fri + calendar; inclusive checkbox adds end day; note states holidays not excluded. Verified Mon 2026-12-07 to Fri 2026-12-18: default 9 biz/11 cal, inclusive 10 biz/12 cal."
+ },
+ "time-duration-calculator": {
+  "competitors": [
+   "arraykit.com — title 'Time Duration Calculator'; crosses-midnight toggle, add/subtract mode, 22:00-02:00 example (https://arraykit.com/hours-between-two-times)",
+   "metacalculator.org — 'Time Duration Calculator'; overnight rule explained, worked-examples table 09:00-17:30 = 8h30 (https://metacalculator.org/calculators/time-duration-calculator.html)",
+   "docalculation.com — 'Time Duration Calculator 2026 — Elapsed Time, Hours Between Times & Overnight Spans'; step-by-step subtraction (https://docalculation.com/time-duration-calculator)",
+   "solvetutor.com — 'Hours Between Two Times Calculator'; overnight +24h formula, identical-times rule (https://www.solvetutor.com/hours-between-two-times/)"
+  ],
+  "keywords": [
+   "time duration calculator",
+   "hours between two times",
+   "how many hours between",
+   "time between two times",
+   "add hours to time",
+   "overnight shift hours calculator"
+  ],
+  "title": "Time Duration Calculator — Hours Between Two Times | ToolPixi",
+  "meta": "How long between two times? Work out hours and minutes between clock times, overnight shifts included, or add hours to a time. Free, no sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>How many hours are there between two times?</h2><p>Enter the start and end time and the duration appears in hours and minutes, with the same span as total minutes underneath — handy for shifts, journeys, meetings and billable time. Worked example: <strong>9:15 AM to 5:45 PM is 8 hours 30 minutes</strong>, which is 510 minutes. The borrowing is done for you: 5:45 PM is 17:45, and 17:45 minus 9:15 leaves exactly eight and a half hours, with no rounding anywhere.</p><p>Overnight spans are handled the sensible way: if the end time is earlier than the start, it is read as the next day, so a night shift from <strong>10:30 PM to 6:15 AM is 7 hours 45 minutes</strong> (465 minutes) and the result says plainly that the span crosses midnight; the next-day checkbox covers the rarer case where the end really is tomorrow at a later clock time. Identical start and end times read as zero, not 24 hours. The second tool on the page adds or subtracts hours and minutes from a clock time and reports any day shift. For spans measured in days use <a href=\"/days-between-dates/\">Days Between Dates</a>, and to time something live use the <a href=\"/stopwatch/\">Online Stopwatch</a>.</p></section>",
+  "faqs": [
+   [
+    "How do I calculate the hours between two times?",
+    "Convert both to the 24-hour clock and subtract: 5:45 PM is 17:45, minus 9:15 AM gives 8 hours 30 minutes. Enter the two times above and the calculator shows the duration plus total minutes."
+   ],
+   [
+    "How are overnight shifts calculated?",
+    "If the end time is earlier than the start, it is treated as the next day: 10:30 PM to 6:15 AM is 7 hours 45 minutes. Tick 'End time is the next day' when the end is tomorrow even though its clock time is later."
+   ],
+   [
+    "Can I add hours and minutes to a time?",
+    "Yes — the second calculator on this page adds or subtracts a duration from a start time and tells you the resulting clock time and whether it lands the same day, a day later or a day earlier."
+   ]
+  ],
+  "truth": "JS time-duration: HH:MM only (no seconds/decimal); end<start auto +1440 overnight; next-day checkbox forces +1440 (even end>start); identical = 0 unless checkbox (=24h); outputs h/m + total minutes + crosses-midnight note. Add/subtract mode: start +/- h/m, day-shift note. Verified 9:15-17:45=8h30/510min; 22:30-06:15=7h45/465min."
+ },
+ "sunrise-sunset-calculator": {
+  "competitors": [
+   "atlascalcs.com — title 'Sunset Calculator — Exact Time by Date & Location'; solar noon/day length, NOAA 90.833 zenith note (https://www.atlascalcs.com/sunset-calculator)",
+   "calcapedia.com — 'Sunrise and Sunset Calculator: Day Length and Twilight'; step-by-step solar noon method (https://calcapedia.com/calculators/sunrise-sunset)",
+   "onlycalculators.com — 'Sunrise Sunset Calculator - Times, Day Length & Twilight'; NOAA algorithm, polar message (https://www.onlycalculators.com/physics/everyday-physics-and-experiments/sunrise-sunset-calculator/)",
+   "calculatorcollection.org — 'Sunrise Sunset Calculator: Times by Location and Date'; city table with day lengths (https://www.calculatorcollection.org/en/calculators/geography/sunrise-sunset-calculator/)"
+  ],
+  "keywords": [
+   "sunrise sunset calculator",
+   "sunrise and sunset times",
+   "what time is sunset today",
+   "day length calculator",
+   "solar noon calculator",
+   "sunset time by city"
+  ],
+  "title": "Sunrise & Sunset Calculator — Times for Any Date | ToolPixi",
+  "meta": "Find sunrise and sunset times for 14 cities or your own coordinates, any date, with solar noon and day length. Local time zones handled. Free, no sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>What time are sunrise and sunset today?</h2><p>Pick a city — New York, London, Dubai, Karachi, Tokyo, Sydney and eight more — or enter your own latitude and longitude, choose a date, and press <strong>Show sunrise &amp; sunset</strong>. You get sunrise, sunset, solar noon and the length of the day, in that city's local time with daylight saving applied automatically. Worked example for <strong>11 December 2026</strong>: in New York the sun rises at <strong>7:10 AM</strong> and sets at <strong>4:29 PM</strong>, a day length of 9 hours 19 minutes; the same date in London gives 7:56 AM to 3:51 PM (7 hours 55 minutes), while Karachi gets 7:07 AM to 5:44 PM (10 hours 37 minutes) — further from the equator, the December day shrinks fast.</p><p>The times come from the standard NOAA solar calculation, using the 90.833° zenith that accounts for atmospheric refraction and the sun's disc, so they match published almanac times to within a minute or two on a flat horizon; hills and buildings shift what you actually see. Custom coordinates are shown in UTC, because a time zone cannot be derived from coordinates alone, and polar day and polar night are reported honestly when the sun never sets or never rises. For the current time in these cities use the <a href=\"/world-clock/\">World Clock</a>, and to convert a sunrise time for someone abroad use the <a href=\"/time-zone-converter/\">Time Zone Converter</a>.</p></section>",
+  "faqs": [
+   [
+    "What time is sunset today in New York?",
+    "It depends on the date — pick New York above and the calculator shows today's exact sunrise, sunset, solar noon and day length in local time. On 11 December 2026, for example, New York sunset is 4:29 PM after a 7:10 AM sunrise."
+   ],
+   [
+    "How are sunrise and sunset times calculated?",
+    "From the date and coordinates using the standard NOAA solar-position equations: the sun's declination and the equation of time give solar noon, and the hour angle at a 90.833° zenith — allowing for refraction and the sun's disc — gives sunrise and sunset symmetrically around it."
+   ],
+   [
+    "Why are custom-coordinate times shown in UTC?",
+    "A time zone cannot be worked out from latitude and longitude alone, so times for your own coordinates are labelled UTC. Pick one of the fourteen preset cities instead and times are shown in that city's local time, daylight saving included."
+   ]
+  ],
+  "truth": "JS tpSolarTimes: NOAA fractional-year eqtime+declination, 90.833 zenith, polar day/night handling; 14 preset cities with local tz (DST auto), custom coords shown in UTC. Verified by running page JS for 2026-12-11: NY 7:10AM-4:29PM noon 11:49AM 559min; London 7:56AM-3:51PM 475min; Karachi 7:07AM-5:44PM 637min."
+ }
+}

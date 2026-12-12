@@ -1,0 +1,341 @@
+{
+ "age-calculator": {
+  "competitors": [
+   "CalculatorFirst (calculatorfirst.com)",
+   "TodayDateTime (todaydatetime.com)",
+   "ToolboxDay (toolboxday.com)",
+   "DavidCelestin (davidcelestin.com)"
+  ],
+  "faqs": [
+   [
+    "How do I calculate my age from my date of birth?",
+    "Subtract your birth date from today in three steps: completed years up to your last birthday, completed months since then, then the remaining days. If today's day-of-month is earlier than your birth day, borrow the days in the previous month and reduce the month count by one. The calculator above does this borrowing automatically."
+   ],
+   [
+    "How old am I in days, weeks and months?",
+    "The result shows all three totals: total days lived (8,821 days in the example above), whole weeks (total days divided by 7, rounded down), and total completed months. That makes milestones like your 10,000th day easy to spot."
+   ],
+   [
+    "Can I calculate my age on a future or past date?",
+    "Yes. Fill in the optional 'Age on' date and the same calculation runs against that day instead of today — useful for school cut-offs, eligibility dates and anniversaries. Leave it empty and it uses today."
+   ]
+  ],
+  "keywords": [
+   "age calculator",
+   "how old am I",
+   "age calculator by date of birth",
+   "exact age calculator",
+   "how old am I in days",
+   "age on a specific date"
+  ],
+  "meta": "How old am I? Enter your date of birth for your exact age in years, months and days, plus total days lived and your next birthday. Free, no sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>How old am I? Calculate your exact age from your date of birth</h2>\n<p>Your exact age is today's date minus your date of birth, counted in completed calendar years, then completed months, then the leftover days. Enter your date of birth above — or add an &quot;age on&quot; date to find your age on any past or future day — and you also get your total days, weeks and months lived, the weekday you were born, and how many days are left until your next birthday.</p>\n<p><strong>Worked example:</strong> born 15 January 2000, measured on 10 March 2024, you are <strong>24 years, 1 month and 24 days</strong> old — 8,821 days in total. The day count is negative at first (10 − 15), so the calculator borrows February 2024's 29 days and drops one month, which is why the answer is not simply 2024 − 2000.</p>\n<p>Comparing two people? Use the <a href=\"/age-difference-calculator/\">age difference calculator</a>, count the gap between any two dates with <a href=\"/days-between-dates/\">days between dates</a>, or check your age on one chosen day with <a href=\"/age-on-date/\">age on a specific date</a>.</p></section>",
+  "title": "Age Calculator: How Old Am I? Exact Age from DOB | ToolPixi",
+  "truth": "JS dates.js tpAgeYMD/tpDaysBetween: inputs date of birth + optional age-on date (default today). Outputs exact years/months/days (borrow previous month's days when day diff negative), total days, floor(total days/7) weeks, years*12+months total months, total days*24 hours, weekday born, next birthday + days away. No seconds/minutes, no time-of-birth. Current: SEO_OVERRIDES present, FAQ_TOPUPS 1, QUICK_ANSWER absent. Example verified: 2000-01-15 to 2024-03-10 = 24y 1m 24d, 8,821 days."
+ },
+ "bmi-calculator": {
+  "competitors": [
+   "CalculatorDrive (calculatordrive.com)",
+   "500Toolbox (500toolbox.com)",
+   "FreeDigitalToolkit (freedigitaltoolkit.com)",
+   "SmartToolkit (smarttoolkit.app)"
+  ],
+  "faqs": [
+   [
+    "What is a healthy BMI range?",
+    "For adults, a BMI of 18.5 to 24.9 is classed as healthy weight. Below 18.5 is underweight, 25 to 29.9 is overweight, and 30 or above is obese. The same cut-offs apply to adult men and women; children and teens need age- and sex-specific percentile charts instead."
+   ],
+   [
+    "How do I calculate BMI in pounds and inches?",
+    "Multiply your weight in pounds by 703, then divide by your height in inches squared. For example, 154 lb at 5 ft 9 in (69 inches) gives 703 × 154 ÷ 4,761 = 22.7. Or switch this calculator to imperial and enter feet, inches and pounds directly."
+   ],
+   [
+    "What is the healthy weight for my height?",
+    "Run the formula backwards: multiply your height in metres squared by 18.5 for the low end and by 24.9 for the high end. At 175 cm that is 56.7–76.3 kg. The result above shows this range in both kilograms and pounds for your exact height."
+   ]
+  ],
+  "keywords": [
+   "BMI calculator",
+   "how to calculate BMI",
+   "BMI formula",
+   "body mass index calculator",
+   "healthy BMI range",
+   "healthy weight for my height"
+  ],
+  "meta": "Calculate your BMI from height and weight in kg/cm or lb/feet. See your body mass index, category and the healthy weight range for your height. Free.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to calculate BMI: the formula in metric and imperial</h2>\n<p><strong>BMI = weight in kilograms ÷ height in metres squared</strong> (kg/m²). In imperial units the same formula is <strong>703 × weight in pounds ÷ height in inches squared</strong>. Enter either system above and this calculator converts exactly (1 lb = 0.45359237 kg, 1 inch = 2.54 cm), then shows your BMI to one decimal, your category, and the healthy weight range for your exact height.</p>\n<p><strong>Worked example:</strong> at 70 kg and 175 cm, height squared is 1.75 × 1.75 = 3.0625, so BMI = 70 ÷ 3.0625 = <strong>22.9</strong> — inside the healthy range of 18.5–24.9. For that height the healthy weight band is about 56.7–76.3 kg. Below 18.5 is underweight, 25–29.9 overweight, and 30 or above obese; these are the standard adult cut-offs and BMI is a screening number, not a diagnosis.</p>\n<p>Next steps: work out your daily energy needs with the <a href=\"/calorie-calculator/\">calorie calculator</a>, or convert your height and weight first with the <a href=\"/calculators/\">calculator collection</a>.</p></section>",
+  "title": "BMI Calculator — How to Calculate BMI, Metric & Imperial | ToolPixi",
+  "truth": "JS converters.js tpBMI: kg/(cm/100)^2; imperial converted via 2.54 cm/in and 0.45359237 kg/lb. Categories <18.5 underweight, <25 healthy, <30 overweight, else obese. Healthy range uses 18.5 and 24.9 x height(m)^2, shown kg + lb. No age/sex input, no body-fat estimate. Current: SEO_OVERRIDES present (title had no | ToolPixi), FAQ_TOPUPS 1, QUICK_ANSWER absent. Examples verified: 70kg/175cm=22.9, range 56.7-76.3kg; 154lb/69in=22.7."
+ },
+ "calorie-calculator": {
+  "competitors": [
+   "AJDesigner (ajdesigner.com)",
+   "OurCalculators (ourcalculators.com)",
+   "SolviqLab TDEE (solviqlab.com)",
+   "Ace Nutrition (acenutrition.pk)"
+  ],
+  "faqs": [
+   [
+    "How many calories should I eat to lose weight?",
+    "Start from your TDEE (maintenance calories) and subtract about 500 kcal a day for roughly 0.5 kg of loss per week. In the example above, maintenance is about 2,124 kcal, so the loss target is about 1,624 kcal a day. This calculator shows the loss, maintenance and gain figures side by side."
+   ],
+   [
+    "What is the difference between BMR and TDEE?",
+    "BMR is the calories your body burns at complete rest. TDEE is BMR multiplied by an activity factor (1.2 to 1.9), giving your total daily burn including movement and exercise — the intake at which your weight stays about the same."
+   ],
+   [
+    "Which formula does this calorie calculator use?",
+    "The Mifflin-St Jeor equation: 10 × weight in kg + 6.25 × height in cm − 5 × age, plus 5 for men or minus 161 for women, then multiplied by your activity level. Imperial inputs (feet, inches, pounds) are converted exactly before the formula runs."
+   ]
+  ],
+  "keywords": [
+   "calorie calculator",
+   "how many calories do I need per day",
+   "TDEE calculator",
+   "BMR calculator",
+   "calories to lose weight",
+   "maintenance calories calculator"
+  ],
+  "meta": "How many calories do you need per day? Calculate BMR and TDEE with the Mifflin-St Jeor formula from age, sex, height, weight and activity. Free, instant.",
+  "quick_answer_html": "<section class=\"section\"><h2>How many calories do I need per day? BMR and TDEE explained</h2>\n<p>Daily calorie needs are estimated in two steps. First your <strong>BMR</strong> (basal metabolic rate — calories burned at rest) with the Mifflin-St Jeor formula: men, 10 × weight(kg) + 6.25 × height(cm) − 5 × age + 5; women, the same minus 161 instead of plus 5. Then multiply by an <strong>activity factor</strong> — 1.2 sedentary, 1.375 light, 1.55 moderate, 1.725 active, 1.9 very active — to get your <strong>TDEE</strong>, the calories that maintain your weight. This calculator works in metric or imperial and also shows targets for losing and gaining.</p>\n<p><strong>Worked example:</strong> a 30-year-old woman, 65 kg, 165 cm, moderately active: BMR = 650 + 1,031.25 − 150 − 161 = <strong>1,370 kcal/day</strong>. TDEE = 1,370 × 1.55 ≈ <strong>2,124 kcal/day</strong> to maintain weight; eating about 500 kcal less (≈1,624) targets roughly 0.5 kg of loss a week. Treat the result as a starting estimate — real needs vary by around 10% — and adjust after 2–3 weeks of tracking.</p>\n<p>Pair it with the <a href=\"/bmi-calculator/\">BMI calculator</a> to check your weight category and healthy weight range for your height, or browse the <a href=\"/calculators/\">calculator collection</a> for related health and fitness tools.</p></section>",
+  "title": "Calorie Calculator — How Many Calories a Day? | ToolPixi",
+  "truth": "JS converters.js tpBMR Mifflin-St Jeor (m +5, f -161), activity multipliers 1.2/1.375/1.55/1.725/1.9 (default moderate, default sex female in HTML). Outputs BMR, TDEE shown as +/-10% range, lose = TDEE-500 (~0.5kg/week), maintain = TDEE, gain = TDEE+300. Metric/imperial toggle. No goal-date, macro or kJ output — content does not claim them. Current: SEO_OVERRIDES present (no | ToolPixi, meta has no final period), NO FAQ_TOPUPS, QUICK_ANSWER absent. Example verified: F 30y 65kg 165cm BMR 1,370.25->1,370, TDEE 2,123.89->2,124, lose 1,624."
+ },
+ "compound-interest-calculator": {
+  "competitors": [
+   "StockStats (stockstats.pro)",
+   "FinCalc (fincalc.cc)",
+   "ioSnack (iosnack.com)",
+   "LiteCalc (litecalc.com)"
+  ],
+  "faqs": [
+   [
+    "What is the compound interest formula?",
+    "A = P × (1 + r ÷ n)^(n × t), where P is the principal, r the yearly rate as a decimal (6% = 0.06), n the compounding periods per year and t the years. With monthly contributions, each deposit is added to the balance and compounds from the following period, which is how this calculator builds its year-by-year table."
+   ],
+   [
+    "How much will $100 a month grow in 10 years?",
+    "It depends on the starting amount and rate. Starting with $5,000 and adding $100 a month at 6% compounded monthly gives $25,484.92 after 10 years, of which $17,000 is money you put in and $8,484.92 is interest. Change any input above to model your own savings."
+   ],
+   [
+    "Does compounding frequency matter — daily vs monthly vs yearly?",
+    "Yes, but modestly: more frequent compounding means interest is added sooner and starts earning interest earlier. This calculator offers yearly, quarterly, monthly and daily compounding so you can compare the same savings plan at each frequency."
+   ]
+  ],
+  "keywords": [
+   "compound interest calculator",
+   "compound interest formula",
+   "how to calculate compound interest",
+   "savings calculator monthly contributions",
+   "interest on interest calculator"
+  ],
+  "meta": "Calculate compound interest with monthly contributions: see how savings grow year by year, how much you put in, and the interest earned. Free, no sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to calculate compound interest with monthly contributions</h2>\n<p>Compound interest is interest on interest: each period, interest is added to your balance and then earns interest itself. For a single amount the formula is <strong>A = P × (1 + r ÷ n)<sup>n × t</sup></strong> — P is the starting amount, r the yearly rate as a decimal, n how often interest compounds each year (12 for monthly) and t the years. This calculator also adds your monthly contribution at the end of each compounding period and shows a year-by-year table of what you put in versus interest earned.</p>\n<p><strong>Worked example:</strong> start with $5,000, add $100 a month, earn 6% a year compounded monthly for 10 years. You put in $5,000 + $12,000 = $17,000, and the balance grows to <strong>$25,484.92</strong> — so compound interest adds <strong>$8,484.92</strong>. Compounding more often (daily instead of yearly) grows the same money slightly faster, because interest starts earning interest sooner.</p>\n<p>The projection assumes the rate stays constant and ignores tax and inflation. Borrowing instead of saving? Compare the cost with the <a href=\"/loan-calculator/\">loan calculator</a> or plan a home purchase with the <a href=\"/mortgage-calculator/\">mortgage calculator</a>.</p></section>",
+  "title": "Compound Interest Calculator — Monthly Savings Growth | ToolPixi",
+  "truth": "JS converters.js tpCompound: inputs initial amount, annual rate 0-100, years 1-100, monthly contribution, compounding yearly/quarterly/monthly/daily (default monthly). Contributions spread per period (monthly*12/freq) and added at END of each period, earning interest from next period. Outputs final balance, total put in, interest earned, yearly table (start/contributions/interest/end). Constant rate, no tax/inflation. Current: NO SEO_OVERRIDES entry (generic title), NO FAQ_TOPUPS, QUICK_ANSWER absent. Example verified by simulating tpCompound: $5,000 + $100/mo at 6% monthly 10y = $25,484.92, put in $17,000, interest $8,484.92."
+ },
+ "discount-calculator": {
+  "competitors": [
+   "Starlight Tools (starlighttools.org)",
+   "Microapp (microapp.io)",
+   "CloudPOS (cloudpos.pk)",
+   "UtilMora (utilmora.com)",
+   "Calculatodo (calculatodo.com)"
+  ],
+  "faqs": [
+   [
+    "How do I work out the price after 30% off?",
+    "Multiply the price by 0.70 — you pay 70% of it. A $100 item at 30% off costs $70 and saves $30. Or enter the price and 30 above to read the sale price, the saving, and the total with tax if you add a tax rate."
+   ],
+   [
+    "How much is 20% off $50?",
+    "You save 50 × 20 ÷ 100 = $10, so the sale price is $40. In general, 20% off means multiplying the price by 0.80."
+   ],
+   [
+    "Is tax calculated before or after the discount?",
+    "Here, tax is calculated on the discounted price: sale price first, then tax on that lower amount. An $80 item at 25% off with 8% tax is $60 + $4.80 tax = $64.80. Leave the tax box empty if your price already includes tax."
+   ]
+  ],
+  "keywords": [
+   "discount calculator",
+   "percent off calculator",
+   "sale price calculator",
+   "how much is 20% off",
+   "how to calculate discount",
+   "price after discount with tax"
+  ],
+  "meta": "How much is 20% off? Enter the price and percent off to get the sale price, exactly what you save, and the final total with tax added. Free, instant.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to calculate a discount: sale price after percent off</h2>\n<p><strong>Sale price = original price × (1 − discount ÷ 100)</strong>, and what you save = original price × discount ÷ 100. So 20% off means paying 80% of the price: multiply by 0.80. Enter the price and percent off above to see the amount saved, the sale price, and — if you add a tax rate — the final total, with tax worked out on the discounted price.</p>\n<p><strong>Worked example:</strong> an $80 item at 25% off: you save 80 × 25 ÷ 100 = <strong>$20.00</strong> and pay <strong>$60.00</strong>. With 8% tax added after the discount, tax is 60 × 8 ÷ 100 = $4.80, so the final total is <strong>$64.80</strong>. Quick checks: 10% off is the price divided by 10 taken away, 50% off is half price.</p>\n<p>For stacked offers (for example 20% off, then an extra 10% off), run this calculator twice — the second discount applies to the already-reduced price. Other percent questions live in the <a href=\"/percentage-calculator/\">percentage calculator</a>, and restaurant bills in the <a href=\"/tip-calculator/\">tip calculator</a>.</p></section>",
+  "title": "Discount Calculator — Sale Price & Percent Off | ToolPixi",
+  "truth": "JS converters.js tpDiscount: off=price*pct/100, after=price-off, tax=after*taxPct/100, final=after+tax; discount validated 0-100. One discount only — no stacked, reverse-original-price or percent-off-from-two-prices mode; content says run twice for stacked and does not claim reverse modes. Outputs original, amount off, after-discount, tax amount, final, saved-before-tax. Current: SEO_OVERRIDES present (no | ToolPixi), FAQ_TOPUPS 1, QUICK_ANSWER absent. Examples verified: $80-25%=$60 save $20, +8% tax=$64.80; 20% off $50=$40."
+ },
+ "grade-calculator": {
+  "competitors": [
+   "Calq.dev (calq.dev)",
+   "Sizely (size.ly)",
+   "Yaya Tools (yayatool.com)",
+   "SolveMath (solvemath.org)"
+  ],
+  "faqs": [
+   [
+    "What grade do I need on my final exam?",
+    "Use needed = (target − current grade × (1 − final weight)) ÷ final weight, with the weight as a decimal. At 88% with a final worth 50%, a 90% course grade needs (90 − 44) ÷ 0.5 = 92% on the final. Enter your current grade, the grade you want and the final's weight above and it is worked out for you — including when the target needs more than 100% and is out of reach."
+   ],
+   [
+    "How do I calculate a weighted grade?",
+    "Multiply each grade by its weight, add those products, then divide by the total weight. Homework 85% at 20% weight, a midterm 78% at 30% and a final 92% at 50% give (1,700 + 2,340 + 4,600) ÷ 100 = 86.4%. Weights do not need to add up to 100 — the calculator divides by whatever total you enter."
+   ],
+   [
+    "What letter grade is 86.4%?",
+    "On this calculator's scale — A from 90%, B from 80%, C from 70%, D from 60%, F below 60% — 86.4% is a B. Schools set their own cut-offs and plus/minus bands, so check your syllabus for the scale that applies to you."
+   ]
+  ],
+  "keywords": [
+   "grade calculator",
+   "weighted grade calculator",
+   "final grade calculator",
+   "what grade do I need on my final",
+   "how to calculate weighted grade"
+  ],
+  "meta": "Free grade calculator: enter weighted grades to see your current mark and letter, plus the exact score you need on the final exam to hit your target.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to calculate a weighted grade — and what you need on the final</h2>\n<p>A weighted grade multiplies each score by its weight, adds the results, then divides by the total weight: <strong>grade = Σ(score × weight) ÷ Σweights</strong>. Add a row above for each item (homework, midterm, final) with its grade and weight from your syllabus. Because the calculator divides by the weight entered so far, it also works mid-course, before every item is graded.</p>\n<p><strong>Worked example:</strong> homework 85% worth 20%, midterm 78% worth 30%, final 92% worth 50% gives (85 × 20 + 78 × 30 + 92 × 50) ÷ 100 = <strong>86.4% — a B</strong> on this calculator's scale (A from 90, B from 80, C from 70, D from 60). For the final-exam question, needed score = (target − current × (1 − final weight)) ÷ final weight: at 88% going into a final worth 50%, reaching 90% overall needs (90 − 88 × 0.5) ÷ 0.5 = <strong>92% on the final</strong>.</p>\n<p>Converting between systems? Try the <a href=\"/gpa-calculator/\">GPA calculator</a> or the <a href=\"/cgpa-to-percentage-calculator/\">CGPA to percentage calculator</a>.</p></section>",
+  "title": "Grade Calculator — Weighted Grade & Final Exam | ToolPixi",
+  "truth": "JS converters.js: weighted rows (name/grade%/weight%, defaults Homework 20, Midterm 30, Final exam 50), avg=sum(g*w)/sum(w) over filled rows, letter A>=90 B>=80 C>=70 D>=60 else F (no plus/minus). Final-needed: (want-cur*(1-fw/100))/(fw/100), fw must be >0 and <100; <=0 already locked in, >100 not reachable. No points-based mode, dropped scores, curve or GPA conversion on this tool. Current: SEO_OVERRIDES present, NO FAQ_TOPUPS, QUICK_ANSWER absent. Examples verified: 85/20+78/30+92/50=86.4% B; need 92% from 88% target 90 final 50%."
+ },
+ "loan-calculator": {
+  "competitors": [
+   "Novatix Agency (novatix.agency)",
+   "Hiroshan (hiroshan.com)",
+   "Quicklity (quicklitytools.com)",
+   "FinCalGlobal (fincalglobal.com)"
+  ],
+  "faqs": [
+   [
+    "What does EMI mean?",
+    "EMI — equated monthly installment — is the fixed monthly payment that repays a loan plus its interest over the chosen term. It is the first figure this calculator shows, alongside total interest and the total amount repaid."
+   ],
+   [
+    "How is total interest on a loan calculated?",
+    "Total interest = monthly payment × number of payments − amount borrowed. On a $10,000 loan at 6% over 5 years: $193.33 × 60 = $11,599.68 repaid, minus the $10,000 borrowed, leaves $1,599.68 of interest. Compare this figure, not just the monthly payment, when choosing between offers."
+   ],
+   [
+    "Does a longer loan term make a loan cheaper?",
+    "It makes the monthly payment smaller but the loan more expensive overall, because interest is charged on the balance for more months. Try the same amount and rate at two different terms above and compare the total interest, not only the EMI."
+   ]
+  ],
+  "keywords": [
+   "loan calculator",
+   "monthly payment calculator",
+   "EMI calculator",
+   "loan EMI formula",
+   "total interest calculator",
+   "how to calculate loan payment"
+  ],
+  "meta": "Calculate the monthly payment (EMI) on any loan from the amount, interest rate and term in years — plus total interest and the true total cost. Free.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to calculate a loan monthly payment (EMI)</h2>\n<p>A fixed-rate loan is repaid in equal monthly payments using the EMI formula: <strong>EMI = P × r ÷ (1 − (1 + r)<sup>−n</sup>)</strong>, where P is the amount borrowed, r is the monthly interest rate (yearly rate ÷ 1200) and n is the number of monthly payments (years × 12). Enter the amount, yearly rate and term above to see the monthly payment, total interest and total amount repaid.</p>\n<p><strong>Worked example:</strong> borrow $10,000 at 6% a year for 5 years. The monthly rate is 6 ÷ 1200 = 0.005 and there are 60 payments, giving a monthly payment of <strong>$193.33</strong>. Over the term you repay $11,599.68, so the total interest — the true cost of borrowing — is <strong>$1,599.68</strong>. Early payments are mostly interest; later ones mostly principal, but the payment itself never changes.</p>\n<p>Buying a home or a car instead? The <a href=\"/mortgage-calculator/\">mortgage calculator</a> adds property tax, insurance and PMI, and the <a href=\"/auto-loan-calculator/\">auto loan calculator</a> handles down payment, trade-in and sales tax.</p></section>",
+  "title": "Loan Calculator — Monthly Payment (EMI) & Interest | ToolPixi",
+  "truth": "JS converters.js tpLoan: n=round(years*12), r=rate/1200, monthly=P*r/(1-(1+r)^-n), 0% rate = P/n; outputs monthly, total interest, total paid, payment count. Fixed rate only; no fees, extra payments or amortization schedule on this tool — content does not claim them. Current: SEO_OVERRIDES present, FAQ_TOPUPS 1, QUICK_ANSWER absent. Example verified: $10,000 at 6% 5y = $193.33/mo, $1,599.68 interest, $11,599.68 total."
+ },
+ "mortgage-calculator": {
+  "competitors": [
+   "ioSnack (iosnack.com)",
+   "GSFTEK (gsftek.com)",
+   "MiniCalci (minicalci.com)",
+   "MathBench (mathbench.com)"
+  ],
+  "faqs": [
+   [
+    "What is PMI and when do I have to pay it?",
+    "PMI (private mortgage insurance) protects the lender when your down payment is under 20% of the home price. Here it is charged as a yearly percentage of the loan amount, divided by 12 — for example 0.5% a year on a $360,000 loan is $150 a month. Put 20% or more down and this calculator adds no PMI."
+   ],
+   [
+    "What is included in a monthly mortgage payment?",
+    "Principal and interest on the loan, plus monthly shares of property tax and home insurance (often called PITI), plus PMI if your down payment is under 20%. HOA dues and closing costs are not part of this calculation, so budget for those separately."
+   ],
+   [
+    "How much is the payment on a $320,000 mortgage at 6.5%?",
+    "Principal and interest alone is $2,022.62 a month over 30 years. Add property tax and insurance for the real monthly total — in the worked example above, 1.1% tax and $1,200 a year of insurance bring it to about $2,489.28."
+   ]
+  ],
+  "keywords": [
+   "mortgage calculator",
+   "monthly mortgage payment calculator",
+   "mortgage payment with taxes and insurance",
+   "PITI calculator",
+   "PMI calculator",
+   "how to calculate mortgage payment"
+  ],
+  "meta": "See your real monthly mortgage payment: principal and interest plus property tax, home insurance and PMI, with a year-by-year amortization schedule.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to calculate your monthly mortgage payment (PITI)</h2>\n<p>Your monthly payment has two layers. First, <strong>principal and interest</strong>: loan amount × r ÷ (1 − (1 + r)<sup>−n</sup>), where the loan is the home price minus your down payment, r is the yearly rate ÷ 1200 and n is years × 12. Second, the escrow items lenders collect monthly: property tax ÷ 12, home insurance ÷ 12, and PMI if your down payment is under 20%. This calculator adds all of them and shows the full breakdown plus a year-by-year amortization schedule.</p>\n<p><strong>Worked example:</strong> a $400,000 home with 20% down is a $320,000 loan. At 6.5% for 30 years, principal and interest is <strong>$2,022.62</strong> a month. Property tax at 1.1% of the price adds $366.67 and insurance of $1,200 a year adds $100, for a total monthly payment of about <strong>$2,489.28</strong> — with no PMI, because the down payment reached 20%.</p>\n<p>For a plain loan without tax and insurance, use the <a href=\"/loan-calculator/\">loan calculator</a>; for a vehicle, the <a href=\"/auto-loan-calculator/\">auto loan calculator</a> covers trade-in and sales tax.</p></section>",
+  "title": "Mortgage Calculator — Monthly Payment, Tax & PMI | ToolPixi",
+  "truth": "JS converters.js tpMortgage: down=price*downPct/100, loan=price-down, P&I via tpLoan; taxM=price*taxPct/100/12 (tax input is % of price/year), insM=yearly/12, PMI only if downPct<20 as loan*pmiPct/100/12 for the whole term (no PMI drop-off at 80% LTV modelled); outputs total monthly, breakdown, total interest, total P&I, yearly amortization schedule. No HOA, closing costs or extra-payment input — content says so. FLAG: existing FAQ_TOPUPS extra-payment claim says 285 months for $350k at 6.5% +$200/mo; recomputed 286 months, ~$108,097 saved — replaced, not repeated. Current: SEO_OVERRIDES present, FAQ_TOPUPS 1, QUICK_ANSWER absent. Example verified: $400k, 20% down, 6.5%, 30y P&I $2,022.62; tax $366.67; ins $100; total $2,489.28; PMI example $360k loan at 0.5% = $150/mo."
+ },
+ "percentage-calculator": {
+  "competitors": [
+   "SmallEasyTools (smalleasytools.com)",
+   "FreeDigitalToolkit (freedigitaltoolkit.com)",
+   "SolviqLab (solviqlab.com)",
+   "Yaya Tools (yayatool.com)"
+  ],
+  "faqs": [
+   [
+    "How do I calculate a percentage increase?",
+    "Subtract the old value from the new value, divide by the old value, then multiply by 100: (new − old) ÷ old × 100. From 75 to 90 that is 15 ÷ 75 × 100 = a 20% increase. The percentage-change calculator above does it in one step."
+   ],
+   [
+    "What is 20% of 150?",
+    "20 ÷ 100 × 150 = 30. In general, X% of Y is X divided by 100, multiplied by Y — so 15% of 200 is 30 and 10% of any number is that number divided by 10."
+   ],
+   [
+    "How do I find what percentage one number is of another?",
+    "Divide the part by the whole and multiply by 100. For example, 30 out of 150 is 30 ÷ 150 × 100 = 20%. Use the second calculator above: enter the number and what it is out of."
+   ]
+  ],
+  "keywords": [
+   "percentage calculator",
+   "what is X% of Y",
+   "percentage increase calculator",
+   "percent change calculator",
+   "X is what percent of Y",
+   "how to calculate percentage"
+  ],
+  "meta": "Free percentage calculator with three tools in one: what is X% of Y, X is what percent of Y, and percentage increase or decrease. Instant, no sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to calculate a percentage: the three formulas</h2>\n<p>Almost every percentage question is one of three formulas, and all three calculators are on this page. <strong>What is X% of Y?</strong> X ÷ 100 × Y. <strong>X is what percent of Y?</strong> X ÷ Y × 100. <strong>Percentage change from old to new?</strong> (new − old) ÷ old × 100 — positive means an increase, negative a decrease.</p>\n<p><strong>Worked examples:</strong> 20% of 150 = 20 ÷ 100 × 150 = <strong>30</strong>. 30 out of 150 = 30 ÷ 150 × 100 = <strong>20%</strong>. A rise from 75 to 90 = (90 − 75) ÷ 75 × 100 = a <strong>20% increase</strong> — note the divisor is always the old value, which is why a rise from 80 to 100 is 25%, not 20%.</p>\n<p>For money versions of the same maths, use the <a href=\"/discount-calculator/\">discount calculator</a> for percent-off prices or the <a href=\"/tip-calculator/\">tip calculator</a> to split a bill with tip.</p></section>",
+  "title": "Percentage Calculator — % of a Number & % Change | ToolPixi",
+  "truth": "JS converters.js: three modes only — p/100*v; a/b*100 (b=0 shows dash); (b-a)/a*100 labelled increase/decrease (a=0 shows dash). No increase-by-X% mode, no reverse percentage mode — content does not claim them. Current: SEO_OVERRIDES present (no | ToolPixi), FAQ_TOPUPS 1, QUICK_ANSWER absent. Examples verified: 20% of 150=30; 30/150=20%; 75->90=+20%."
+ },
+ "tip-calculator": {
+  "competitors": [
+   "CalcKitHub (calckithub.com)",
+   "Bill & Tip (billandtip.com)",
+   "WiseCalcs (wisecalcs.com)",
+   "The Clear Investor (theclearinvestor.com)"
+  ],
+  "faqs": [
+   [
+    "How much should I tip at a restaurant?",
+    "In the US, 15–20% of the bill is customary for table service, with 20% the common default for good service and more for excellent service. Customs differ by country and service — enter whatever percentage fits and the calculator splits it fairly."
+   ],
+   [
+    "How do I split a bill with tip between people?",
+    "Work out the tip first, add it to the bill, then divide by the number of people. A $60 bill with a 20% tip is $72 in total, so 4 people pay $18.00 each. Enter the people count above and the per-person amount is shown for you."
+   ],
+   [
+    "Should I tip on the amount before or after tax?",
+    "That is your choice: this calculator applies the percentage to the bill amount you type. Enter the pre-tax subtotal to tip before tax (the usual etiquette standard), or the tax-included total to tip on the full amount."
+   ]
+  ],
+  "keywords": [
+   "tip calculator",
+   "how much should I tip",
+   "split the bill calculator",
+   "20% tip calculator",
+   "tip per person",
+   "how to calculate a tip"
+  ],
+  "meta": "Work out the tip and split the bill fairly: enter the amount, pick 10–25% or a custom tip, and see the total and what each person pays. Free, instant.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to calculate a tip and split the bill</h2>\n<p><strong>Tip = bill × tip percentage ÷ 100</strong>, then total = bill + tip, and each person pays total ÷ number of people. Pick a preset above (10%, 15%, 18%, 20% or 25%) or enter a custom percentage, add how many people are splitting, and the tip, total and per-person amount update as you type.</p>\n<p><strong>Worked example:</strong> a $60 bill with a 20% tip split between 4 people: tip = 60 × 20 ÷ 100 = <strong>$12.00</strong>, total = $72.00, so each person pays <strong>$18.00</strong>. The percentage is applied to the exact bill amount you enter, so enter the pre-tax subtotal if you tip before tax, or the final total if you tip on the whole amount — this calculator does not add tax itself.</p>\n<p>Checking a sale price instead? The <a href=\"/discount-calculator/\">discount calculator</a> handles percent-off plus tax, and the <a href=\"/percentage-calculator/\">percentage calculator</a> answers any other percent question.</p></section>",
+  "title": "Tip Calculator — Split the Bill, Tip per Person | ToolPixi",
+  "truth": "JS converters.js: presets 10/15/18/20/25/custom, default 15%; tip=bill*pct/100, total=bill+tip, per person=total/people (people min 1), rounded to cents. No tax input, no rounding-up option, no tip-per-person output — content states tax is not added. Current: SEO_OVERRIDES present, FAQ_TOPUPS 1, QUICK_ANSWER absent. Example verified: $60 at 20% = $12 tip, $72 total, $18 each for 4."
+ }
+}

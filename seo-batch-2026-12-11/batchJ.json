@@ -1,0 +1,444 @@
+{
+ "gallons-to-liters": {
+  "competitors": [
+   "breezytools.com — title 'Volume Converter — Liters, Gallons, Cups, mL'; H2 'Gallons to Liters (gal to L)', FAQ 'How many liters are in a gallon?' US vs UK table (https://breezytools.com/tools/volume-converter/)",
+   "nrtechstudio.com — title 'Gallon Converter: US and Imperial Gallons to Liters...'; H2 'US gallon vs imperial gallon', 'Quick gallon to liters table' (https://www.nrtechstudio.com/tools/gallon/)",
+   "onlycalculators.com — title 'Gallon Calculator: Convert Gallons to Liters, Oz & Cups'; H2 'US gallon vs UK gallon: what is the difference?', FAQ 'How many litres are in a gallon?' (https://www.onlycalculators.com/conversion/volume-and-weight/gallon-calculator/)",
+   "mcclearwater.org — title 'Gallons to Liters Converter'; worked example 12 gal x 3.785411784, FAQ 'How many liters are in one US gallon?' (https://www.mcclearwater.org/calculators/gallons-to-liters-converter/)"
+  ],
+  "keywords": [
+   "gallons to liters converter",
+   "how many liters in a gallon",
+   "1 gallon to liters",
+   "gallon to litre conversion",
+   "5 gallons to liters",
+   "us gallon vs imperial gallon liters"
+  ],
+  "title": "Gallons to Liters Converter — 1 Gallon = 3.785 L, Free | ToolPixi",
+  "meta": "Free gallons to liters converter: 1 US gallon = 3.785411784 L exactly. Type any gallons, get liters instantly — 5 gallons is 18.93 L. No sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>How many liters are in a gallon?</h2><p>One US gallon is <strong>3.785411784 liters</strong> exactly, so to convert gallons to liters multiply by 3.785411784: 5 gallons × 3.785411784 = <strong>18.93 liters</strong>, 10 gallons = <strong>37.85 liters</strong>, and half a gallon = <strong>1.89 liters</strong>. Type any amount in the converter above and the liters appear as you type; type in the liters box instead and it converts back to gallons.</p><p>Watch which gallon you mean: this tool uses the US liquid gallon. The UK imperial gallon is bigger — 4.54609 liters, about 20% more — so a British fuel or recipe figure converted with the US factor comes out short. For the reverse direction use the <a href=\"/liters-to-gallons/\">liters to gallons converter</a>, for kitchen volumes the <a href=\"/cups-to-ml/\">cups to mL converter</a>, and for pints, quarts and fluid ounces the full <a href=\"/unit-converter/\">unit converter</a>.</p></section>",
+  "faqs": [
+   [
+    "How many liters are in 1 gallon?",
+    "One US gallon is exactly 3.785411784 liters — usually rounded to 3.785 L or 3.79 L. A UK imperial gallon is 4.54609 liters, so check which gallon your source means before converting."
+   ],
+   [
+    "How do I convert gallons to liters?",
+    "Multiply the gallons by 3.785411784. For example, 5 gallons × 3.785411784 = 18.927 liters, and 10 gallons = 37.854 liters. The converter above does this as you type, in both directions."
+   ],
+   [
+    "Is a US gallon the same as a UK gallon?",
+    "No. The US liquid gallon is 3.785411784 liters and the UK imperial gallon is 4.54609 liters — the imperial gallon is about 20% larger. This converter uses US gallons."
+   ]
+  ],
+  "truth": "Pair converter (data-cat=volume, gallons->L) in converters.js TP_UNITS: gallons factor 3.785411784 L exact; two-way typing, result rounded to 6dp. US gallon only — no imperial toggle, so copy states that. Current title/meta already accurate; new title adds | ToolPixi and the exact searched figure."
+ },
+ "cups-to-ml": {
+  "competitors": [
+   "bakingresources.com — title 'Cups to mL Converter (US, Legal, Metric and Imperial Cups)'; 'Quick answer 1 cup = 236.6 mL', four-standards chart (https://bakingresources.com/cups-to-ml/)",
+   "digicalc.net — title 'How Many mL in a Cup'; H2 'How to Convert Cups to mL', 'US Cup vs Metric Cup vs Imperial Cup' (https://www.digicalc.net/cups-to-ml)",
+   "tabdil.app — title 'Cups to mL Converter (Cups to Milliliters)'; H2 'Cups to mL Conversion Chart', 'Different Cup Measurement Standards' (https://tabdil.app/en/cooking-tools/cups-to-ml/)",
+   "digitalcalculators.net — title 'Cups to mL Converter'; 'Quick Answer' 1/4 cup 59.1 mL, 1/2 cup 118.3 mL, 2 cups 473.2 mL (https://digitalcalculators.net/cups-to-ml-converter/)"
+  ],
+  "keywords": [
+   "cups to ml converter",
+   "1 cup to ml",
+   "how many ml in a cup",
+   "1/2 cup to ml",
+   "2 cups to ml",
+   "cup to milliliters conversion"
+  ],
+  "title": "Cups to mL Converter — 1 Cup = 236.59 mL, Free Online | ToolPixi",
+  "meta": "Free cups to mL converter: 1 US cup = 236.588 mL, 1/2 cup = 118.3 mL, 2 cups = 473.2 mL. Type any cups and get milliliters instantly, no sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>How many mL in a cup?</h2><p>One US cup is <strong>236.588 mL</strong> (8 US fluid ounces), so multiply cups by 236.588 to get milliliters: 1/4 cup = <strong>59.1 mL</strong>, 1/2 cup = <strong>118.3 mL</strong>, 3/4 cup = <strong>177.4 mL</strong> and 2 cups = <strong>473.2 mL</strong>. For a fraction like 1/3 cup, type its decimal (0.333) in the converter above — it answers 78.9 mL as you type, and typing in the mL box converts back to cups.</p><p>A cup is not the same size everywhere: recipes from Australia, New Zealand and Canada usually mean the metric cup of exactly 250 mL, US nutrition labels use a 240 mL legal cup, and old British recipes may mean the 284.13 mL imperial cup. This converter uses the US customary cup of 236.588 mL. Going the other way, the <a href=\"/ml-to-cups/\">mL to cups converter</a> turns a bottle or jug measurement into cups, and the <a href=\"/unit-converter/\">unit converter</a> covers tablespoons, pints and fluid ounces.</p></section>",
+  "faqs": [
+   [
+    "How many mL is 1 cup?",
+    "One US cup is 236.588 mL, usually rounded to 237 mL in recipes. A metric cup (Australia, New Zealand, Canada) is exactly 250 mL, and the US nutrition-label cup is 240 mL."
+   ],
+   [
+    "How many mL is half a cup?",
+    "Half a US cup is 118.3 mL (236.588 ÷ 2). A quarter cup is 59.1 mL and three-quarters of a cup is 177.4 mL."
+   ],
+   [
+    "How do I convert cups to mL?",
+    "Multiply the cups by 236.588 for US recipes: 2 cups × 236.588 = 473.2 mL. For metric-cup recipes multiply by 250 instead, so 2 metric cups = 500 mL."
+   ]
+  ],
+  "truth": "Pair converter (volume, cups->mL); TP_UNITS cups factor 0.2365882365 L = 236.5882365 mL (US customary cup), two-way, 6dp. No metric/imperial cup switch in the tool — copy says so and gives the 250 mL figure as text only. Fractions entered as decimals."
+ },
+ "ml-to-cups": {
+  "competitors": [
+   "motionshine.com — title 'mL to Cups Converter: Milliliters to US, Metric Cups'; H2 'How to convert milliliters to cups, and why 250 is not exactly 1', FAQ 'How many cups is 500 ml?' (https://motionshine.com/tools/ml-to-cups)",
+   "orcacalc.com — title 'mL to Cups Converter'; 'Quick answer: divide by 236.588. 250 mL is 1.057 cups, 500 mL is 2.113 cups' (https://www.orcacalc.com/conversions/ml-to-cups/)",
+   "digicalc.net — title 'ML to Cups Converter'; H2 'ML to Cups Formula', table with approximate fractions (500 ml ~2 1/8 cups) (https://www.digicalc.net/convert-ml-to-cups)",
+   "workshelve.com — title 'mL to Cups Converter'; chart column 'US measuring cups' (500 mL = 2 cups + 2 tbsp), FAQ 'How many cups is 500 mL?' (https://workshelve.com/ml-to-cups-converter)"
+  ],
+  "keywords": [
+   "ml to cups converter",
+   "500 ml to cups",
+   "250 ml to cups",
+   "how many cups is 500 ml",
+   "milliliters to cups",
+   "1000 ml to cups"
+  ],
+  "title": "mL to Cups Converter — 500 mL = 2.11 Cups, Free | ToolPixi",
+  "meta": "Free mL to cups converter: divide mL by 236.588 for US cups — 500 mL = 2.11 cups, 250 mL = 1.06 cups, 1 liter = 4.23 cups. Instant, no sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>How many cups is 500 mL?</h2><p>500 mL is <strong>2.11 US cups</strong> — measure it as 2 cups plus about 2 tablespoons. The formula is cups = mL ÷ 236.588, because one US cup holds 236.588 mL: 250 mL = <strong>1.06 cups</strong> (not exactly 1), 100 mL = <strong>0.42 cups</strong>, a 330 mL can = <strong>1.39 cups</strong>, a 750 mL bottle = <strong>3.17 cups</strong>, and a full liter = <strong>4.23 cups</strong>. Type any milliliters in the converter above and the cups appear as you type.</p><p>If your recipe is Australian, New Zealand or Canadian it probably means the metric cup of exactly 250 mL, where 500 mL is exactly 2 cups — divide by 250 for those. This converter uses the US cup. For the reverse direction use the <a href=\"/cups-to-ml/\">cups to mL converter</a>, and for liters, pints and fluid ounces the <a href=\"/unit-converter/\">unit converter</a>.</p></section>",
+  "faqs": [
+   [
+    "How many cups is 500 mL?",
+    "500 mL is 2.11 US cups (500 ÷ 236.588), which you can measure as 2 cups plus about 2 tablespoons. In metric cups of 250 mL it is exactly 2 cups."
+   ],
+   [
+    "How many cups is 250 mL?",
+    "250 mL is 1.06 US cups — slightly more than one cup, because a US cup is 236.588 mL. It is exactly 1 metric cup."
+   ],
+   [
+    "How do I convert mL to cups?",
+    "Divide the milliliters by 236.588 for US cups: 1000 mL ÷ 236.588 = 4.23 cups. For metric cups divide by 250 instead. The converter above does it as you type, both ways."
+   ]
+  ],
+  "truth": "Pair converter (volume, mL->cups); same 236.5882365 mL US cup factor, two-way, 6dp. 500/236.5882365=2.113376, 250=1.056688, 1000=4.226753 — verified. No metric-cup switch; copy explains divide-by-250 as text."
+ },
+ "binary-converter": {
+  "competitors": [
+   "binarytranslator.ai — title 'Binary to decimal converter'; H2 'How to convert binary to decimal', worked example 101101 = 45, 'Show the working' (https://www.binarytranslator.ai/binary-to-decimal/)",
+   "nrtechstudio.com — title 'Binary to Decimal Converter — Free Online with Place-Value Steps'; worked examples 1010=10, 11111111=255, 42=101010 (https://www.nrtechstudio.com/tools/binary-to-decimal/)",
+   "codeutility.io — title 'Binary to Decimal Converter'; H2 'How to convert binary to decimal', 0000-1111 table, code snippets (https://codeutility.io/binary-to-decimal/)",
+   "deftkit.com — title 'Binary to Decimal Converter — Instant Base-2 to Base-10'; formula example 10110 = 22, common conversions list (https://www.deftkit.com/tools/binary-to-decimal)"
+  ],
+  "keywords": [
+   "binary converter",
+   "binary to decimal converter",
+   "decimal to binary converter",
+   "binary to hex",
+   "how to convert binary to decimal",
+   "101101 in decimal"
+  ],
+  "title": "Binary Converter — Binary to Decimal & Hex, with Steps | ToolPixi",
+  "meta": "Free binary converter: turn binary into decimal and hex, or decimal into binary, with the step-by-step working shown. 101101 = 45. No sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to convert binary to decimal</h2><p>Give each bit a place value — 1, 2, 4, 8, 16, 32 from the right — and add the places that hold a 1. For example <strong>101101</strong> has 1s on 32, 8, 4 and 1, so 32 + 8 + 4 + 1 = <strong>45</strong> in decimal (2D in hex). A full byte of eight 1s, 11111111, is 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 = <strong>255</strong>. Pick Binary as the input above, type your number, and the decimal, hex and place-value working appear together.</p><p>Going the other way, decimal to binary is repeated division by 2: 42 ÷ 2 = 21 remainder 0, 21 ÷ 2 = 10 r1, 10 ÷ 2 = 5 r0, 5 ÷ 2 = 2 r1, 2 ÷ 2 = 1 r0, 1 ÷ 2 = 0 r1 — read the remainders bottom to top and 42 = <strong>101010</strong>. Choose Decimal or Hex as the input and this converter shows all three forms plus those steps. For hex on its own, including hex-encoded text and colour codes, use the <a href=\"/hex-converter/\">hex converter</a>; for colour values specifically, the <a href=\"/color-converter/\">color converter</a>.</p></section>",
+  "faqs": [
+   [
+    "How do I convert binary to decimal?",
+    "Write the place values 1, 2, 4, 8, 16, 32 under the bits from the right and add the values where the bit is 1. 101101 = 32 + 8 + 4 + 1 = 45. The converter shows this working for your number."
+   ],
+   [
+    "How do I convert decimal to binary?",
+    "Divide by 2 repeatedly and note each remainder, then read the remainders from last to first. 42 gives remainders 0, 1, 0, 1, 0, 1, read bottom-up as 101010."
+   ],
+   [
+    "What is 11111111 in decimal?",
+    "11111111 is 255 — the largest value one byte (8 bits) can hold, and FF in hexadecimal."
+   ]
+  ],
+  "truth": "converters.js binary panel: input base selector (binary/decimal/hex), outputs all three forms + steps (division table for decimal input, place values for binary input, hex note). Integers only, |n| <= MAX_SAFE_INTEGER, negatives accepted for decimal input only (binary/hex regex has no minus). No octal, no fractions, no 0b prefix — copy claims none of those."
+ },
+ "hex-converter": {
+  "competitors": [
+   "hexconverter.app — title 'Hex Converter – Hex to Decimal, Binary, Octal & ASCII'; H2 'Verified Hex Conversion Examples' (FF=255, 48 65 6C 6C 6F=Hello) (https://hexconverter.app/)",
+   "we.inc — title 'Hex Converter: Hexadecimal to Decimal, Binary and Text'; FAQs 'How do I convert hex to decimal?', 'How do I convert hex to text?' (https://we.inc/tools/hex-converter)",
+   "codeunpack.com — title 'Hex Converter – Hex to Decimal, Binary & Octal'; worked steps F x 16 + F = 255, FAQ on decimal-vs-text reading (https://www.codeunpack.com/tools/hex-converter)",
+   "certoflow.com — title 'Hex Converter'; mode table Text->Hex / Hex->Text / Decimal->Hex / Hex->Decimal with examples (https://www.certoflow.com/dev/hex-converter/)"
+  ],
+  "keywords": [
+   "hex converter",
+   "hex to decimal converter",
+   "hex to text converter",
+   "text to hex",
+   "hexadecimal converter",
+   "ff in decimal"
+  ],
+  "title": "Hex Converter — Hex to Decimal, Binary, Text & RGB | ToolPixi",
+  "meta": "Free hex converter: hexadecimal to decimal and binary, hex to text and text to hex, plus RGB for colour codes. FF = 255, 48656C6C6F = Hello.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to convert hex to decimal</h2><p>Hexadecimal is base 16: digits 0–9 then A–F for 10–15, and each position is worth 16 times the one to its right. So <strong>FF</strong> = 15 × 16 + 15 = <strong>255</strong>, and 1F4 = 1 × 256 + 15 × 16 + 4 = <strong>500</strong>. Type any hex value above (the 0x prefix is fine) and you get the decimal and binary forms at once — FF is 11111111 in binary, since each hex digit is exactly four bits. A six-digit code also shows as an RGB colour with a swatch.</p><p>Hex is also how text is written byte by byte: split the string into pairs, read each pair as one byte, and decode as UTF-8. <strong>48656C6C6F</strong> splits into 48 65 6C 6C 6F — the bytes 72, 101, 108, 108, 111 — which spell <strong>Hello</strong>. Use the text boxes on this page to go between plain text and hex in both directions. For number bases with the working shown, try the <a href=\"/binary-converter/\">binary converter</a>; to turn a colour code into RGB and HSL for CSS, the <a href=\"/color-converter/\">color converter</a>.</p></section>",
+  "faqs": [
+   [
+    "How do I convert hex to decimal?",
+    "Multiply each digit by its place value (1, 16, 256, 4096 from the right), with A–F worth 10–15, and add them up. FF = 15 × 16 + 15 = 255. The converter above does it as you type."
+   ],
+   [
+    "How do I convert hex to text?",
+    "Split the hex into pairs — each pair is one byte — and read the bytes as UTF-8 text. 48656C6C6F is 48 65 6C 6C 6F, the bytes for H, e, l, l, o. Paste it into the hex-to-text box on this page."
+   ],
+   [
+    "What is FF in decimal and binary?",
+    "FF is 255 in decimal and 11111111 in binary — eight 1-bits, the largest value a single byte can hold."
+   ]
+  ],
+  "truth": "Two panels on page: hex-converter (hex->decimal+binary, 0x accepted, RGB swatch card only for 6-digit hex) and hex-text (text<->hex via TextEncoder/TextDecoder UTF-8, odd-length hex errors). No octal, no decimal->hex input on this page (binary-converter covers that), no spaced-hex in numeric panel (regex ^[0-9a-f]+$ after 0x strip) — text panel strips non-hex chars so spaces OK there. Copy matches."
+ },
+ "roman-numeral-converter": {
+  "competitors": [
+   "textlab.app — title 'Roman Numeral Converter — Numbers to Roman Numerals'; H2 'How to convert Roman numerals', FAQ 'How do you write 2026 in Roman numerals?' (https://textlab.app/roman-numeral-converter)",
+   "motionshine.com — title 'Roman Numeral Converter: Numbers and Dates, Both Ways'; H2 'Seven letters, a few rules', subtractive pairs IV IX XL XC CD CM (https://motionshine.com/tools/roman-numeral-converter)",
+   "trycalcsolver.com — title 'Roman Numeral Converter'; place-value working 2026 = MM + XX + VI, 'Which tab do I need?' table (https://trycalcsolver.com/roman-numeral-converter/)",
+   "adzita.com — title 'Roman Numeral Converter: Numbers, Years & Dates'; 'Quick answer' seven letters, 2026 = MMXXVI, 1999 = MCMXCIX (https://adzita.com/roman-numeral-converter/)"
+  ],
+  "keywords": [
+   "roman numeral converter",
+   "numbers to roman numerals",
+   "2026 in roman numerals",
+   "roman numerals to numbers",
+   "what is mcmxciv",
+   "roman numeral chart"
+  ],
+  "title": "Roman Numeral Converter — Numbers to Roman Numerals | ToolPixi",
+  "meta": "Free roman numeral converter: any number 1 to 3999 into Roman numerals and back — 2026 is MMXXVI, 1994 is MCMXCIV. Instant, no sign-up needed.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to write a number in Roman numerals</h2><p>Roman numerals use seven letters — <strong>I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1000</strong> — written largest first and added up. Split the number by place value and convert each part: <strong>2026</strong> = 2000 + 20 + 6 = MM + XX + VI = <strong>MMXXVI</strong>. Where a part would need four repeats, a smaller letter goes before a bigger one and subtracts instead: 1994 = 1000 + 900 + 90 + 4 = M + CM + XC + IV = <strong>MCMXCIV</strong>. Type any whole number from 1 to 3999 above and the numeral appears as you type.</p><p>Reading numerals back works the same way in reverse — add each letter, but subtract it when a bigger letter follows. Only six subtractive pairs are standard (IV, IX, XL, XC, CD, CM), so 49 is XLIX, never IL; I, X, C and M repeat at most three times and V, L, D never repeat. Type a numeral like MCMXCIV in the second box and this converter reads it back as 1994, and it flags non-standard forms instead of guessing. There is no Roman zero, and the standard system stops at 3999 = MMMCMXCIX. For dates and ages in ordinary numbers, see the <a href=\"/date-calculator/\">date calculator</a>; for other number systems, the <a href=\"/binary-converter/\">binary converter</a>.</p></section>",
+  "faqs": [
+   [
+    "How do you write 2026 in Roman numerals?",
+    "2026 is MMXXVI: 2000 = MM, 20 = XX and 6 = VI, joined largest first. Type any year from 1 to 3999 into the converter to get its numeral instantly."
+   ],
+   [
+    "What number is MCMXCIV?",
+    "MCMXCIV is 1994: M = 1000, CM = 900, XC = 90 and IV = 4. Paste any standard Roman numeral into the converter and it reads the number back."
+   ],
+   [
+    "Why does the converter stop at 3999?",
+    "3999 = MMMCMXCIX is the largest number the seven standard letters can write — M repeats at most three times. Larger values historically needed a bar over a letter to multiply it by 1000, which this converter does not use. There is also no Roman numeral for zero."
+   ]
+  ],
+  "truth": "converters.js tpToRoman/tpFromRoman: 1-3999 whole numbers only, both directions live; fromRoman validates canonical form (tpToRoman(total)===input) so IIII/IC rejected with rule message; lowercase accepted, spaces stripped. No dates, no vinculum, no copy button claimed. 2026=MMXXVI, 1994=MCMXCIV, 49=XLIX verified against table."
+ },
+ "unix-timestamp-converter": {
+  "competitors": [
+   "tools.promptspace.in — title 'Unix Timestamp Converter Online — Free, No Signup'; live epoch clock, auto-detect seconds/ms, ISO 8601 + relative output (https://tools.promptspace.in/unix-timestamp)",
+   "ayetab.com — title 'Convert a Unix timestamp to a date, and back'; H2 'Seconds or milliseconds?' digit table, code one-liners (https://www.ayetab.com/blog/convert-unix-timestamp-to-date/)",
+   "pockt.tools — title 'How to Convert a Unix Timestamp to a Date'; example 1767225600 = 1 Jan 2026, H2 'What a Unix timestamp is' (https://pockt.tools/guides/how-to-convert-a-unix-timestamp-to-a-date)",
+   "oakgen.ai — title 'Unix Timestamp Converter: Epoch to Date and Back'; 'Quick answer', same-moment unit table, FAQ 'What is a Unix timestamp?' (https://oakgen.ai/tools/unix-timestamp-converter)"
+  ],
+  "keywords": [
+   "unix timestamp converter",
+   "epoch converter",
+   "unix time to date",
+   "current unix timestamp",
+   "timestamp to date converter",
+   "epoch time now"
+  ],
+  "title": "Unix Timestamp Converter — Epoch to Date & Back, Live | ToolPixi",
+  "meta": "Free Unix timestamp converter: live epoch clock, timestamp to date in your time zone and UTC, and date back to epoch. Seconds or milliseconds.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to convert a Unix timestamp to a date</h2><p>A Unix timestamp counts the seconds since <strong>1 January 1970, 00:00:00 UTC</strong> — the epoch. Paste one above and you get the date in your own time zone, the same moment in UTC, how long ago (or from now) it is, and the value in both seconds and milliseconds. For example <strong>1767225600</strong> is midnight UTC on 1 January 2026, and 0 is the epoch itself. The live clock at the top shows the current epoch time ticking every second.</p><p>Seconds or milliseconds is the classic mix-up: timestamps today have 10 digits in seconds and 13 in milliseconds (JavaScript Date.now() returns milliseconds). This converter tells them apart by size, so pasting either one works. To go the other way, pick a date and time and it gives you the epoch seconds and milliseconds for that moment in your time zone. Timestamps are the same number everywhere in the world — only the local reading changes — and dates before 1970 are negative. For calendar arithmetic between two dates, use the <a href=\"/date-calculator/\">date calculator</a>; for more date tools, the <a href=\"/date-tools/\">date tools</a> hub.</p></section>",
+  "faqs": [
+   [
+    "What is a Unix timestamp?",
+    "It is the number of seconds since 1 January 1970 at 00:00:00 UTC, also called epoch time. It is the same number in every time zone; only the local date and time it converts to changes."
+   ],
+   [
+    "Is my timestamp in seconds or milliseconds?",
+    "Count the digits: current timestamps are 10 digits in seconds and 13 digits in milliseconds. This converter detects which one you pasted by its size and shows both values, so either works."
+   ],
+   [
+    "What is the current Unix time?",
+    "The live clock at the top of this page shows the current epoch time in seconds, updating every second. The result panel also shows the same moment in milliseconds."
+   ]
+  ],
+  "truth": "dates.js unix panel: live ticking epoch seconds; fromTs auto-detects ms when |n|>=1e11 else seconds; outputs local (en-GB), UTC string, relative, seconds, ms; date picker interpreted in local tz. No ISO 8601 output field, no microseconds/nanoseconds, no copy buttons — copy claims none. 1767225600=2026-01-01T00:00Z verified."
+ },
+ "color-converter": {
+  "competitors": [
+   "screendesk.io — title 'Color Converter: RGB to HEX, HEX to RGB, HSL, OKLCH'; conversion table with worked examples #3B82F6 = rgb(59, 130, 246) (https://screendesk.io/tools/color-converter)",
+   "davemi.com — title 'Color Converter — HEX to RGB, HSL, CMYK & OKLCH'; H2 'How to convert HEX to RGB (and back) by hand', #6366f1 worked example (https://www.davemi.com/tools/color-converter)",
+   "asiratools.com — title 'Color Picker & Converter Online — HEX, RGB, HSL'; H2 'Three Ways to Describe One Color', #FF0000 in all three formats (https://asiratools.com/color-converter/)",
+   "donein5s.com — title 'Convert Color: HEX to RGB, HSL, CMYK, OKLCH Free'; one colour in every format table, FAQ 'How do I convert HEX to RGB?' (https://donein5s.com/blog/convert-color/)"
+  ],
+  "keywords": [
+   "color converter",
+   "hex to rgb converter",
+   "rgb to hex",
+   "hex to hsl",
+   "color code converter",
+   "rgb to hsl converter"
+  ],
+  "title": "Color Converter — HEX to RGB & HSL, Free Online | ToolPixi",
+  "meta": "Free color converter: HEX to RGB and HSL, RGB to HEX, HSL to HEX — with a live swatch and copy-ready CSS values. #3B82F6 = rgb(59, 130, 246).",
+  "quick_answer_html": "<section class=\"section\"><h2>How to convert HEX to RGB</h2><p>A HEX colour code is three pairs of hexadecimal digits — red, green, blue — and each pair converts from base 16 to a number from 0 to 255. So <strong>#3B82F6</strong> splits into 3B, 82 and F6: 3 × 16 + 11 = 59, 8 × 16 + 2 = 130 and 15 × 16 + 6 = 246, giving <strong>rgb(59, 130, 246)</strong>. Type or paste a HEX code above (three-digit shorthand like #F00 works too) and the RGB, HSL and CSS values update with a live preview swatch.</p><p>Every field here is editable, so the conversion runs in any direction: type RGB numbers to get the HEX code, or set HSL — hue 0–360, saturation and lightness as percentages — to build a colour the way designers think about it. The blue above is hsl(217, 91%, 60%); keep the hue and saturation and drop lightness to 40% for a darker shade of the same blue. Copy buttons sit next to the ready-made CSS rgb() and hsl() values. To pull a colour out of a photo or screenshot instead, use the <a href=\"/color-picker-from-image/\">color picker from image</a>; for the hex numbers themselves, the <a href=\"/hex-converter/\">hex converter</a>.</p></section>",
+  "faqs": [
+   [
+    "How do I convert HEX to RGB?",
+    "Split the code into its three pairs and convert each from base 16: #3B82F6 is 3B = 59, 82 = 130, F6 = 246, so rgb(59, 130, 246). Paste the code into the converter and the RGB and HSL values appear with a preview swatch."
+   ],
+   [
+    "How do I convert RGB to HEX?",
+    "Write each channel (0–255) as two hexadecimal digits and join them after a #: rgb(255, 0, 0) is FF, 00, 00, giving #FF0000. Type the RGB numbers above and the HEX code updates as you go."
+   ],
+   [
+    "What is HSL and when should I use it?",
+    "HSL describes a colour by hue (0–360 on the colour wheel), saturation and lightness. It is the easiest format for making shades and tints: keep hue and saturation, change lightness. This converter shows HSL alongside HEX and RGB for every colour."
+   ]
+  ],
+  "truth": "converters.js color panel: HEX (3 or 6 digit) <-> RGB (0-255 fields) <-> HSL (h/s/l fields), native color-picker input, swatch, copy-ready CSS rgb()/hsl() with copy buttons. NO RGBA/alpha, no CMYK/HSV/OKLCH, no paste-a-css-string parsing — current live title falsely claims RGBA; new title/meta drop it. #3B82F6=rgb(59,130,246)=hsl(217,91%,60%) verified."
+ },
+ "color-picker-from-image": {
+  "competitors": [
+   "acrafto.com — title 'Image Color Picker: Get HEX and RGB from Any Image'; H2 'How to get a color from an image', FAQ 'How do I find the HEX code of a color in a photo?' (https://acrafto.com/en/online-image-color-picker/)",
+   "uncrop.si — title 'Color Picker From Image Online: HEX, RGB, Free'; 'free, no upload', magnifier + palette, FAQ on HEX/RGB/HSL codes (https://uncrop.si/tools/color-picker-from-image/)",
+   "polyatic.com — title 'Image Color Picker: Free HEX, RGB, Color Name From a Photo'; H2 'How to pick a colour from an image', privacy 'never uploaded' (https://polyatic.com/image-color-picker/)",
+   "codeshack.io — title 'Color Picker - Free Online HEX, RGB, HSL Color Picker & Eyedropper'; 'Pick from an image — upload or drag & drop / paste, click anywhere' (https://codeshack.io/color-picker/)"
+  ],
+  "keywords": [
+   "color picker from image",
+   "image color picker",
+   "get hex code from image",
+   "pick color from photo online",
+   "eyedropper tool online",
+   "find color code in image"
+  ],
+  "title": "Color Picker from Image — Get HEX & RGB from Any Pixel | ToolPixi",
+  "meta": "Free color picker from image: drop in a photo or screenshot, click any pixel, copy its exact HEX, RGB and HSL codes. Nothing is uploaded.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to get a HEX code from an image</h2><p>Drop an image into the box above — or click to choose a JPG, PNG, WebP or other image file — then click (or tap) the exact spot whose colour you want. The tool reads that single pixel and shows its <strong>HEX, RGB and HSL</strong> codes with a swatch and copy buttons, plus the pixel coordinates so you know precisely which point you sampled. It is the fastest way to match a logo colour, lift a button colour out of a screenshot, or build a palette from a photo.</p><p>Your image never leaves your device: it is drawn onto a canvas in your browser and read locally, with no upload to any server — safe for client work and unreleased designs. One honest caveat: a photo pixel is the colour as the camera recorded it, under that light and compression, so in a noisy photo neighbouring pixels differ slightly; click a flat area for the truest value. Where your browser supports it, an eyedropper button also lets you pick a colour from anywhere on your screen. To convert a picked code between formats or tweak it, use the <a href=\"/color-converter/\">color converter</a>; for hex values as numbers and text, the <a href=\"/hex-converter/\">hex converter</a>.</p></section>",
+  "faqs": [
+   [
+    "How do I find the HEX code of a color in a photo?",
+    "Drop the photo into the tool above and click the spot you want. The exact HEX, RGB and HSL codes for that pixel appear with copy buttons — no sign-up and nothing is uploaded."
+   ],
+   [
+    "Is my image uploaded to a server?",
+    "No. The image is opened on a canvas inside your browser and the pixel is read locally. It never leaves your device, and closing the page clears it."
+   ],
+   [
+    "Can I pick a color from my screen, not just an image?",
+    "In browsers that support the EyeDropper feature (such as Chrome and Edge) an eyedropper button appears and lets you click any pixel on your screen. In other browsers, take a screenshot and drop it into the tool instead."
+   ]
+  ],
+  "truth": "color-picker-img.js: dropzone/file input image/*, canvas at natural size, click reads 1x1 pixel via getImageData, shows HEX (uppercase)/RGB/HSL + coordinates + copy buttons; EyeDropper button only if window.EyeDropper exists. No paste-from-clipboard, no magnifier/loupe, no palette extraction, no history — copy claims none. Fully local, no upload."
+ },
+ "markdown-to-html": {
+  "competitors": [
+   "markdownwriter.com — title 'Markdown to HTML Converter | Free, Private, GitHub Flavored'; 'Paste GitHub Flavored Markdown, copy clean semantic HTML', live preview, no signup/no upload (https://markdownwriter.com/markdown-to-html/)",
+   "pikkit.net — title 'Markdown Preview: Live Editor & Converter'; H2 'About this Markdown editor', generated HTML ready to copy (https://www.pikkit.net/tools/markdown-preview/)",
+   "genkitlab.com — title 'Markdown Renderer — Render Markdown to HTML'; H2 'How to use it', raw HTML escaped for safety (https://genkitlab.com/tools/markdown-preview/)",
+   "kityards.com — title 'Markdown to HTML Editor'; H2 'How to convert Markdown to HTML', FAQ 'Can I convert HTML back to Markdown?' (https://www.kityards.com/tools/markdown-to-html/)"
+  ],
+  "keywords": [
+   "markdown to html converter",
+   "markdown to html online",
+   "convert markdown to html",
+   "markdown preview online",
+   "md to html",
+   "markdown editor live preview"
+  ],
+  "title": "Markdown to HTML Converter — Live Preview, Free | ToolPixi",
+  "meta": "Free Markdown to HTML converter with live preview: headings, bold, links, lists, tables and code blocks become clean HTML you can copy. No sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to convert Markdown to HTML</h2><p>Type or paste your Markdown in the box above and the HTML is generated as you type, with a live preview of how it renders and a copy button for the markup. The everyday syntax all converts: <strong># Heading</strong> becomes an h1, **bold** becomes a strong tag, [text](url) becomes a link, dash lists become ul/li, and pipe tables become real HTML tables with column alignment. Fenced code blocks, inline code, blockquotes, images, strikethrough and horizontal rules work too — press the sample button to see each one.</p><p>Everything runs in your browser, so an unpublished README or draft never leaves your machine, and raw HTML typed into the source is escaped rather than executed, which keeps pasted documents safe to preview. The output is plain semantic HTML with no framework classes, ready to paste into a CMS, email template or static page. This tool converts Markdown to HTML only, not back again. For other text jobs, the <a href=\"/text-tools/\">text tools</a> hub and the <a href=\"/json-formatter/\">JSON formatter</a> cover the neighbouring ground.</p></section>",
+  "faqs": [
+   [
+    "How do I convert Markdown to HTML online?",
+    "Paste your Markdown into the box above. The HTML appears instantly next to a live preview — press Copy to take the markup. There is no sign-up and nothing you type is uploaded."
+   ],
+   [
+    "Does it support Markdown tables and code blocks?",
+    "Yes. Pipe tables convert to HTML tables including left, center and right column alignment, and fenced code blocks and inline code convert to pre/code tags. Headings, bold, italic, links, images, lists, blockquotes and strikethrough are supported too."
+   ],
+   [
+    "Can it convert HTML back to Markdown?",
+    "No — this converter works in one direction, Markdown to HTML. Raw HTML inside your Markdown is escaped and shown as text in the output rather than passed through."
+   ]
+  ],
+  "truth": "text-tools.js tpMarkdownToHtml: custom parser — h1-h6, bold/italic/strikethrough, links/images (href sanitized), inline + fenced code, tables with alignment, blockquotes, hr, lists; input HTML-escaped before parsing. Live preview + copy button + sample + clear. No download, no file open, no task lists/footnotes/autolinks claimed, no HTML->MD. Copy matches; 'GitHub Flavored' NOT claimed since parser is a subset."
+ },
+ "salary-converter": {
+  "competitors": [
+   "nord-lab.com — title 'Salary to Hourly Calculator (and Hourly to Salary)'; H2 'How to convert a salary to an hourly rate', 60,000 / 2,080 = 28.85 (https://nord-lab.com/calculators/planning/salary-to-hourly-calculator/)",
+   "mycalculatorhq.com — title 'Salary to Hourly Calculator'; H2 'How Salary and Hourly Pay Convert', salary-to-hourly table 30k-120k (https://mycalculatorhq.com/salary-to-hourly-calculator/)",
+   "tooltaply.com — title 'Salary to Hourly Calculator'; H2 'The math behind it', 'Common salary to hourly conversions' (https://tooltaply.com/tool/salary-to-hourly-calculator/)",
+   "staffic.io — title 'Salary to Hourly Calculator: Pay Rates, Free'; H2 'How to convert salary to hourly', common salaries table (https://staffic.io/resources/salary-to-hourly-calculator)"
+  ],
+  "keywords": [
+   "salary to hourly calculator",
+   "salary converter",
+   "convert salary to hourly wage",
+   "hourly to salary calculator",
+   "50000 salary hourly rate",
+   "25 an hour is how much a year"
+  ],
+  "title": "Salary to Hourly Calculator — Salary Converter, Free | ToolPixi",
+  "meta": "Free salary to hourly calculator: $50,000 a year is $24.04 an hour, $25 an hour is $52,000 a year. Convert hourly, daily, weekly, monthly, annual.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to convert a salary to an hourly rate</h2><p>Divide the yearly salary by the hours you are paid for in a year — hours per week × 52. A standard full-time year is 40 × 52 = <strong>2,080 hours</strong>, so a <strong>$50,000 salary is $24.04 an hour</strong> (50,000 ÷ 2,080), $60,000 is $28.85 an hour, and going the other way <strong>$25 an hour is $52,000 a year</strong> (25 × 2,080). Enter any pay amount above, say whether it is hourly, daily, weekly, monthly or annual, and every other period is filled in for you.</p><p>Set your real hours per week and days per week and the figures follow your schedule instead of the 40-hour default — at 37.5 hours a week the same $60,000 is $30.77 an hour. All figures are gross pay before tax and deductions, which is the right basis for comparing job offers, contract rates and freelance quotes against a salary; take-home pay depends on where you live. Monthly is annual ÷ 12 and weekly is annual ÷ 52, so a $60,000 salary is $5,000 a month and $1,154 a week. To convert that pay into another currency, use the <a href=\"/currency-converter/\">currency converter</a>; for percentage changes to a salary, the <a href=\"/percentage-increase-calculator/\">percentage increase calculator</a>.</p></section>",
+  "faqs": [
+   [
+    "How much is $50,000 a year per hour?",
+    "At 40 hours a week for 52 weeks (2,080 paid hours), $50,000 ÷ 2,080 = $24.04 an hour before tax. Enter your own hours above if your week is longer or shorter."
+   ],
+   [
+    "How much is $25 an hour per year?",
+    "$25 × 40 hours × 52 weeks = $52,000 a year gross, which is $1,000 a week and about $4,333 a month. The converter shows every period at once."
+   ],
+   [
+    "Does the salary converter include tax?",
+    "No. It converts gross pay between hourly, daily, weekly, monthly and annual amounts. Tax and deductions vary by country and situation, so take-home pay will be lower than these figures."
+   ]
+  ],
+  "truth": "converters.js tpSalary: amount + from-period (hourly/daily/weekly/monthly/annual), hours/week (1-100) and days/week (1-7) inputs, fixed 52 weeks/year, outputs hourly (2dp) + daily/weekly/monthly/annual (rounded $). No weeks-per-year input, no overtime, no tax, no currency choice ($ hardcoded) — copy claims none. 50000/2080=24.04, 25*2080=52000, 60000/1950=30.77 verified."
+ },
+ "vat-calculator": {
+  "competitors": [
+   "calc.awajis.com — title 'VAT Calculator — Add, Remove, Find Rate from 2 Values'; H2 'VAT Formulas', example $850 net at 15% = $977.50 gross (https://calc.awajis.com/finance/vat-calculator/)",
+   "mathconverse.com — title 'Value Added Tax (VAT) Calculator'; H2 'How to Add VAT to a Price', 'How to Exclude VAT from a Price' (https://www.mathconverse.com/en/Calculators/ValueAddedTax/)",
+   "zap-hosting.com — title 'Online VAT Calculator: Calculate Gross and Net'; warning that gross minus 19% is not the net, divide by 1.19 (https://zap-hosting.com/en/tools/calculators/vat-calculator)",
+   "calcimator.com — title 'VAT Calculator — Add or Remove Value Added Tax'; formula Add: Gross = Net x (1 + rate), Remove: Net = Gross / (1 + rate) (https://calcimator.com/calculators/tax/vat-calculator)"
+  ],
+  "keywords": [
+   "vat calculator",
+   "add vat calculator",
+   "remove vat calculator",
+   "calculate vat",
+   "vat inclusive calculator",
+   "how to calculate vat"
+  ],
+  "title": "VAT Calculator — Add or Remove VAT Instantly, Free | ToolPixi",
+  "meta": "Free VAT calculator: add VAT to a net price or remove VAT from a gross price at 5%, 10%, 15%, 20%, 25% or your own rate. Instant, no sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>How to calculate VAT</h2><p>To <strong>add VAT</strong> to a net price, multiply by 1 plus the rate: at 20%, a price of 100 becomes 100 × 1.20 = <strong>120 including VAT</strong>, of which 20 is the tax. To <strong>remove VAT</strong> from a gross, VAT-inclusive price, divide by the same figure: 120 ÷ 1.20 = <strong>100 net</strong>. Pick Add or Remove above, tap a rate — 5%, 10%, 15%, 20%, 25% or your own custom rate — and the net, VAT amount and total update as you type.</p><p>The common mistake is subtracting the percentage from the gross price: 20% of 120 is 24, and 120 − 24 = 96, which is not the net price — VAT is charged on the net amount, so only dividing by 1.20 undoes it. The same trap at 20% on a 250 total: the net is 250 ÷ 1.20 = 208.33 and the VAT inside it is 41.67, not 50. This calculator does the arithmetic for any rate; which rate applies to your sale depends on your country and what you are selling, so confirm that before invoicing. For the percentage maths underneath, see the <a href=\"/percentage-calculator/\">percentage calculator</a>; to price an invoice in another currency, the <a href=\"/currency-converter/\">currency converter</a>.</p></section>",
+  "faqs": [
+   [
+    "How do I add VAT to a price?",
+    "Multiply the net price by 1 plus the VAT rate as a decimal. At 20% that is net × 1.20: 100 becomes 120 including VAT, with 20 of tax. Choose Add VAT above and enter your price and rate."
+   ],
+   [
+    "How do I remove VAT from a price?",
+    "Divide the VAT-inclusive price by 1 plus the rate: at 20%, 120 ÷ 1.20 = 100 net. Do not subtract 20% from the gross — that gives 96, which is wrong because VAT is charged on the net amount."
+   ],
+   [
+    "How much VAT is included in a total of 250 at 20%?",
+    "The net price is 250 ÷ 1.20 = 208.33, so the VAT inside the 250 total is 41.67. The Remove VAT mode above splits any total this way at your chosen rate."
+   ]
+  ],
+  "truth": "converters.js VAT panel: Add mode tax=amt*r,total=amt+tax; Remove mode excl=amt/(1+r),tax=amt-excl; rate chips 5/10/15/20/25 + custom >=0; outputs net/VAT/total to 2dp, no currency symbol. No country rate table, no find-the-rate mode — copy claims neither. 250/1.2=208.33, VAT 41.67 verified."
+ },
+ "currency-converter": {
+  "competitors": [
+   "unitrify.com — title 'Currency Converter – Live Rates, Updated Daily'; 'more than 160 currencies using mid-market reference rates updated once a day', popular pairs table (https://unitrify.com/currency-converter)",
+   "haroonabad.site — title 'Currency Rates Pakistan Today — USD, GBP, AED to PKR'; H2 'Mid-Market vs Open-Market Rates', source + update time stated (https://haroonabad.site/currency-rates-pakistan/)",
+   "hamaridunya.com — title 'Currency Converter Pakistan | Convert USD, EUR, SAR, AED to PKR'; popular conversion cards with inverse rates (https://www.hamaridunya.com/converter)",
+   "rateflow.vercel.app — title 'Currency Converter – Live Exchange Rates Today'; 'today's mid-market rate', popular rates table, rates refreshed daily (https://rateflow.vercel.app/)"
+  ],
+  "keywords": [
+   "currency converter",
+   "live exchange rates",
+   "usd to pkr converter",
+   "eur to usd converter",
+   "currency exchange calculator",
+   "convert dollars to rupees"
+  ],
+  "title": "Currency Converter — Live Exchange Rates, 34 Currencies | ToolPixi",
+  "meta": "Free currency converter with live mid-market exchange rates for 34 currencies: USD, EUR, GBP, PKR, INR, AED and more. Instant, no sign-up needed.",
+  "quick_answer_html": "<section class=\"section\"><h2>How this currency converter works</h2><p>Enter an amount, pick the two currencies, and the conversion uses <strong>live mid-market exchange rates</strong> fetched when the page loads — the European Central Bank reference rates via the Frankfurter feed, topped up by a second free feed for currencies the ECB does not publish, such as PKR and AED. You get the converted amount, the rate both ways (1 USD = x EUR and 1 EUR = y USD), popular one-tap pairs like USD/PKR and EUR/USD, and a table of what 1 unit of your currency buys across 14 major currencies. The source and rate date are printed under every result.</p><p>Mid-market is the midpoint between buying and selling prices — the fairest reference rate, and the yardstick for judging what a bank, card or money changer actually gives you. What you receive in hand will be a little less, because providers add their margin and sometimes a fee, and cash open-market rates differ again from interbank reference rates. These are daily reference rates rather than tick-by-tick trading prices, so for a large transfer check the live quote from your provider before committing. If both rate feeds are unreachable the page says so and falls back to a clearly labelled saved snapshot. Converting a salary or invoice amount? Pair this with the <a href=\"/salary-converter/\">salary converter</a> and the <a href=\"/vat-calculator/\">VAT calculator</a>.</p></section>",
+  "faqs": [
+   [
+    "Are the exchange rates live?",
+    "Yes. Rates are fetched when the page loads from the European Central Bank reference feed (via Frankfurter), with a second feed adding currencies like PKR and AED. They are daily mid-market reference rates, and the source and date are shown under the result."
+   ],
+   [
+    "Why does my bank give me a different rate?",
+    "This converter shows the mid-market rate — the midpoint between buy and sell prices. Banks, cards and money changers add a margin (and sometimes a fee) on top, so the amount you actually receive is lower. Comparing their quote against the mid-market rate shows you the true cost."
+   ],
+   [
+    "Which currencies can I convert?",
+    "34 currencies, including USD, EUR, GBP, PKR, INR, AED, SAR, QAR, KWD, BDT, CAD, AUD, JPY, CNY, CHF and TRY. Popular pairs like USD to PKR, EUR to USD and USD to AED are one tap away, and a table shows what 1 unit of your currency buys in 14 majors."
+   ]
+  ],
+  "truth": "LIVE API confirmed in converters.js: fetch api.frankfurter.app/latest?from=USD (ECB daily reference) primary + open.er-api.com/v6/latest/USD top-up for non-ECB currencies (PKR/AED etc); if Frankfurter fails, open.er-api primary; only if BOTH fail, offline FALLBACK snapshot dated 17 Nov 2026 with on-page disclosure. 34 currencies in list (counted), 8 popular pairs, 14-major table, inverse rate shown. So 'live' claim is honest but rates are DAILY reference, not intraday — copy says 'daily mid-market reference rates' and avoids a static 'today 1 USD = X PKR' figure that would go stale."
+ }
+}

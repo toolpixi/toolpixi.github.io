@@ -1,0 +1,339 @@
+{
+  "random-number-generator": {
+    "competitors": [
+      "Nation AI (nation.ai)",
+      "Free Random Tools (freerandomtools.org)",
+      "NumeroTools (numerotools.com)",
+      "LimeConvert (limeconvert.com)",
+      "RiLiFi (rilifi.com)"
+    ],
+    "keywords": [
+      "random number generator",
+      "pick a number between 1 and 100",
+      "random number generator 1-100",
+      "generate random numbers no repeats",
+      "random number picker"
+    ],
+    "title": "Random Number Generator 1-100 — Pick a Number | ToolPixi",
+    "meta": "Pick a random number between 1 and 100, or any range you set. Generate up to 1,000 numbers at once, with no repeats and sorted results. Free, no sign-up.",
+    "quick_answer_html": "<section class=\"section\"><h2>Random number generator — pick a number between 1 and 100</h2>\n<p>This random number generator starts at 1 to 100, the range most people search for, but both limits are yours to change: type any lowest and highest whole number — negative numbers work too — choose how many numbers you want (up to 1,000 in one draw), and press Generate. Tick <strong>No repeats</strong> when each number may come up only once, as in a raffle, lottery-style draw or classroom pick, and tick <strong>Sort results</strong> to see the draw in low-to-high order instead of draw order. If you enter the limits backwards, the tool swaps them for you.</p>\n<p>Every number in the range has the same chance on each draw, and the draw has no memory, so a number that just came up is exactly as likely next time unless No repeats is on. For a single either/or decision the <a href=\"/coin-flip/\">Coin Flip</a> is quicker, for game rolls use the <a href=\"/dice-roller/\">Dice Roller</a>, and to pick a person rather than a number try the <a href=\"/random-name-generator/\">Random Name Generator</a>.</p></section>",
+    "faqs": [
+      [
+        "How do I pick a random number between 1 and 100?",
+        "Leave the lowest number at 1 and the highest at 100, set how many numbers you want, and press Generate. Both 1 and 100 can come up, and each of the hundred numbers has the same 1-in-100 chance on every draw."
+      ],
+      [
+        "Can I generate random numbers with no repeats?",
+        "Yes. Tick 'No repeats' and each number can appear only once in that draw — the setting raffles and classroom picks need. If you ask for more numbers than the range contains, the draw is capped at the size of the range."
+      ],
+      [
+        "What range of numbers can I use?",
+        "Any whole numbers, including negatives — for example -50 to 50. Decimals are not generated; for a decimal-style pick, draw from a wider whole-number range (0 to 100) and read the result as hundredths."
+      ]
+    ],
+    "truth": "JS timer.js tpRandomInts: Math.random() integers only (NOT crypto), count clamped 1-1000, min>max auto-swap, unique capped at range size, sort option, defaults 1-100 x5. No decimals, no copy button, no history. Existing: SEO_OVERRIDES yes, QUICK_ANSWER no, FAQ_TOPUPS yes (1)."
+  },
+  "case-converter": {
+    "competitors": [
+      "WordCharacterCounter (wordcharactercounter.com)",
+      "SimplyUtils (simplyutils.com)",
+      "Falanca (falanca.com)",
+      "Starlight Tools (starlighttools.org)",
+      "ConvertCase (convertcase.to)"
+    ],
+    "keywords": [
+      "case converter",
+      "uppercase to lowercase converter",
+      "title case converter",
+      "sentence case converter",
+      "convert text to uppercase"
+    ],
+    "title": "Case Converter — Uppercase to Lowercase & Title | ToolPixi",
+    "meta": "Convert text to UPPERCASE, lowercase, Title Case or Sentence case in one click — plus aLtErNaTiNg and iNVERTED. Free, instant, nothing uploaded.",
+    "quick_answer_html": "<section class=\"section\"><h2>Case converter — uppercase to lowercase, Title Case and Sentence case</h2>\n<p>Paste your text, pick a style, and this case converter rewrites the capitals instantly: <strong>UPPERCASE</strong> for labels and headings, <strong>lowercase</strong> to undo a paragraph typed with Caps Lock on, <strong>Title Case</strong> which capitalizes the first letter of every word for headlines and book titles, and <strong>Sentence case</strong> which capitalizes only the first letter of each sentence, the way normal writing looks. Two playful styles are included as well — aLtErNaTiNg and iNVERTED cASE. Only letters change; numbers, punctuation, spaces and line breaks stay exactly where they were, and a live word and character count sits above the result.</p>\n<p>One honest note: Title Case here capitalizes every word, including small words like \"of\" and \"the\", so check it against your style guide if yours keeps those lowercase. When the text also has to fit a limit, count it in the <a href=\"/character-counter/\">Character Counter</a>; to turn a heading into a URL slug use the <a href=\"/slug-generator/\">Slug Generator</a>, and for length and reading time the <a href=\"/word-counter/\">Word Counter</a> gives the fuller picture.</p></section>",
+    "faqs": [
+      [
+        "How do I convert uppercase to lowercase?",
+        "Paste the text into the box and press lowercase — every capital becomes a small letter instantly. If the text was typed with Caps Lock on and you want normal sentences back, Sentence case is usually the better fix, because it also restores the capital at the start of each sentence."
+      ],
+      [
+        "What is the difference between Title Case and Sentence case?",
+        "Title Case capitalizes the first letter of every word (The Quick Brown Fox) and suits headlines and titles. Sentence case capitalizes only the first letter of each sentence (The quick brown fox.) and suits body text, emails and interface labels."
+      ],
+      [
+        "Does the case converter change numbers or punctuation?",
+        "No. Only letters change case — numbers, punctuation, spaces and line breaks are left exactly as they are, so lists and paragraphs keep their shape."
+      ]
+    ],
+    "truth": "JS text-tools.js tpConvertCase: 6 modes only (upper/lower/title/sentence/alternating/inverse), live convert, word+char count, copy, clear. Title capitalizes EVERY word (no APA small-word rules), sentence after .!?… . NO camelCase/snake_case/kebab, NO download. Existing: SEO_OVERRIDES yes, QUICK_ANSWER no, FAQ_TOPUPS no."
+  },
+  "character-counter": {
+    "competitors": [
+      "Elbuz (elbuz.com)",
+      "TextLab (textlab.app)",
+      "Keywords Everywhere (keywordseverywhere.com)",
+      "GimSEO (gimseo.com)",
+      "Toolabra (toolabra.com)"
+    ],
+    "keywords": [
+      "character counter",
+      "count characters online",
+      "characters with spaces",
+      "character count checker",
+      "how many characters"
+    ],
+    "title": "Character Counter — Count Characters Online | ToolPixi",
+    "meta": "Count characters with and without spaces as you type, plus words, sentences, lines and paragraphs. Check against X, SMS, bio and meta limits. Free.",
+    "quick_answer_html": "<section class=\"section\"><h2>Character counter — count characters with and without spaces</h2>\n<p>Type or paste your text and this character counter updates on every keystroke: characters <strong>with spaces</strong> (the number platforms enforce, because spaces are transmitted like any other character), characters <strong>without spaces</strong> (the number translators and some forms ask for), plus words, sentences, lines and paragraphs. Pick a limit from the menu — an X post (280), an SMS message (160), a meta description (about 160), an Instagram bio (150) or a LinkedIn headline (220) — and the counter shows exactly how many characters you have left, or how many you are over.</p>\n<p>Draft naturally first, then trim padding rather than meaning: the gap between the two character counts is your whitespace, which is why text can fit by one measure and overflow by the other. For word count with reading and speaking time use the <a href=\"/word-counter/\">Word Counter</a> or the <a href=\"/reading-time-calculator/\">Reading Time Calculator</a>, and to fix capitals before posting, run the text through the <a href=\"/case-converter/\">Case Converter</a>.</p></section>",
+    "faqs": [
+      [
+        "Do spaces count as characters?",
+        "Yes — on X, in SMS, in bios and in meta descriptions, spaces count toward the limit, so the with-spaces total is the one to check. The without-spaces total is shown alongside for forms and pricing that exclude whitespace."
+      ],
+      [
+        "How do I count characters in a text online?",
+        "Paste the text into the box above. Both totals — with and without spaces — appear instantly and update as you type, with no button to press and nothing uploaded."
+      ],
+      [
+        "What character limits can I check against?",
+        "The limit picker covers an X post (280 characters), an SMS message (160), a meta description (about 160), an Instagram bio (150) and a LinkedIn headline (220), and shows how much room is left as you write."
+      ]
+    ],
+    "truth": "JS text-tools.js char-counter: tpCountText, JS string length (most emoji = 2), no-space strips ALL whitespace, words/sentences/lines/paragraphs, limit picker X280/SMS160/meta160/IG150/LinkedIn220 with remaining/over. NO custom limit, NO file upload. Existing: SEO_OVERRIDES yes, QUICK_ANSWER no, FAQ_TOPUPS no."
+  },
+  "json-formatter": {
+    "competitors": [
+      "BrowserStack (browserstack.com)",
+      "dev101 (dev101.io)",
+      "Nelstack (nelstack.com)",
+      "Jigglify (jigglify.com)"
+    ],
+    "keywords": [
+      "json formatter",
+      "json validator",
+      "pretty print json",
+      "format json online",
+      "json beautifier",
+      "minify json"
+    ],
+    "title": "JSON Formatter & Validator — Pretty Print JSON | ToolPixi",
+    "meta": "Paste JSON to format and validate it online: pretty-print with indentation, minify to one line, and see syntax errors with line and column. Free.",
+    "quick_answer_html": "<section class=\"section\"><h2>JSON formatter and validator — pretty print, minify and find errors</h2>\n<p>Paste a JSON payload — an API response, a config file, a one-line blob from a log — and press <strong>Pretty-print</strong> to rewrite it with two-space indentation so nested objects and arrays are easy to scan. <strong>Validate</strong> checks the syntax without changing anything, and <strong>Minify</strong> strips the whitespace back out to the smallest one-line form for sending or storing. Formatting never changes values, only whitespace, and everything runs in your browser, so tokens and private payloads are never uploaded.</p>\n<p>When the JSON is invalid, the error names the line and column where parsing failed and shows the surrounding text with a marker at the problem spot — remember the real mistake is often one token earlier, such as a missing comma on the previous line, and that strict JSON allows no comments, trailing commas or single quotes. To shrink JSON on its own use the <a href=\"/json-minifier/\">JSON Minifier</a>, to turn spreadsheet rows into JSON use <a href=\"/csv-to-json/\">CSV to JSON</a>, and to compare two payloads line by line use the <a href=\"/text-diff-checker/\">Text Diff Checker</a>.</p></section>",
+    "faqs": [
+      [
+        "How do I format JSON online?",
+        "Paste the JSON into the box and press Pretty-print. The same data comes back indented with two spaces per level, ready to read or copy. Press Minify to reverse it into a single compact line."
+      ],
+      [
+        "Why does my JSON fail validation?",
+        "The usual causes are a trailing comma after the last item, single quotes instead of double quotes, unquoted keys, or a comment — none of which strict JSON allows. The error message gives the line and column to check first."
+      ],
+      [
+        "Is a JSON formatter the same as a JSON beautifier?",
+        "Yes — format, beautify and pretty-print all mean adding indentation and line breaks so the structure is readable. Validating is the separate step of checking the syntax is legal JSON."
+      ]
+    ],
+    "truth": "JS text-tools.js json-formatter: JSON.parse strict, Validate/Pretty-print (2-space fixed)/Minify/Sample/Clear/Copy, error line+column (approx flag) + snippet with marker. NO file upload, NO indent choice, NO tree view, NO download, NO auto-fix. Existing: SEO_OVERRIDES yes, QUICK_ANSWER no, FAQ_TOPUPS no."
+  },
+  "base64-encoder-decoder": {
+    "competitors": [
+      "Starlight Tools (starlighttools.org)",
+      "Base64Decode.tools (base64decode.tools)",
+      "ZAP-Hosting (zap-hosting.com)",
+      "Decode64 (decode64.com)",
+      "WebUtility (webutility.io)"
+    ],
+    "keywords": [
+      "base64 encode",
+      "base64 decode",
+      "base64 decoder online",
+      "base64 encoder",
+      "decode base64 to text"
+    ],
+    "title": "Base64 Encode & Decode Online — Free | ToolPixi",
+    "meta": "Encode text to Base64 or decode Base64 back to text, free in your browser. Unicode-safe for emoji and accents, with a URL-safe alphabet option.",
+    "quick_answer_html": "<section class=\"section\"><h2>Base64 encode and decode — convert text to Base64 and back</h2>\n<p>Paste plain text and press <strong>Encode to Base64</strong> to get its Base64 form — for example, <em>Hello</em> becomes <em>SGVsbG8=</em> — or paste a Base64 string from an API response, email header or config file and press <strong>Decode from Base64</strong> to read the text inside. The conversion is UTF-8 safe, so emoji, accented letters and non-Latin scripts encode and decode correctly instead of breaking the way a plain btoa call does, and the result updates live as you type, ready to copy or download as a .txt file.</p>\n<p>Tick <strong>URL-safe alphabet</strong> for the Base64URL variant used in JWTs and URLs, where + and / become - and _ and the = padding is dropped; the decoder also ignores spaces and line breaks and restores missing padding. Remember Base64 is encoding, not encryption — anyone can decode it, so never treat it as protection for secrets. To encode an image instead use <a href=\"/image-to-base64/\">Image to Base64</a>, to turn Base64 back into a picture use <a href=\"/base64-to-image/\">Base64 to Image</a>, and for percent-encoding use the <a href=\"/url-encoder-decoder/\">URL Encoder &amp; Decoder</a>.</p></section>",
+    "faqs": [
+      [
+        "How do I decode Base64 to text?",
+        "Paste the Base64 string into the box and press Decode from Base64. The readable text appears below instantly. If the string uses - and _ instead of + and /, tick the URL-safe alphabet option first."
+      ],
+      [
+        "Is Base64 encryption?",
+        "No. Base64 is a reversible encoding that writes data using 64 printable characters; it needs no key and anyone can decode it in seconds. It makes data safe to transport as text, but it hides nothing."
+      ],
+      [
+        "Why does my Base64 fail to decode?",
+        "Usually a character outside the Base64 alphabet, a missing or extra character, or data that was never text to begin with — this decoder expects UTF-8 text, so Base64 of a binary file will be rejected rather than shown as gibberish."
+      ]
+    ],
+    "truth": "JS text-tools.js tpB64EncodeText/tpB64DecodeText: TEXT only (no file), TextEncoder UTF-8, URL-safe toggle (encode strips padding; decode needs toggle for -_), whitespace stripped, missing padding restored, fatal UTF-8 decode rejects binary. Live, copy/download .txt/clear. Existing: SEO_OVERRIDES yes, QUICK_ANSWER no, FAQ_TOPUPS no."
+  },
+  "hash-generator": {
+    "competitors": [
+      "CyberRamen (cyberramen.com)",
+      "Generate-Random.org (generate-random.org)",
+      "stdlib.tools (stdlib.tools)",
+      "PursTech (purstech.com)",
+      "DevTools Hub (dev.quietools.com)",
+      "Starlight Tools (starlighttools.org)"
+    ],
+    "keywords": [
+      "hash generator",
+      "md5 hash generator",
+      "sha256 generator",
+      "sha-512 hash generator",
+      "generate hash online"
+    ],
+    "title": "Hash Generator — MD5, SHA-256 & SHA-512 Online | ToolPixi",
+    "meta": "Generate MD5, SHA-1, SHA-256 and SHA-512 hashes of any text, live as you type. Free hash generator that runs in your browser — nothing uploaded.",
+    "quick_answer_html": "<section class=\"section\"><h2>Hash generator — MD5, SHA-1, SHA-256 and SHA-512 hashes of your text</h2>\n<p>Type or paste any text and this hash generator shows all four fingerprints at once, updating live as you type: <strong>MD5</strong> (32 hex characters), <strong>SHA-1</strong> (40), <strong>SHA-256</strong> (64) and <strong>SHA-512</strong> (128). The same text always produces the same hash — <em>hello</em> is always the SHA-256 <em>2cf24dba…938b9824</em> — while changing a single letter changes every hash completely, which is exactly what makes hashes useful for spotting tampering and verifying that two copies of a text match. Each hash has its own copy button, and the hashing happens in your browser, so the text is never uploaded.</p>\n<p>Choose SHA-256 for modern integrity checks; MD5 and SHA-1 are included for matching older checksums, but both are broken for security purposes and none of these fast hashes should be used to store passwords. To create a strong password instead use the <a href=\"/password-generator/\">Password Generator</a>, to encode text reversibly use the <a href=\"/base64-encoder-decoder/\">Base64 Encoder &amp; Decoder</a>, and for unique IDs use the <a href=\"/uuid-generator/\">UUID Generator</a>.</p></section>",
+    "faqs": [
+      [
+        "How do I generate a SHA-256 hash online?",
+        "Type or paste your text into the box and read the SHA-256 row — it updates as you type and is always 64 hex characters. Press its Copy button to copy the full hash."
+      ],
+      [
+        "What is the difference between MD5 and SHA-256?",
+        "MD5 produces a 128-bit hash (32 hex characters) and is fast but cryptographically broken, so it is only fit for legacy checksums. SHA-256 produces a 256-bit hash (64 hex characters) and is the current standard choice for integrity checks."
+      ],
+      [
+        "Can I hash a file with this tool?",
+        "This generator hashes text you type or paste. To checksum a downloaded file, use your operating system's command — sha256sum on Linux, shasum -a 256 on macOS, or Get-FileHash in PowerShell — and compare the result."
+      ]
+    ],
+    "truth": "JS text-tools.js hash-gen: text only, MD5 pure-JS tpMd5, SHA-1/256/512 via crypto.subtle (blank if WebCrypto unavailable), live on input, lowercase hex, per-hash copy. NO file hashing, NO SHA-384, NO uppercase toggle, NO HMAC. Existing: SEO_OVERRIDES yes, QUICK_ANSWER no, FAQ_TOPUPS no."
+  },
+  "uuid-generator": {
+    "competitors": [
+      "SimplyUtils (simplyutils.com)",
+      "DevPik (devpik.com)",
+      "OpenFormatter (openformatter.com)",
+      "BulkMaker (bulkmaker.com)"
+    ],
+    "keywords": [
+      "uuid generator",
+      "random uuid generator",
+      "bulk uuid generator",
+      "guid generator",
+      "generate uuid v4"
+    ],
+    "title": "UUID Generator — Random UUID v4 & GUID Online | ToolPixi",
+    "meta": "Generate random UUIDs (GUIDs) online — one at a time or up to 100 in a bulk list. Version 4, cryptographically random, made on your device. Free.",
+    "quick_answer_html": "<section class=\"section\"><h2>UUID generator — random version 4 UUIDs and GUIDs in bulk</h2>\n<p>Choose how many IDs you need — from 1 to 100 — and this UUID generator creates them instantly in the standard 8-4-4-4-12 form, for example <em>3f7c4e8a-9b1d-4f2a-8e6c-5d0fa12b3c47</em>, where the 4 starting the third group marks it as version 4. The random bits come from your browser cryptographic random source, the IDs are made on your device and stored nowhere, and the whole list copies in one click or downloads as a .txt file, ready for database keys, API request IDs, test fixtures and seed data.</p>\n<p>A UUID and a GUID are the same 128-bit identifier — GUID is simply the Microsoft name for it in Windows, .NET and SQL Server — so these IDs work anywhere a GUID is asked for. With 122 random bits, collisions are not a practical concern. For a human-usable secret instead of an ID, use the <a href=\"/password-generator/\">Password Generator</a>; to fingerprint text use the <a href=\"/hash-generator/\">Hash Generator</a>, and for plain random picks use the <a href=\"/random-number-generator/\">Random Number Generator</a>.</p></section>",
+    "faqs": [
+      [
+        "How do I generate a UUID online?",
+        "Set the count (1 to 100) and press Generate UUIDs. A fresh list of version 4 UUIDs appears, one per line, ready to copy all at once or download as a text file."
+      ],
+      [
+        "What is the difference between a UUID and a GUID?",
+        "There is no difference in the value itself — both are the same 128-bit identifier in 8-4-4-4-12 hex form. UUID is the standard's name; GUID is the Microsoft name for it, so this tool works as a GUID generator too."
+      ],
+      [
+        "How many UUIDs can I generate at once?",
+        "Up to 100 per click in a bulk list. Press Generate again for another batch — each batch is freshly random and nothing is saved between visits."
+      ]
+    ],
+    "truth": "JS text-tools.js uuid-gen: v4 ONLY, 1-100 per click, lowercase dashed 8-4-4-4-12, crypto.getRandomValues (Math.random fallback), copy all/download .txt. NO v1/v7, NO uppercase/no-dash/braces formats. Existing: SEO_OVERRIDES yes, QUICK_ANSWER no, FAQ_TOPUPS no."
+  },
+  "lorem-ipsum-generator": {
+    "competitors": [
+      "TabUtils (tabutils.com)",
+      "Cleverly Tools (cleverly.tools)",
+      "Arteon Tools (arteontools.com)"
+    ],
+    "keywords": [
+      "lorem ipsum generator",
+      "placeholder text generator",
+      "dummy text generator",
+      "lorem ipsum paragraphs",
+      "generate lorem ipsum"
+    ],
+    "title": "Lorem Ipsum Generator — Placeholder Text | ToolPixi",
+    "meta": "Generate lorem ipsum placeholder text by paragraphs, sentences or words — up to 50 at a time. Copy or download free, no sign-up, instant dummy text.",
+    "quick_answer_html": "<section class=\"section\"><h2>Lorem ipsum generator — placeholder text by paragraphs, sentences or words</h2>\n<p>Pick the unit your layout thinks in — <strong>paragraphs</strong> for a page mockup, <strong>sentences</strong> for a card or blurb, or an exact <strong>word count</strong> for a label or button — set how many you need (1 to 50), and press Generate. Keep the classic <em>Lorem ipsum dolor sit amet…</em> opening ticked for the familiar start, or untick it for fully random text; every generation is freshly shuffled, and the result copies in one click or downloads as a .txt file with its word count shown.</p>\n<p>Lorem ipsum is scrambled Latin derived from Cicero, used since the 1960s because its word lengths and letter patterns resemble real English closely enough to judge spacing and layout, while nobody stops to read it. When the real copy arrives, check its length in the <a href=\"/word-counter/\">Word Counter</a> or <a href=\"/character-counter/\">Character Counter</a>, and hear how it sounds with <a href=\"/text-to-speech/\">Text to Speech</a>.</p></section>",
+    "faqs": [
+      [
+        "How do I generate lorem ipsum paragraphs?",
+        "Leave Paragraphs selected, set the number (1 to 50), and press Generate text. The placeholder paragraphs appear below, ready to copy or download. Switch to Sentences or Words when you need a smaller, exact amount."
+      ],
+      [
+        "What does lorem ipsum mean?",
+        "It is not meaningful Latin — it is scrambled text derived from the De finibus bonorum et malorum (45 BC), rearranged so it looks like real copy without saying anything, which is why designers use it as placeholder text."
+      ],
+      [
+        "Can I use lorem ipsum in a commercial project?",
+        "Yes. Lorem ipsum is standard dummy text with no owner and no licence to worry about; it is meant to be replaced by your real copy before launch."
+      ]
+    ],
+    "truth": "JS text-tools.js tpLorem: paragraphs/sentences/words 1-50, sentence 8-15 words, paragraph 4-7 sentences, ~63-word bank, classic-start toggle (paragraphs/sentences only; ignored in words mode), copy/download .txt, word-count note. NO HTML/Markdown output, NO style variants. Existing: SEO_OVERRIDES NO (only one of the 10), QUICK_ANSWER no, FAQ_TOPUPS no."
+  },
+  "text-to-speech": {
+    "competitors": [
+      "IsekaiKit (isekaikit.com)",
+      "TextIntoAudio (textintoaudio.com)",
+      "TNAADO Tools (tools.tnaado.ca)",
+      "ReadAnyText (readanytext.com)",
+      "Sandbook (sandbook.app)"
+    ],
+    "keywords": [
+      "text to speech",
+      "text to speech online",
+      "read text aloud",
+      "text reader online",
+      "voice reader"
+    ],
+    "title": "Text to Speech Online — Read Text Aloud Free | ToolPixi",
+    "meta": "Listen to any text read aloud free: paste it, pick a voice, set speed and pitch, press Speak. Online text reader using your browser's own voices.",
+    "quick_answer_html": "<section class=\"section\"><h2>Text to speech online — read any text aloud in your browser</h2>\n<p>Paste an article, an email, your notes or your own draft, pick a voice, and press <strong>Speak</strong> to hear it read aloud — proofreading by ear catches clumsy sentences your eyes skip, and listening is an easy way through long reading. Speed adjusts from 0.5× to 2× (slower for dictation and language practice, faster to skim), pitch from 0 to 2, and Pause, Resume and Stop control playback. The voices are the ones built into your browser and device, so the list differs between computers and phones; voices are labelled on-device or online so you can see which kind you picked.</p>\n<p>One honest limit: this reader plays speech live and does not produce an MP3 or audio file to download, because browser speech synthesis does not hand the audio back to the page. Nothing is recorded by ToolPixi, and on-device voices keep your text entirely on your device. To check how long a passage takes to read, use the <a href=\"/reading-time-calculator/\">Reading Time Calculator</a>; to count it first, the <a href=\"/word-counter/\">Word Counter</a>; and to get text out of a picture so it can be read aloud, the <a href=\"/image-to-text/\">Image to Text (OCR)</a> tool.</p></section>",
+    "faqs": [
+      [
+        "How do I get text read aloud online for free?",
+        "Paste the text into the box, choose a voice, and press Speak. It is read aloud immediately using your browser built-in voices — free, with no sign-up and nothing to install."
+      ],
+      [
+        "Why do the voices differ on my phone and computer?",
+        "The voice list comes from your browser and operating system, not from this site, so each device offers its own voices and languages. Adding a language pack in your device settings, or trying Chrome or Edge, usually widens the choice."
+      ],
+      [
+        "Can I download the speech as an MP3?",
+        "No — this tool reads aloud live through your browser speech engine, which does not give web pages the audio data, so there is no file to save. It is built for listening and proofreading on the spot."
+      ]
+    ],
+    "truth": "JS text-tools.js text-speech: Web Speech API speechSynthesis, single utterance, browser voice list labelled on-device/online, rate 0.5-2, pitch 0-2, Speak/Pause-Resume/Stop. NO MP3/WAV download, NO volume, NO sentence highlighting. Existing: SEO_OVERRIDES yes, QUICK_ANSWER no, FAQ_TOPUPS no."
+  },
+  "image-to-text": {
+    "competitors": [
+      "iFormat (iformat.io)",
+      "AiouOcrPro (aiouocr.com)",
+      "CombinePost (combinepost.com)",
+      "GoConverter (goconverter.com)"
+    ],
+    "keywords": [
+      "image to text",
+      "image to text converter",
+      "ocr online",
+      "extract text from image",
+      "photo to text converter"
+    ],
+    "title": "Image to Text Converter — OCR Online Free | ToolPixi",
+    "meta": "Free image to text converter with OCR: drop in a photo or screenshot and extract the words — copy them or download a text file. Runs in your browser.",
+    "quick_answer_html": "<section class=\"section\"><h2>Image to text converter — extract text from a photo or screenshot with OCR</h2>\n<p>Drop in a photo, screenshot or scan — JPG, PNG or WebP — and this image to text converter runs OCR (optical character recognition) to pull the words out as editable text you can copy or download as a .txt file, with the word and character count shown. Screenshots of chats and error messages, photos of whiteboards and book pages, and scanned letters are the everyday jobs. The OCR engine is Tesseract, running entirely inside your browser: your image is never uploaded, and the first use downloads the engine once (about 10 MB), after which reading is quick.</p>\n<p>Honest limits: it reads printed English text, not handwriting, and blurry, angled or low-contrast photos produce mistakes, so a straight, well-lit, high-contrast image gives the cleanest result — always proofread names and numbers. For a PDF instead of a picture use <a href=\"/pdf-to-text/\">PDF to Text</a>, to hear the extracted text use <a href=\"/text-to-speech/\">Text to Speech</a>, and to count or trim it use the <a href=\"/character-counter/\">Character Counter</a>.</p></section>",
+    "faqs": [
+      [
+        "How do I extract text from an image online?",
+        "Drop the image onto the box above or tap to choose it. The OCR engine reads the printed text and shows it in an editable box — copy it, fix any mistakes, or download it as a .txt file."
+      ],
+      [
+        "Is my image uploaded for OCR processing?",
+        "No. The Tesseract OCR engine runs inside your browser and the image never leaves your device; only the engine itself is downloaded, once, the first time you use the tool."
+      ],
+      [
+        "Which languages does the OCR read?",
+        "English printed text. Handwriting is not reliably read, and text in other scripts will come out garbled — for those, a multi-language OCR service is the better tool."
+      ]
+    ],
+    "truth": "JS ocr.js CONFIRMED: Tesseract.js self-hosted /assets/vendor/tesseract/, createWorker('eng','1') = English ONLY, LSTM, lazy-loaded on first image (~10MB per UI), single image image/*, progress bar, copy/download extracted-text.txt, word/char meta. NO PDF, NO multi-image, NO language choice, NO clipboard paste. Existing: SEO_OVERRIDES yes, QUICK_ANSWER yes, FAQ_TOPUPS yes — WARNING rendered page shows duplicated FAQs (topups repeat base FAQs); parent should dedupe on apply."
+  }
+}

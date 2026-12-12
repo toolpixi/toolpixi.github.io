@@ -1,0 +1,444 @@
+{
+ "celsius-to-fahrenheit": {
+  "competitors": [
+   "calcarena.com — 'Celsius to Fahrenheit Converter: °F = °C × 9/5 + 32'; FAQ 'What is the formula...?', 'At what temperature are Celsius and Fahrenheit equal?' (https://calcarena.com/converters/celsius-to-fahrenheit-converter.html)",
+   "forcalculator.com — FAQ 'What is 37 degrees Celsius in Fahrenheit?' 98.6, 'What is 100 degrees Celsius in Fahrenheit?' 212 (https://forcalculator.com/calculators/celsius-to-fahrenheit-converter/)",
+   "digicalc.net — H2 '37 Celsius to Fahrenheit — Normal Body Temperature', '100 Celsius to Fahrenheit — Boiling Point' (https://www.digicalc.net/celsius-to-fahrenheit-conversion)",
+   "simpleonlinecounter.com — 'Free · No sign-up', short answer 37°C=98.6°F, shortcut warning (https://simpleonlinecounter.com/celsius-to-fahrenheit)"
+  ],
+  "keywords": [
+   "celsius to fahrenheit",
+   "celsius to fahrenheit converter",
+   "37 celsius to fahrenheit",
+   "what is 38 celsius in fahrenheit",
+   "c to f formula",
+   "180 celsius to fahrenheit oven"
+  ],
+  "title": "Celsius to Fahrenheit Converter — 37°C = 98.6°F | ToolPixi",
+  "meta": "Convert Celsius to Fahrenheit free: °F = °C × 9/5 + 32. 37°C is 98.6°F, 20°C is 68°F and 100°C is 212°F. Instant °C to °F converter, no sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>What is 37 degrees Celsius in Fahrenheit?</h2><p><strong>37°C is 98.6°F.</strong> Use the exact formula <strong>°F = °C × 9/5 + 32</strong>: 37 × 9/5 = 66.6, then 66.6 + 32 = 98.6°F. Type any Celsius value above and the Fahrenheit answer updates instantly, both ways.</p><p>Common values: 0°C = 32°F (freezing), 20°C = 68°F, 30°C = 86°F, 38°C = 100.4°F (fever threshold), 100°C = 212°F (boiling) and 180°C = 356°F for a hot oven. Going the other way, use the <a href=\"/fahrenheit-to-celsius/\">Fahrenheit to Celsius converter</a> — 100°F is 37.78°C — or the <a href=\"/unit-converter/\">unit converter</a> for every other pair.</p></section>",
+  "faqs": [
+   [
+    "What is 37 degrees Celsius in Fahrenheit?",
+    "37°C is 98.6°F: 37 × 9/5 + 32 = 66.6 + 32 = 98.6°F, the classic normal body-temperature figure."
+   ],
+   [
+    "What is 38°C in Fahrenheit?",
+    "38°C is 100.4°F (38 × 9/5 + 32 = 100.4), the commonly used fever threshold."
+   ],
+   [
+    "How do I convert Celsius to Fahrenheit quickly?",
+    "Multiply by 9/5 (1.8) and add 32. For example 25°C × 1.8 + 32 = 77°F. Doubling and adding 30 is only a rough estimate — it turns 37°C into 104°F instead of 98.6°F."
+   ]
+  ],
+  "truth": "Current SEO_OVERRIDES title 'Celsius to Fahrenheit Converter — °C to °F, Free Online' (no | ToolPixi), meta formula+table claim; QUICK_ANSWER absent. Factor exact °F=°C×9/5+32; verified 37→98.6, 38→100.4, 180→356."
+ },
+ "fahrenheit-to-celsius": {
+  "competitors": [
+   "kittokit.com — '100 °F is 37.78 °C', FAQ 'How much is 100 °F in Celsius?', 'What is 350 °F in Celsius for baking?' (https://kittokit.com/en/fahrenheit-to-celsius)",
+   "orcacalc.com — quick answer 350°F=176.67°C, 98.6°F=37°C, 72°F=22.2°C (https://www.orcacalc.com/conversions/fahrenheit-to-celsius/)",
+   "metacalculator.org — worked examples 100°F=37.7778°C, 350°F oven=176.6667°C (https://metacalculator.org/calculators/fahrenheit-to-celsius-converter.html)",
+   "formulopia.com — FAQ 'What is 100 °F in Celsius?', 'What is 350 °F in Celsius?' (https://formulopia.com/en/fahrenheit-to-celsius/)"
+  ],
+  "keywords": [
+   "fahrenheit to celsius",
+   "fahrenheit to celsius converter",
+   "100 degrees fahrenheit in celsius",
+   "350 fahrenheit to celsius",
+   "f to c formula",
+   "98.6 fahrenheit to celsius"
+  ],
+  "title": "Fahrenheit to Celsius Converter — 100°F = 37.78°C | ToolPixi",
+  "meta": "Convert Fahrenheit to Celsius free: °C = (°F − 32) × 5/9. 100°F is 37.78°C, 350°F is 176.67°C and 98.6°F is 37°C. Instant, no sign-up needed.",
+  "quick_answer_html": "<section class=\"section\"><h2>What is 100 degrees Fahrenheit in Celsius?</h2><p><strong>100°F is 37.78°C.</strong> Use the exact formula <strong>°C = (°F − 32) × 5/9</strong>: (100 − 32) × 5/9 = 68 × 5/9 = 37.78°C. Type any Fahrenheit value above and the Celsius answer updates instantly, both ways.</p><p>Common values: 32°F = 0°C (freezing), 72°F = 22.22°C (room temperature), 98.6°F = 37°C, 100.4°F = 38°C, 212°F = 100°C (boiling) and a 350°F baking oven = 176.67°C, usually set to 175–180°C. Reverse it with the <a href=\"/celsius-to-fahrenheit/\">Celsius to Fahrenheit converter</a>, or use the <a href=\"/unit-converter/\">unit converter</a> for other units.</p></section>",
+  "faqs": [
+   [
+    "What is 100°F in Celsius?",
+    "100°F is 37.78°C: (100 − 32) × 5/9 = 37.78°C, just below the 100.4°F (38°C) fever threshold."
+   ],
+   [
+    "What is 350°F in Celsius for baking?",
+    "350°F is 176.67°C: (350 − 32) × 5/9 = 176.67°C. Metric ovens are usually set to 175°C or 180°C."
+   ],
+   [
+    "How do I convert Fahrenheit to Celsius?",
+    "Subtract 32, then multiply by 5/9. For example 72°F: (72 − 32) × 5/9 = 22.22°C."
+   ]
+  ],
+  "truth": "Current SEO_OVERRIDES title without | ToolPixi; QUICK_ANSWER absent. Exact °C=(°F−32)×5/9; verified 100→37.7778, 350→176.6667, 72→22.2222."
+ },
+ "kg-to-lbs": {
+  "competitors": [
+   "calcist.com — 'KG to LBS Converter – Kilograms to Pounds Chart'; FAQ 'What is 70 kg in pounds?' 154.32 (https://www.calcist.com/kg-to-lbs/)",
+   "convertershq.com — 'multiply by 2.20462', worked example 70 kg=154.32 lb, body-weight chart (https://convertershq.com/kg-to-lbs/)",
+   "clovedesk.com — worked example 70 kg, pounds+ounces and stone 11 st 0.3 lb (https://clovedesk.com/tools/weight-converter)",
+   "digitalcalculators.net — Quick Answer 50 kg=110.23 lb, 70 kg=154.32 lb, 100 kg=220.46 lb; FAQ 'How many lbs is 70 kg?' (https://digitalcalculators.net/kg-to-lbs-converter/)"
+  ],
+  "keywords": [
+   "kg to lbs",
+   "kg to lbs converter",
+   "70 kg in pounds",
+   "how many lbs is 70 kg",
+   "kilograms to pounds",
+   "100 kg to lbs"
+  ],
+  "title": "Kg to Lbs Converter — 70 kg = 154.32 lbs | ToolPixi",
+  "meta": "Convert kg to lbs free: 1 kg = 2.20462 lbs, so 70 kg is 154.32 lbs and 100 kg is 220.46 lbs. Instant kilograms to pounds converter, no sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>How many lbs is 70 kg?</h2><p><strong>70 kg is 154.32 lbs</strong> (154 lb 5.2 oz). One pound is exactly 0.45359237 kg, so use <strong>lbs = kg ÷ 0.45359237</strong>, or multiply by 2.20462: 70 × 2.20462 = 154.32 lbs. Type any weight above and both directions update instantly.</p><p>Common body weights: 50 kg = 110.23 lbs, 60 kg = 132.28 lbs, 80 kg = 176.37 lbs and 100 kg = 220.46 lbs. For the reverse, use the <a href=\"/lbs-to-kg/\">lbs to kg converter</a> (150 lbs = 68.04 kg), check the result in the <a href=\"/bmi-calculator/\">BMI calculator</a>, or convert other units with the <a href=\"/unit-converter/\">unit converter</a>.</p></section>",
+  "faqs": [
+   [
+    "How many lbs is 70 kg?",
+    "70 kg is 154.32 lbs, or 154 lb 5.2 oz: 70 ÷ 0.45359237 = 154.32 lbs."
+   ],
+   [
+    "What is 100 kg in pounds?",
+    "100 kg is 220.46 lbs: 100 × 2.20462 = 220.46 lbs."
+   ],
+   [
+    "How do I convert kg to lbs quickly?",
+    "Multiply by 2.20462 for the exact answer. A mental shortcut is double the kg and add 10%: 70 kg → 140 + 14 = 154 lbs, within about 0.3 lb of the exact 154.32 lbs."
+   ]
+  ],
+  "truth": "Current SEO_OVERRIDES title without | ToolPixi; QUICK_ANSWER absent. 1 lb=0.45359237 kg exact, 1 kg=2.20462262 lb; verified 70→154.3236, 100→220.4623, 0.3236×16=5.18 oz."
+ },
+ "lbs-to-kg": {
+  "competitors": [
+   "calcist.com — 'LBS to KG Converter'; FAQ 'What is 150 pounds in kilograms?' 68.04, 'What is 200 pounds...?' 90.72 (https://www.calcist.com/lbs-to-kg/)",
+   "convertershq.com — worked examples 150 lb=68.04 kg, 200 lb=90.72 kg; FAQ 'How many kg is 150 lbs?' (https://convertershq.com/lbs-to-kg/)",
+   "proficalc.com — FAQ 'What is 150 lbs in kg?', 'What is 200 lbs in kg?', halve-minus-10% shortcut (https://proficalc.com/lbs-to-kg/)",
+   "multicalculators.com — Quick Answer 10 lbs=4.536 kg, 150 lbs=68.039 kg, 200 lbs=90.718 kg (https://multicalculators.com/lbs-to-kg-converter/)"
+  ],
+  "keywords": [
+   "lbs to kg",
+   "lbs to kg converter",
+   "150 lbs in kg",
+   "how many kg is 200 lbs",
+   "pounds to kilograms",
+   "100 lbs to kg"
+  ],
+  "title": "Lbs to Kg Converter — 150 lbs = 68.04 kg | ToolPixi",
+  "meta": "Convert lbs to kg free: 1 lb = 0.45359237 kg, so 150 lbs is 68.04 kg and 200 lbs is 90.72 kg. Instant pounds to kilograms converter, no sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>How many kg is 150 lbs?</h2><p><strong>150 lbs is 68.04 kg.</strong> One pound is exactly 0.45359237 kg, so use <strong>kg = lbs × 0.45359237</strong>: 150 × 0.45359237 = 68.04 kg. Type any weight above and both directions update instantly.</p><p>Common values: 50 lbs = 22.68 kg (a typical checked-bag limit), 100 lbs = 45.36 kg, 180 lbs = 81.65 kg and 200 lbs = 90.72 kg. For the reverse, use the <a href=\"/kg-to-lbs/\">kg to lbs converter</a> (70 kg = 154.32 lbs), check the result in the <a href=\"/bmi-calculator/\">BMI calculator</a>, or convert other units with the <a href=\"/unit-converter/\">unit converter</a>.</p></section>",
+  "faqs": [
+   [
+    "How many kg is 150 lbs?",
+    "150 lbs is 68.04 kg: 150 × 0.45359237 = 68.0389 kg, rounded to 68.04 kg."
+   ],
+   [
+    "What is 200 lbs in kg?",
+    "200 lbs is 90.72 kg: 200 × 0.45359237 = 90.7185 kg, rounded to 90.72 kg."
+   ],
+   [
+    "How do I convert lbs to kg quickly?",
+    "Multiply by 0.45359237 for the exact answer. A mental shortcut is halve the pounds and take off 10%: 150 lbs → 75 − 7.5 = 67.5 kg, about 1% under the exact 68.04 kg."
+   ]
+  ],
+  "truth": "Current SEO_OVERRIDES title without | ToolPixi; QUICK_ANSWER absent. Exact factor 0.45359237; verified 150→68.0389, 200→90.7185, 50→22.6796."
+ },
+ "cm-to-inches": {
+  "competitors": [
+   "yardmaths.com — 'Height in cm to feet and inches', FAQ 'How do I convert 170 cm to feet and inches?' 5 ft 6.9 in (https://yardmaths.com/cm-to-inches/)",
+   "nrtechstudio.com — 180 cm=70.87 in=5'10.87\", FAQ 'What is 180 cm in feet and inches?', 'What is 170 cm...?' (https://www.nrtechstudio.com/tools/cm-to-inches-converter/)",
+   "pauldigital.dev — FAQ 'How tall is 180 cm in feet and inches?' 5 ft 10.87 in, height table 150–180 cm (https://pauldigital.dev/guides/centimeters-inches-and-feet-converting-heights/)",
+   "clovedesk.com — height chart 170 cm=5 ft 6.9 in, 175 cm=5 ft 8.9 in, 180 cm=5 ft 10.9 in (https://clovedesk.com/tools/length-and-height-converter)"
+  ],
+  "keywords": [
+   "cm to inches",
+   "cm to inches converter",
+   "170 cm in inches",
+   "180 cm in feet and inches",
+   "how tall is 170 cm",
+   "centimeters to inches"
+  ],
+  "title": "Cm to Inches Converter — 170 cm = 66.93 in | ToolPixi",
+  "meta": "Convert cm to inches free: divide by 2.54. 170 cm is 66.93 inches (5 ft 6.9 in) and 180 cm is 70.87 inches. Instant converter, no sign-up needed.",
+  "quick_answer_html": "<section class=\"section\"><h2>What is 170 cm in inches and feet?</h2><p><strong>170 cm is 66.93 inches — 5 ft 6.9 in</strong> (usually called 5 ft 7 in). One inch is exactly 2.54 cm, so use <strong>inches = cm ÷ 2.54</strong>: 170 ÷ 2.54 = 66.93 in, and 66.93 ÷ 12 = 5 ft with 6.93 in left over.</p><p>Common heights: 160 cm = 62.99 in (5 ft 3.0 in), 175 cm = 68.90 in (5 ft 8.9 in), 180 cm = 70.87 in (5 ft 10.9 in) and 100 cm = 39.37 in. Reverse it with the <a href=\"/inches-to-cm/\">inches to cm converter</a>, get metres from the <a href=\"/feet-to-meters/\">feet to meters converter</a>, or use the <a href=\"/unit-converter/\">unit converter</a> for other lengths.</p></section>",
+  "faqs": [
+   [
+    "What is 170 cm in feet and inches?",
+    "170 cm is 66.93 inches, which is 5 ft 6.93 in — usually rounded to 5 ft 7 in. Working: 170 ÷ 2.54 = 66.93 in."
+   ],
+   [
+    "How tall is 180 cm in feet and inches?",
+    "180 cm is 70.87 inches, which is 5 ft 10.87 in — usually rounded to 5 ft 11 in."
+   ],
+   [
+    "How do I convert cm to inches?",
+    "Divide the centimetres by 2.54, because 1 inch is exactly 2.54 cm. For example 100 cm ÷ 2.54 = 39.37 inches."
+   ]
+  ],
+  "truth": "Current SEO_OVERRIDES title without | ToolPixi; QUICK_ANSWER absent. 1 in=2.54 cm exact; verified 170→66.9291 (5ft6.93), 180→70.8661, 160→62.9921."
+ },
+ "inches-to-cm": {
+  "competitors": [
+   "revisiontown.com — Quick Answer 10 in=25.4 cm, height table 5 ft 6 in=167.64 cm, 5 ft 10 in=177.8 cm (https://revisiontown.com/inches-to-cm-converter/)",
+   "slickcalcs.com — FAQ 'How many centimeters is 5 feet 9 inches?' 175.26 cm; 5 ft 6 in=167.6 cm (https://slickcalcs.com/news/convert-inches-to-centimeters)",
+   "toolora.org — '6 inches equals 15.24 cm, and 5 feet 11 inches equals 180.34 cm', height table (https://toolora.org/blog/inches-to-cm-the-exact-height-and-length-conversion)",
+   "dorapdf.com — height chart 5 ft 6 in=167.6 cm, 6 ft 0 in=182.9 cm (https://dorapdf.com/blog/length-conversion-chart-inches-feet-cm-meters-miles/)"
+  ],
+  "keywords": [
+   "inches to cm",
+   "inches to cm converter",
+   "5 feet 6 inches in cm",
+   "10 inches to cm",
+   "how many cm is 5 ft 10",
+   "inches to centimeters"
+  ],
+  "title": "Inches to Cm Converter — 5 ft 6 in = 167.64 cm | ToolPixi",
+  "meta": "Convert inches to cm free: multiply by 2.54. 10 inches is 25.4 cm and 5 ft 6 in (66 in) is 167.64 cm. Instant inches to centimetres converter.",
+  "quick_answer_html": "<section class=\"section\"><h2>How many cm is 5 feet 6 inches?</h2><p><strong>5 ft 6 in is 167.64 cm.</strong> First turn the height into inches — 5 × 12 + 6 = 66 in — then use <strong>cm = inches × 2.54</strong>, because one inch is exactly 2.54 cm: 66 × 2.54 = 167.64 cm.</p><p>Common values: 10 in = 25.4 cm, 12 in (1 ft) = 30.48 cm, 5 ft 10 in (70 in) = 177.8 cm and 6 ft (72 in) = 182.88 cm. Never write 5 ft 6 in as 5.6 ft — that is a different height. Reverse it with the <a href=\"/cm-to-inches/\">cm to inches converter</a>, get metres from the <a href=\"/feet-to-meters/\">feet to meters converter</a>, or use the <a href=\"/unit-converter/\">unit converter</a>.</p></section>",
+  "faqs": [
+   [
+    "How many cm is 5 feet 6 inches?",
+    "5 ft 6 in is 66 inches, and 66 × 2.54 = 167.64 cm, about 168 cm."
+   ],
+   [
+    "What is 10 inches in cm?",
+    "10 inches is 25.4 cm: 10 × 2.54 = 25.4 cm."
+   ],
+   [
+    "How many cm is 6 feet?",
+    "6 feet is 72 inches, and 72 × 2.54 = 182.88 cm, about 183 cm."
+   ]
+  ],
+  "truth": "Current SEO_OVERRIDES title without | ToolPixi; QUICK_ANSWER absent. Exact 2.54; verified 66in→167.64, 70in→177.8, 72in→182.88."
+ },
+ "mm-to-inches": {
+  "competitors": [
+   "effortlessmath.com — '25 mm = 0.9843 in', nearest-fraction chart to 1/64 (https://www.effortlessmath.com/math-topics/mm-to-inches-converter/)",
+   "onlycalculators.com — FAQ 'What is 25 mm in inches?' 0.9843, 'How do I convert mm to fractional inches?' (https://www.onlycalculators.com/other/other/mm-to-inches-conversion/)",
+   "miniwebtool.com — decimal + nearest fraction, 100 mm=3.937 in=3 15/16 in, 12.7 mm=1/2 in (https://miniwebtool.com/mm-to-inches-converter/)",
+   "calcarena.com — '1 millimeter = 0.03937008 inches', 6 mm=0.236 in just under 1/4 in (https://calcarena.com/converters/mm-to-inches-conversion.html)"
+  ],
+  "keywords": [
+   "mm to inches",
+   "mm to inches converter",
+   "25 mm to inches",
+   "100 mm in inches",
+   "mm to inches fraction chart",
+   "10 mm to inches"
+  ],
+  "title": "Mm to Inches Converter — 25 mm = 0.984 in | ToolPixi",
+  "meta": "Convert mm to inches free: divide by 25.4. 25 mm is 0.984 inches, 10 mm is 0.394 inches and 100 mm is 3.937 inches. Instant converter, no sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>What is 25 mm in inches?</h2><p><strong>25 mm is 0.984 inches</strong> — just under 1 inch, because 25.4 mm is exactly 1 inch. Use <strong>inches = mm ÷ 25.4</strong>: 25 ÷ 25.4 = 0.9843 in, which is 63/64 in on a fine ruler.</p><p>Common sizes: 6 mm = 0.236 in (just under 1/4 in), 10 mm = 0.394 in (about 3/8 in), 12.7 mm = exactly 1/2 in, 50 mm = 1.969 in and 100 mm = 3.937 in (about 3 15/16 in). Reverse it with the <a href=\"/inches-to-mm/\">inches to mm converter</a>, work in centimetres with the <a href=\"/cm-to-inches/\">cm to inches converter</a>, or use the <a href=\"/unit-converter/\">unit converter</a>.</p></section>",
+  "faqs": [
+   [
+    "What is 25 mm in inches?",
+    "25 mm is 0.9843 inches: 25 ÷ 25.4 = 0.9843 in. It is just under 1 inch, since 25.4 mm equals exactly 1 inch."
+   ],
+   [
+    "What is 100 mm in inches?",
+    "100 mm is 3.937 inches: 100 ÷ 25.4 = 3.937 in, about 3 15/16 in on a tape measure."
+   ],
+   [
+    "How do I convert mm to fractional inches?",
+    "Divide by 25.4 for decimal inches, then round to the nearest ruler fraction. For example 10 mm ÷ 25.4 = 0.3937 in, which is about 3/8 in (0.375 in) to the nearest 1/16."
+   ]
+  ],
+  "truth": "Current SEO_OVERRIDES title without | ToolPixi; QUICK_ANSWER absent. 1 in=25.4 mm exact; verified 25→0.98425, 100→3.93701, 10→0.39370, 6→0.23622."
+ },
+ "inches-to-mm": {
+  "competitors": [
+   "miniwebtool.com — fraction input 3/8, 3 1/2; FAQ 'What is 1/2 inch in mm?' 12.7 (https://miniwebtool.com/inches-to-mm-converter/)",
+   "unitcalcpro.com — 'Inches to mm: Fraction Chart', 3/8 in=9.525 mm, mixed-fraction steps (https://www.unitcalcpro.com/blog/inches-to-mm)",
+   "linecad.com — FAQ 'Is 1 inch equal to 25 mm?' No, 25.4; 'What is 1 1/2 inch to mm?' 38.1 (https://linecad.com/inch-to-mm/)",
+   "componentsolutionsgroup.com — fastener chart 1/4=6.35 mm, 3/8=9.53 mm, 1/2=12.7 mm, bolt warning (https://www.componentsolutionsgroup.com/online-calculators-and-converters/metric-inch-fastener-converter/)"
+  ],
+  "keywords": [
+   "inches to mm",
+   "inches to mm converter",
+   "1 inch to mm",
+   "1/2 inch in mm",
+   "inch fraction to mm chart",
+   "3/8 inch to mm"
+  ],
+  "title": "Inches to Mm Converter — 1 inch = 25.4 mm | ToolPixi",
+  "meta": "Convert inches to mm free: multiply by 25.4. 1 inch is 25.4 mm, 1/2 inch is 12.7 mm and 3.5 inches is 88.9 mm. Instant converter with fraction chart.",
+  "quick_answer_html": "<section class=\"section\"><h2>How many mm is 1 inch?</h2><p><strong>1 inch is exactly 25.4 mm</strong> — not 25 mm. Use <strong>mm = inches × 25.4</strong> for any value: type decimal inches above (1.5 for 1 1/2 in) and the millimetres update instantly, both ways.</p><p>Common fractions: 1/4 in = 6.35 mm, 3/8 in = 9.525 mm, 1/2 in = 12.7 mm, 3/4 in = 19.05 mm, 3.5 in = 88.9 mm and 4 in = 101.6 mm. Reverse it with the <a href=\"/mm-to-inches/\">mm to inches converter</a>, work in centimetres with the <a href=\"/inches-to-cm/\">inches to cm converter</a>, or use the <a href=\"/unit-converter/\">unit converter</a> for other lengths.</p></section>",
+  "faqs": [
+   [
+    "How many mm is 1 inch?",
+    "1 inch is exactly 25.4 mm. The inch was defined as 25.4 mm in 1959, so this factor never changes."
+   ],
+   [
+    "What is 1/2 inch in mm?",
+    "1/2 inch is 12.7 mm: 0.5 × 25.4 = 12.7 mm. That is why an M12 bolt (12 mm) is slightly smaller than a 1/2 inch hole."
+   ],
+   [
+    "What is 3/8 inch in mm?",
+    "3/8 inch is 9.525 mm: 0.375 × 25.4 = 9.525 mm, about 9.53 mm."
+   ]
+  ],
+  "truth": "Current SEO_OVERRIDES title without | ToolPixi; QUICK_ANSWER absent. Exact 25.4; verified 0.5→12.7, 0.375→9.525, 3.5→88.9. Do not claim fraction-string input unless tool supports it — copy says type decimal."
+ },
+ "feet-to-meters": {
+  "competitors": [
+   "formatvolt.com — FAQ 'How many meters is 6 feet?' 1.83, 'What is 5 ft 6 in in meters?' 1.68 (https://formatvolt.com/feet-to-meters)",
+   "dayutils.com — 6 ft=1.83 m, 5 ft 6 in=5.5 ft=1.68 m, decimal-feet warning (https://dayutils.com/tools/feet-to-meters)",
+   "convertershq.com — worked example 5 ft 9 in=1.75 m, FAQ 'How many meters is 6 feet?' (https://convertershq.com/feet-to-meters/)",
+   "fylite.com — FAQ 'What is 6 feet in meters?' 1.8288, 'What is 5 feet 11 inches in meters?' 1.8034 (https://fylite.com/en/use/feet-to-meters/)"
+  ],
+  "keywords": [
+   "feet to meters",
+   "feet to meters converter",
+   "6 feet in meters",
+   "5 foot 6 in meters",
+   "how many meters is 6 feet",
+   "ft to m"
+  ],
+  "title": "Feet to Meters Converter — 6 ft = 1.83 m | ToolPixi",
+  "meta": "Convert feet to meters free: multiply by 0.3048. 6 feet is 1.83 meters, 5 ft 6 in is 1.68 meters and 10 ft is 3.048 m. Instant, no sign-up needed.",
+  "quick_answer_html": "<section class=\"section\"><h2>How many meters is 6 feet?</h2><p><strong>6 feet is 1.8288 meters</strong>, usually written 1.83 m. One foot is exactly 0.3048 m, so use <strong>meters = feet × 0.3048</strong>: 6 × 0.3048 = 1.8288 m. For feet and inches, turn the inches into a fraction of a foot first — 5 ft 6 in is 5.5 ft.</p><p>Common heights: 5 ft = 1.524 m, 5 ft 6 in = 1.6764 m (1.68 m), 5 ft 10 in = 1.778 m, 10 ft = 3.048 m (a basketball hoop). Note 5 ft 9 in is 5.75 ft, not 5.9 ft. Reverse it with the <a href=\"/meters-to-feet/\">meters to feet converter</a>, get centimetres from the <a href=\"/inches-to-cm/\">inches to cm converter</a>, or use the <a href=\"/unit-converter/\">unit converter</a>.</p></section>",
+  "faqs": [
+   [
+    "How many meters is 6 feet?",
+    "6 feet is 1.8288 meters, about 1.83 m: 6 × 0.3048 = 1.8288 m."
+   ],
+   [
+    "What is 5 ft 6 in in meters?",
+    "5 ft 6 in is 5.5 feet, and 5.5 × 0.3048 = 1.6764 meters, about 1.68 m (167.64 cm)."
+   ],
+   [
+    "How do I convert feet and inches to meters?",
+    "Divide the inches by 12 and add them to the feet, then multiply by 0.3048. For example 5 ft 10 in = 5 + 10/12 = 5.8333 ft, and 5.8333 × 0.3048 = 1.778 m."
+   ]
+  ],
+  "truth": "Current SEO_OVERRIDES title without | ToolPixi; QUICK_ANSWER absent. 1 ft=0.3048 m exact; verified 6→1.8288, 5.5→1.6764, 70in→1.778."
+ },
+ "yards-to-meters": {
+  "competitors": [
+   "fylite.com — FAQ 'What is 100 yards in meters?' 91.44, 'How do I convert yards to meters for fabric?' round up (https://fylite.com/en/use/yards-to-meters/)",
+   "pageonaut.com — FAQ 'How many meters is 100 yards?' 91.44, fabric buying rules, 25-yard pool=22.86 m (https://www.pageonaut.com/tools/yards-to-meters)",
+   "pakmath.com — 100 yd=91.44 m, cricket pitch 22 yd=20.1168 m, fabric 3 yd=2.7432 m (https://pakmath.com/length/yard-to-meter.htm)",
+   "overcalculator.com — fabric example 2.75 yd=2.5146 m, 100 yd football field (https://www.overcalculator.com/calculators/yards-to-meters)"
+  ],
+  "keywords": [
+   "yards to meters",
+   "yards to meters converter",
+   "100 yards in meters",
+   "fabric yards to meters",
+   "25 yard pool in meters",
+   "yd to m"
+  ],
+  "title": "Yards to Meters Converter — 100 yd = 91.44 m | ToolPixi",
+  "meta": "Convert yards to meters free: multiply by 0.9144. 100 yards is 91.44 meters, a 25-yard pool is 22.86 m and 2.5 yd of fabric is 2.286 m. Instant.",
+  "quick_answer_html": "<section class=\"section\"><h2>How many meters is 100 yards?</h2><p><strong>100 yards is exactly 91.44 meters</strong> — the length of an American football field between the goal lines. One yard is exactly 0.9144 m, so use <strong>meters = yards × 0.9144</strong>: 100 × 0.9144 = 91.44 m. Type any value above and both directions update instantly.</p><p>Common values: a 25-yard pool = 22.86 m, 2.5 yd of fabric = 2.286 m (buy 2.3 m), 3 yd = 2.7432 m and a 150-yard golf shot = 137.16 m. A yard is shorter than a metre, so the meter number is always smaller. Reverse it with the <a href=\"/meters-to-yards/\">meters to yards converter</a>, convert feet with the <a href=\"/feet-to-meters/\">feet to meters converter</a>, or use the <a href=\"/unit-converter/\">unit converter</a>.</p></section>",
+  "faqs": [
+   [
+    "How many meters is 100 yards?",
+    "100 yards is exactly 91.44 meters: 100 × 0.9144 = 91.44 m. That is why a 100-yard dash is 8.56 m shorter than a 100-meter sprint."
+   ],
+   [
+    "How do I convert yards to meters for fabric?",
+    "Multiply by 0.9144 and round up when buying. For example 2.5 yd × 0.9144 = 2.286 m, so buy 2.3 m; 3 yd = 2.7432 m, so buy 2.8 m."
+   ],
+   [
+    "How many meters is a 25-yard pool?",
+    "A 25-yard pool is 22.86 meters: 25 × 0.9144 = 22.86 m, shorter than a 25-meter pool."
+   ]
+  ],
+  "truth": "Current SEO_OVERRIDES title without | ToolPixi; QUICK_ANSWER EXISTS (677 chars, pool/football) — this is a stronger replacement with exact-question H2, fabric + golf values. 1 yd=0.9144 m exact; verified 100→91.44, 25→22.86, 2.5→2.286, 150→137.16."
+ },
+ "meters-to-yards": {
+  "competitors": [
+   "fylite.com — 100 m sprint=109.36 yd, 50 m pool=54.68 yd, add-9.4% shortcut (https://fylite.com/en/use/meters-to-yards/)",
+   "revisiontown.com — 1 m=1.0936132983 yd, examples 50 m pool, 100 m race (https://revisiontown.com/meters-to-yards-converter/)",
+   "orcacalc.com — FAQ 'How many yards is a 50 m pool?' 54.68, track/swimming/golf chart (https://www.orcacalc.com/conversions/meters-to-yards/)",
+   "arteontools.com — 100 m=109.36 yd, 25 m pool=27.34 yd, divide-by-0.9144 exact route (https://arteontools.com/measurements/length/meters-to-yards-converter)"
+  ],
+  "keywords": [
+   "meters to yards",
+   "meters to yards converter",
+   "100 meters in yards",
+   "50 meter pool in yards",
+   "how many yards is 100 meters",
+   "m to yd"
+  ],
+  "title": "Meters to Yards Converter — 100 m = 109.36 yd | ToolPixi",
+  "meta": "Convert meters to yards free: multiply by 1.093613. 100 meters is 109.36 yards and a 50 m pool is 54.68 yards. Instant converter, no sign-up needed.",
+  "quick_answer_html": "<section class=\"section\"><h2>How many yards is 100 meters?</h2><p><strong>100 meters is 109.36 yards.</strong> A yard is exactly 0.9144 m, so one metre is 1 ÷ 0.9144 = 1.093613 yards. Use <strong>yards = meters ÷ 0.9144</strong> (or × 1.093613): 100 × 1.093613 = 109.36 yd — about 9.4% more than the meter number.</p><p>Common values: a 25 m pool = 27.34 yd, a 50 m Olympic pool = 54.68 yd, 3 m of fabric = 3.28 yd (buy 3.5 yd) and a 400 m track lap = 437.45 yd. Reverse it with the <a href=\"/yards-to-meters/\">yards to meters converter</a> (100 yd = 91.44 m), convert feet with the <a href=\"/meters-to-feet/\">meters to feet converter</a>, or use the <a href=\"/unit-converter/\">unit converter</a>.</p></section>",
+  "faqs": [
+   [
+    "How many yards is 100 meters?",
+    "100 meters is 109.36 yards: 100 ÷ 0.9144 = 109.3613 yd. The 100 m sprint is about 9.36 yards longer than a 100-yard dash."
+   ],
+   [
+    "How many yards is a 50 m pool?",
+    "A 50 m Olympic pool is 54.68 yards: 50 × 1.093613 = 54.6807 yd, more than twice a 25-yard pool."
+   ],
+   [
+    "How do I convert meters to yards quickly?",
+    "Add about 9.4% to the meter value: 100 m + 9.4 = 109.4 yd, close to the exact 109.36 yd. For the exact answer divide by 0.9144."
+   ]
+  ],
+  "truth": "Current SEO_OVERRIDES title without | ToolPixi; QUICK_ANSWER EXISTS (643 chars) — stronger replacement with exact-question H2, fabric/track values. 1 m=1.0936132983 yd reciprocal of exact 0.9144; verified 100→109.3613, 50→54.6807, 400→437.4453."
+ },
+ "ounces-to-grams": {
+  "competitors": [
+   "rapidtables.com — FAQ 'How many grams is 8 oz?' 226.8, troy/fluid ounce warnings (https://www.rapidtables.com/convert/weight/ounce-to-gram.html)",
+   "measuringexpert.com — '1 oz = 28.35 g (Cooking Chart)', 4 oz=113 g, 8 oz=227 g kitchen rounding (https://www.measuringexpert.com/ounces-to-grams-for-cooking/)",
+   "microapp.io — FAQ 'How many grams is 8 oz?' 226.8, butter stick 4 oz=113.4 g (https://microapp.io/ounces-to-grams/)",
+   "coolconversion.com — kitchen portions 1 oz=28.35 g, 8 oz=226.8 g half pound, troy 31.10 g (https://coolconversion.com/cooking/how-many-grams-in-an-ounce/)"
+  ],
+  "keywords": [
+   "ounces to grams",
+   "ounces to grams converter",
+   "how many grams in an ounce",
+   "8 oz to grams",
+   "oz to g",
+   "4 oz in grams butter"
+  ],
+  "title": "Ounces to Grams Converter — 1 oz = 28.35 g | ToolPixi",
+  "meta": "Convert ounces to grams free: multiply by 28.3495. 1 oz is 28.35 g, 4 oz is 113.4 g and 8 oz is 226.8 g. Instant oz to g converter, no sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>How many grams are in an ounce?</h2><p><strong>1 ounce is 28.35 grams</strong> (exactly 28.349523125 g, since an ounce is 1/16 of a 453.59237 g pound). Use <strong>grams = ounces × 28.3495</strong>: type any weight above and both directions update instantly.</p><p>Common kitchen values: 4 oz = 113.4 g (a stick of butter), 8 oz = 226.8 g (half a pound, about 227 g), 12 oz = 340.2 g and 16 oz (1 lb) = 453.6 g. This is the weight ounce — a fluid ounce measures volume, and a troy ounce for gold is heavier at 31.1035 g. Reverse it with the <a href=\"/grams-to-ounces/\">grams to ounces converter</a>, weigh in kilos with the <a href=\"/lbs-to-kg/\">lbs to kg converter</a>, or use the <a href=\"/unit-converter/\">unit converter</a>.</p></section>",
+  "faqs": [
+   [
+    "How many grams are in an ounce?",
+    "One avoirdupois ounce is exactly 28.349523125 grams, about 28.35 g — the ounce used for food, cooking and postage."
+   ],
+   [
+    "How many grams is 8 oz?",
+    "8 oz is 226.8 grams: 8 × 28.3495 = 226.796 g, about 227 g. That is half a pound."
+   ],
+   [
+    "Is an ounce the same as a fluid ounce?",
+    "No. An ounce (oz) is weight: 1 oz = 28.35 g. A fluid ounce (fl oz) is volume: 1 US fl oz = 29.57 ml, so its weight depends on the liquid."
+   ]
+  ],
+  "truth": "No SEO_OVERRIDES entry (generated title/meta from TOOLS 'Ounces to Grams' / '1 oz = 28.349523 g'); QUICK_ANSWER absent. Exact 28.349523125 g; verified 8→226.7962, 4→113.3981, 16→453.59237."
+ },
+ "grams-to-ounces": {
+  "competitors": [
+   "rapidtables.com — FAQ 'How many ounces is 100 grams?' 3.5274, 500 g=1 lb 1.637 oz (https://www.rapidtables.com/convert/weight/gram-to-ounce.html)",
+   "digitalcalculators.net — Quick Answer 100 g=3.527 oz, 250 g=8.818 oz, 500 g=17.637 oz; FAQ both (https://digitalcalculators.net/grams-to-ounces-converter/)",
+   "ingredientcalculator.com — title '100g = 3.53 oz, 227g = 8 oz', baking amounts table (https://ingredientcalculator.com/grams-to-ounces)",
+   "yconvert.com — FAQ 'How many ounces are in 100 grams?' 3.53, every-100g≈3.5 oz shortcut (https://yconvert.com/convert-grams-to-ounces-recipes-postage/)"
+  ],
+  "keywords": [
+   "grams to ounces",
+   "grams to ounces converter",
+   "100 grams in ounces",
+   "how many ounces is 500 grams",
+   "g to oz",
+   "250 grams to ounces"
+  ],
+  "title": "Grams to Ounces Converter — 100 g = 3.53 oz | ToolPixi",
+  "meta": "Convert grams to ounces free: divide by 28.3495. 100 g is 3.53 oz, 250 g is 8.82 oz and 500 g is 17.64 oz. Instant g to oz converter, no sign-up.",
+  "quick_answer_html": "<section class=\"section\"><h2>How many ounces is 100 grams?</h2><p><strong>100 grams is 3.53 ounces</strong> (3.5274 oz, about 3 1/2 oz — a standard chocolate bar). One ounce is exactly 28.349523125 g, so use <strong>ounces = grams ÷ 28.3495</strong>: 100 ÷ 28.3495 = 3.5274 oz.</p><p>Common values: 250 g = 8.82 oz (a coffee bag), 500 g = 17.64 oz (1 lb 1.64 oz), 1,000 g (1 kg) = 35.27 oz, and 227 g is almost exactly 8 oz. This is the weight ounce, not the fluid ounce or the 31.1035 g troy ounce. Reverse it with the <a href=\"/ounces-to-grams/\">ounces to grams converter</a>, weigh in pounds with the <a href=\"/kg-to-lbs/\">kg to lbs converter</a>, or use the <a href=\"/unit-converter/\">unit converter</a>.</p></section>",
+  "faqs": [
+   [
+    "How many ounces is 100 grams?",
+    "100 grams is 3.5274 ounces, about 3.53 oz or 3 1/2 oz: 100 ÷ 28.3495 = 3.5274 oz."
+   ],
+   [
+    "How many ounces is 500 grams?",
+    "500 grams is 17.637 ounces, about 17.64 oz — that is 1 lb 1.64 oz, since 16 oz makes a pound."
+   ],
+   [
+    "How do I convert grams to ounces quickly?",
+    "Remember every 100 g is about 3.5 oz, so 250 g is about 8.75 oz against the exact 8.82 oz. For the exact answer divide grams by 28.3495."
+   ]
+  ],
+  "truth": "No SEO_OVERRIDES entry (generated from TOOLS 'Grams to Ounces' / '1 g = 0.035274 oz'); QUICK_ANSWER absent. Exact divisor 28.349523125; verified 100→3.52740, 500→17.63698, 250→8.81849, 227→8.00719."
+ }
+}

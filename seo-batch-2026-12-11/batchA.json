@@ -1,0 +1,349 @@
+{
+  "age-difference-calculator": {
+    "competitors": [
+      "calculatorcollection.org — title 'Age Difference Calculator: Gap Between Two Birthdays'; H2 'How it is counted', worked example 4 years 7 months 19 days (https://www.calculatorcollection.org/en/calculators/everyday/age-difference-calculator/)",
+      "agegapcalculator.imnepal.com — title 'Age Gap Calculator'; H2 'What the age gap actually measures', 'Worked examples with real calendar math' (https://agegapcalculator.imnepal.com/age-gap-calculator/)",
+      "chronologicalagecalculators.us — title 'Free Age Difference Calculator | Exact Age Gap in Years, Days'; FAQs 'How do I calculate the age difference between two people?', 'What is an age gap calculator?' (https://www.chronologicalagecalculators.us/age-difference-calculator/)",
+      "biberks.com — title 'Age Difference Calculator'; H2s 'Age gap calculator for couples', 'Is age difference the same as age gap?' (https://www.biberks.com/tools/love-age-gap-calculator)"
+    ],
+    "faqs": [
+      [
+        "What is an age gap calculator?",
+        "It is the same tool as an age difference calculator: it measures how far apart two dates of birth are and reports the gap in years, months and days, plus total days and who is older."
+      ],
+      [
+        "Does the order of the two birth dates matter?",
+        "No. Enter the dates in any order — the calculator identifies the earlier birth date, reports that person as the older of the two, and the size of the gap is identical either way."
+      ],
+      [
+        "Why is the age gap not just the difference in birth years?",
+        "Because months and days matter. Someone born 31 December 2000 and someone born 1 January 2001 have birth years one apart but an age gap of a single day. This calculator counts whole years, then whole months, then leftover days using real month lengths."
+      ]
+    ],
+    "keywords": [
+      "age difference calculator",
+      "age gap calculator",
+      "how to calculate age difference between two people",
+      "age gap by date of birth",
+      "who is older calculator",
+      "exact age gap years months days"
+    ],
+    "meta": "Free age difference calculator: enter two dates of birth and get the exact age gap in years, months and days, total days apart, and who is older.",
+    "quick_answer_html": "<section class=\"section\"><h2>How to calculate the age difference between two people</h2><p>Enter both dates of birth above and press Calculate the age gap — order does not matter, the tool finds the earlier birthday and tells you who is older. The answer is the exact calendar distance between the two birth dates: whole years first, then whole months, then the days left over, plus the same gap as a total day count. Worked example: born 12 March 1990 and 25 July 1995 gives <strong>5 years, 4 months, 13 days</strong> apart — 12 March 1990 + 5 years = 12 March 1995, + 4 months = 12 July 1995, + 13 days = 25 July 1995 — which is <strong>1,961 days</strong> in total.</p><p>An age gap never changes: it is fixed by the two birth dates, so it stays the same at every age, unlike the difference in completed years, which flips around birthdays. That is why subtracting birth years alone misleads — two people born 31 December 2000 and 1 January 2001 are only 1 day apart, not a year. For one person's exact age today use the <a href=\"/age-calculator/\">age calculator</a>, for age on a past or future date use <a href=\"/age-on-date/\">age on date</a>, and for any two dates use <a href=\"/days-between-dates/\">days between dates</a>.</p></section>",
+    "title": "Age Difference Calculator — Age Gap by Birth Date | ToolPixi",
+    "truth": "Current: SEO_OVERRIDES + FAQ_TOPUPS entries exist, no QUICK_ANSWER (pos 7.4, 274 imp/0 clicks — CTR round). Tool (dates.js): two DOB inputs, result = years/months/days apart + total days + both birth dates + who is older; same-day handled. NO current ages, NO weeks/months/decimal-years output, NO names/relationship modes — do not claim those competitor features."
+  },
+  "compress-pdf": {
+    "competitors": [
+      "typeordrop.com — title 'Compress PDF Online Free – Reduce PDF File Size'; pick 100 KB / 200 KB / 500 KB / 1 MB, FAQs 'What is the maximum file size?', 'Is Compress PDF free?' (https://www.typeordrop.com/compress-pdf)",
+      "visualpdf.com — title 'Compress PDF: Reduce PDF Size Free, No Signup'; H2 'Aim for the size you need', FAQ 'How do I compress a PDF?' (https://www.visualpdf.com/compress-pdf)",
+      "pixvibe.ai — title 'Compress PDF — Reduce PDF Size Free, No Upload'; FAQ 'How do I compress a PDF to a specific size?' (https://pixvibe.ai/tools/compress-pdf)",
+      "pdfcommunity.org — title 'Compress PDF Without Uploading – Free'; FAQ 'How do I make a PDF small enough to email?' (https://www.pdfcommunity.org/compress-pdf.html)"
+    ],
+    "faqs": [
+      [
+        "How do I compress a PDF to a specific size like 200KB?",
+        "Add the PDF, tap the 200 KB target (500, 100 and 50 KB targets are also offered) and click Compress PDF. The tool lowers image resolution step by step until the file fits, or reports the smallest size it could reach."
+      ],
+      [
+        "Will compressing make my PDF text blurry or unsearchable?",
+        "No. Only the images inside the PDF are recompressed; text, links and layout are untouched, so text stays sharp, selectable and searchable and pages keep their exact size."
+      ],
+      [
+        "Why did my PDF barely get smaller?",
+        "Most of a PDF's size is usually its images. A mostly-text PDF has almost nothing to recompress, so it may already be as small as this method can make it — then your original is returned unchanged instead of a bigger copy."
+      ]
+    ],
+    "keywords": [
+      "compress pdf",
+      "compress pdf online free",
+      "reduce pdf file size",
+      "compress pdf to 200kb",
+      "compress pdf to 100kb",
+      "pdf compressor no upload",
+      "make pdf smaller for upload"
+    ],
+    "meta": "Compress PDF online free toward 500KB, 200KB, 100KB or 50KB for upload forms. Runs in your browser, no sign-up; text stays selectable and sharp.",
+    "quick_answer_html": "<section class=\"section\"><h2>How to compress a PDF to 200KB or 100KB for an upload form</h2><p>Add your PDF above, tap the target your form demands — <strong>500 KB, 200 KB, 100 KB or 50 KB</strong> — and click Compress PDF. The tool recompresses the images inside the PDF in steps (gentlest first, stronger only if the target is missed) and downloads the smaller file with the old and new sizes shown. Worked example: an 8-page application of 2.4 MB is about 2,400 KB, so reaching a 200 KB limit means shrinking it to roughly <strong>one-twelfth</strong> of its size — possible when most of those bytes are oversized scans or photos, which is exactly what this tool squeezes.</p><p>Your text, links and page layout are untouched, so text stays selectable and searchable; only the embedded images lose resolution. Honest limit: a mostly-text PDF has little to squeeze, and some image-heavy files have a size floor above 50 or 100 KB — in that case the tool returns the smallest result it reached and says so, rather than pretending. If a file still will not fit, <a href=\"/split-pdf/\">split the PDF</a> into parts, remove unneeded pages with <a href=\"/organize-pdf/\">organize PDF</a>, or trim scanner margins first with <a href=\"/crop-pdf/\">crop PDF</a>. Nothing is uploaded — compression runs in your browser.</p></section>",
+    "title": "Compress PDF to 200KB or 100KB — Free Online Tool | ToolPixi",
+    "truth": "Current: SEO_OVERRIDES + FAQ_TOPUPS entries exist, no QUICK_ANSWER. Tool (pdf-render.js): ONE pdf, target chips 500/200/100/50 KB only (no custom size, no 1MB), ladder 150dpi/q0.82 -> 125/0.65 -> 100/0.5 recompressing embedded images only, strips metadata, object streams, returns original if no gain, honest note if target missed, downloads '<name>-compressed.pdf', in-browser. NO batch, NO rasterize-pages mode, target NOT guaranteed — copy says 'toward'. 2400/200=12 verified."
+  },
+  "crop-pdf": {
+    "competitors": [
+      "allutil.com — title 'Crop PDF: Trim PDF Margins Free, No Upload'; explains CropBox vs MediaBox, 'cropping is not a way to remove confidential information' (https://allutil.com/crop-pdf)",
+      "nextools.org — title 'Online PDF Margin Cropper - Crop PDF Margins & Trim Borders'; odd/even pages, presets, points (https://nextools.org/categories/file-tools/pdf-crop-margins.php)",
+      "allinonetools.net — title 'Crop PDF Online Free – Trim Margins or Fit Pages to Content'; H2 'Cropping moves the page edge, it doesn't cut the content' (https://allinonetools.net/crop-pdf/)",
+      "madegooddesigns.com — title 'Free Online Crop PDF Tool'; FAQs 'How do I crop to an exact size in millimetres?', 'Is it free, and can I use the cropped PDF commercially?' (https://madegooddesigns.com/tools/crop-pdf/)"
+    ],
+    "faqs": [
+      [
+        "How do I crop a PDF for free?",
+        "Add the PDF, drag a box over the area to keep on the page preview (or type Left, Top, Width and Height in points), choose This page or All pages, and click Crop PDF & Download. It is free, with no sign-up and no watermark."
+      ],
+      [
+        "Can I crop all pages of a PDF at once?",
+        "Yes. Set the box on one page, choose All pages, and the same box is applied to every page — ideal for trimming scanner margins from a whole document. Choose This page to crop only the page you are viewing."
+      ],
+      [
+        "Does cropping a PDF delete the trimmed content?",
+        "No. Cropping sets the visible page area; content outside the box is hidden rather than removed and could be revealed by a PDF editor. Do not rely on cropping to remove confidential information."
+      ]
+    ],
+    "keywords": [
+      "crop pdf",
+      "crop pdf online free",
+      "trim pdf margins",
+      "pdf margin cropper",
+      "crop pdf pages",
+      "remove white margins from pdf",
+      "crop pdf no upload"
+    ],
+    "meta": "Crop PDF online free: drag a box on the page preview or type exact margins in points, apply to one page or all pages, download. No upload, no sign-up.",
+    "quick_answer_html": "<section class=\"section\"><h2>How to crop a PDF online and trim its margins</h2><p>Add your PDF above and the first page opens with a crop box over it. Drag on the page to draw the area you want to keep, or type exact Left, Top, Width and Height values in points (72 points = 1 inch), preview other pages with Previous/Next, then choose <strong>This page</strong> or <strong>All pages</strong> and download the trimmed file. Worked example: an A4 page is about 595 × 842 points, so trimming a half-inch (36 pt) white border from every side leaves a page of 595 − 72 = <strong>523 pt wide</strong> and 842 − 72 = <strong>770 pt tall</strong> — roughly 7.26 × 10.69 inches.</p><p>Cropping reframes the page rather than deleting content: the tool sets the page's visible area (CropBox and MediaBox), so text stays selectable and images are not recompressed — but anything outside the box is hidden, not erased, so never use cropping to hide confidential details. Everything runs in your browser; the PDF is never uploaded. Afterwards, shrink the result with <a href=\"/compress-pdf/\">compress PDF</a>, fix page order with <a href=\"/organize-pdf/\">organize PDF</a>, or turn pages upright with <a href=\"/rotate-pdf/\">rotate PDF</a>.</p></section>",
+    "title": "Crop PDF Online Free — Trim Margins, No Upload | ToolPixi",
+    "truth": "Current: SEO_OVERRIDES + FAQ_TOPUPS + QUICK_ANSWER entries all exist (replace). Tool (pdf-pro.js): ONE pdf, page preview, drag box or Left/Top/Width/Height in POINTS only (no mm/inches), prev/next paging, This page / All pages (same current box applied to all), sets CropBox+MediaBox, downloads '<name>-cropped.pdf', in-browser. NO odd/even, NO fit-to-content, NO per-page different boxes on apply, NO batch. A4 example: 595-72=523, 842-72=770 verified."
+  },
+  "date-calculator": {
+    "competitors": [
+      "joteo.net — title 'Date Calculator — Add or Subtract Days, Weeks, Months & Years from a Date'; H2s 'Free Date Calculator: Add or Subtract Time', 'Date Difference Calculator: Days Between Two Dates' (https://joteo.net/math-calculators/date-calculator/)",
+      "techsystemlab.com — title 'Free Date Calculator — Days Between Dates, Add/Subtract Days Online'; FAQ 'Is this tool free, and is my data private?' (https://www.techsystemlab.com/en/tools/date-calculator)",
+      "utiltools.io — title 'Date Calculator – Days Between Dates & Add Days Online'; H2 'Add or subtract from date', FAQ 'Is this date calculator free?' (https://utiltools.io/tools/date-calculator)",
+      "simplelifecalc.com — title 'Date Add/Subtract Calculator'; FAQs 'How do I add days to a date?', 'How do I subtract days from a date?' (https://simplelifecalc.com/c/date-add-subtract-calculator)"
+    ],
+    "faqs": [
+      [
+        "How do I add days to a date?",
+        "Pick the starting date, choose Add days (future), type the number of days — or tap a 30, 60, 90 or 180-day shortcut — and press Calculate the date. The result shows the exact calendar date and weekday, with month lengths and leap years handled automatically."
+      ],
+      [
+        "What date is 90 days from today?",
+        "Leave the starting date as today, tap the 90 days shortcut and calculate. For example, 90 days after 11 December 2026 is 11 March 2027. The page also keeps a live table of popular jumps from today so you can read the answer without typing."
+      ],
+      [
+        "Does the date calculator count weekends and holidays?",
+        "Yes. It counts plain calendar days, so Saturdays, Sundays and public holidays are included. If a deadline skips weekends, use the business days calculator instead."
+      ]
+    ],
+    "keywords": [
+      "date calculator",
+      "add or subtract days",
+      "what date is 90 days from today",
+      "90 days from today",
+      "add days to a date",
+      "date calculator online free",
+      "days between dates"
+    ],
+    "meta": "Free date calculator: add or subtract days from any date. What date is 90 days from today? Pick a start date, add 30, 60 or 90 days, get the exact date.",
+    "quick_answer_html": "<section class=\"section\"><h2>What date is 90 days from today?</h2><p>Pick today as the starting date above, tap the <strong>90 days</strong> shortcut and press Calculate — the start day itself is not counted, so the answer is the calendar date exactly 90 days later, weekday included. Worked example: starting Friday 11 December 2026, adding 90 days lands on <strong>Thursday 11 March 2027</strong> (20 days left in December + 31 in January + 28 in February 2027 + 11 in March = 90). The same box works backwards: choose Subtract to find what date was 90 days ago.</p><p>This calculator adds or subtracts a number of <strong>calendar days</strong> — weekends and holidays count like any other day, and month lengths and leap years are handled for you. Shortcuts cover the jumps people search for most: 30, 60, 90 and 180 days, plus 1 year (365 days). If you already hold both dates and need the gap between them, use the <a href=\"/days-between-dates/\">days between dates calculator</a>; for a countdown to a fixed day, try <a href=\"/days-until/\">days until</a>, and for working days only, the <a href=\"/business-days-calculator/\">business days calculator</a>.</p></section>",
+    "title": "Date Calculator: Add or Subtract Days Online | ToolPixi",
+    "truth": "Current: SEO_OVERRIDES + FAQ_TOPUPS entries exist, no QUICK_ANSWER. Tool (dates.js): starting date (defaults today) + number of days, Add/Subtract toggle, shortcuts 30/60/90/180/365, result date + note, live 'popular jumps from today' table. Calendar days only — NO weeks/months/years inputs, NO days-between mode, NO business-day logic. Current title's '& Days Between Dates' overclaims the tool itself (that is a separate page)."
+  },
+  "image-resizer": {
+    "competitors": [
+      "rahatools.com — title 'Resize Image Online Free: Web Resizer & Image Dimensions'; FAQ 'How do I resize an image for free?', exact pixels/percentage/presets, bulk (https://rahatools.com/resize-image)",
+      "photoresizerr.com — title 'Image Resizer & Photo Resizer Free'; 'Resize photos to exact pixels, scale by percentage, or reduce file size in KB', FAQ 'Is this photo resizer free, with no watermark?' (https://photoresizerr.com/)",
+      "simpleresizer.com — title 'Image Resizer — Resize Images Online, Free and in Bulk'; H2 'Resize, compress, or both?' (https://simpleresizer.com/)",
+      "sharjeeltahir.com — title 'Image Resizer | Free Online Tool'; FAQ 'Can I resize by percentage instead of exact pixels?' (https://sharjeeltahir.com/tools/image-resizer.html)"
+    ],
+    "faqs": [
+      [
+        "How do I resize an image for free?",
+        "Add the image, type the width and height in pixels or a percentage, click Resize image and download the result. It is free with no sign-up and no watermark, and the image never leaves your browser."
+      ],
+      [
+        "Can I resize by percentage instead of exact pixels?",
+        "Yes. Enter a scale such as 50% and both sides shrink together — a 4000 × 3000 px photo becomes 2000 × 1500 px. Typing pixel dimensions clears the percentage, and vice versa."
+      ],
+      [
+        "How do I resize without stretching the photo?",
+        "Keep 'Keep aspect ratio' ticked: change the width and the height updates in proportion automatically. Untick it only when you deliberately need an exact box that differs from the photo's shape."
+      ]
+    ],
+    "keywords": [
+      "image resizer",
+      "resize image online",
+      "resize image to exact pixels",
+      "photo resizer free",
+      "resize image by percentage",
+      "change image dimensions online",
+      "resize jpg png webp"
+    ],
+    "meta": "Free image resizer: resize an image online to exact pixels or a percentage, keep the aspect ratio, save as JPG, PNG or WebP. No sign-up, no upload.",
+    "quick_answer_html": "<section class=\"section\"><h2>How to resize an image online to exact pixels</h2><p>Add your image above, type the new Width and Height in pixels — or enter a scale percentage instead — and click Resize image, then Download. Keep <strong>aspect ratio</strong> ticked and the height follows the width automatically, so the photo is never stretched. Worked example: a 4000 × 3000 px phone photo scaled to 50% becomes <strong>2000 × 1500 px</strong>; typing a width of 800 px with the ratio locked gives 800 × 600 px, because 3000 × 800 ÷ 4000 = 600. You can save the result as JPG, PNG or WebP, or keep the original format.</p><p>Resizing changes pixel dimensions; it is not the same as compressing to a file-size target. Halving both sides quarters the pixel count, which is why a resized photo usually gets much lighter — but if a form demands an exact KB size, use the <a href=\"/compress-image-to-100kb/\">compress image to 100KB</a> tool or the general <a href=\"/image-compressor/\">image compressor</a> after resizing. To change format without resizing, use <a href=\"/png-to-jpg/\">PNG to JPG</a>. Everything runs in your browser, so the photo is never uploaded.</p></section>",
+    "title": "Image Resizer — Resize Image Online in Pixels | ToolPixi",
+    "truth": "Current: SEO_OVERRIDES entry exists, NO FAQ_TOPUPS, NO QUICK_ANSWER. Tool (image-tools.js): ONE image at a time (multiple:false), exact px or %, aspect lock with auto-sync, output keep-original/JPG/PNG/WebP (other inputs fall back to PNG; JPG gets white background), quality 0.92, preview + new dims/size, download '<name>-WxH.ext', in-browser. NO batch/ZIP, NO presets, NO KB target, NO crop-to-fill. Arithmetic verified: 4000x3000 at 50% = 2000x1500; width 800 locked = 800x600."
+  },
+  "liters-to-gallons": {
+    "competitors": [
+      "digicalc.net — title 'Liters to Gallons Converter'; H2s 'Liters to Gallons Formula', 'Liters to Gallons Conversion Chart', US + imperial both shown (https://www.digicalc.net/convert-l-to-gal)",
+      "greatestcalculators.com — title 'Liters to Gallons Converter'; FAQ 'How many gallons is 1 liter?', common conversions table (https://greatestcalculators.com/conversions/liters-to-gallons)",
+      "overcalculator.com — title 'l to gal Converter'; H2 'Liter, litre, and gallon definitions', worked example 10 L = 2.641721 gal (https://www.overcalculator.com/calculators/l-to-gal)",
+      "motionshine.com — title 'Liters to Gallons Converter: US and UK Gallons'; FAQ 'How many gallons are in a liter?' (https://motionshine.com/tools/liters-to-gallons)"
+    ],
+    "faqs": [
+      [
+        "How many gallons is 1 liter?",
+        "1 liter = 0.264172 US gallons, about a quarter of a US gallon. In UK imperial gallons it is 0.219969, because the imperial gallon (4.54609 L) is larger than the US gallon (3.785411784 L)."
+      ],
+      [
+        "How do I convert liters to gallons?",
+        "Multiply the liters by 0.264172, or divide by 3.785412. For example, 20 liters × 0.264172 = 5.283 US gallons. The converter above does it instantly in both directions."
+      ],
+      [
+        "Is a liter the same as a litre?",
+        "Yes — liter and litre are two spellings of the same unit, symbol L. Only the gallon differs between countries: US gallon 3.785 L, UK imperial gallon 4.546 L."
+      ]
+    ],
+    "keywords": [
+      "liters to gallons",
+      "liters to gallons converter",
+      "how many gallons in a liter",
+      "1 liter to gallons",
+      "l to gal",
+      "convert liters to gallons",
+      "litres to gallons"
+    ],
+    "meta": "Convert liters to gallons instantly: 1 liter = 0.264172 US gallons. Free L to gal converter, works both ways, with common conversions. No sign-up.",
+    "quick_answer_html": "<section class=\"section\"><h2>How many gallons are in a liter?</h2><p>One liter is <strong>0.264172 US gallons</strong> — about a quarter of a gallon — because one US gallon is exactly 3.785411784 liters. To convert liters to gallons, multiply by 0.264172 (or divide by 3.785412). Worked examples: a 2-liter soda bottle is 2 × 0.264172 = <strong>0.528 US gallons</strong>, a 20-liter fuel can is 20 × 0.264172 = <strong>5.283 US gallons</strong>, and 40 liters is <strong>10.567 US gallons</strong>. Type any value in either box above and the other side converts instantly, so gallons to liters works here too.</p><p>Watch which gallon you mean: this converter uses the <strong>US liquid gallon</strong> (3.785 L). The UK imperial gallon is bigger at 4.54609 liters, so 1 liter is only 0.219969 imperial gallons — roughly a 20% difference that matters for fuel and aquarium dosing. For the reverse direction on its own page use <a href=\"/gallons-to-liters/\">gallons to liters</a>, for cups and millilitres the <a href=\"/cups-to-ml/\">cups to ml converter</a>, or convert any volume unit with the <a href=\"/unit-converter/\">unit converter</a>.</p></section>",
+    "title": "Liters to Gallons Converter — L to US Gallons | ToolPixi",
+    "truth": "Current: SEO_OVERRIDES + FAQ_TOPUPS + QUICK_ANSWER entries all exist (this batch would replace the quick answer). Tool (converters.js pair-converter, volume L=1, gallons=3.785411784): bidirectional L <-> US gallons, rounded to 6 decimals, formula line. US gallon ONLY — no imperial output, no quarts/cups on this page. Arithmetic verified: 2L=0.528344, 20L=5.283441, 40L=10.566882."
+  },
+  "merge-pdf": {
+    "competitors": [
+      "pdfcommunity.org — title 'Merge PDF – Combine PDF Files Free, No Upload'; H2 'How to combine PDF files into one', FAQ 'How do I merge PDF files for free?' (https://www.pdfcommunity.org/merge-pdf.html)",
+      "rameshdas.dev — title 'Merge PDF: Combine PDF Files Online, Free'; 'Drag to Reorder', 'No Watermark', 'All Pages Kept' (https://www.rameshdas.dev/merge-pdf)",
+      "pdfmonk.com — title 'Merge PDF Files Online Free — Combine PDFs in Seconds'; FAQ 'Is the PDFMonk merger free?', page-level reorder/rotate/delete (https://www.pdfmonk.com/features/merge-pdf/)"
+    ],
+    "faqs": [
+      [
+        "How do I merge PDF files for free?",
+        "Add two or more PDFs in the order you want them, click Merge PDFs, and the combined file downloads immediately. It is free, with no sign-up, no watermark and no upload — merging happens in your browser."
+      ],
+      [
+        "In what order are the files merged?",
+        "Top to bottom in the order you added them: the first file's pages come first, then the second file's, and so on. Add files in reading order; use Clear list and re-add if you need a different sequence."
+      ],
+      [
+        "Does merging reduce PDF quality?",
+        "No. Pages are copied unchanged into the new file — text stays selectable and images are not recompressed, so the merged PDF looks exactly like the originals."
+      ]
+    ],
+    "keywords": [
+      "merge pdf",
+      "merge pdf online free",
+      "combine pdf files into one",
+      "pdf merger",
+      "join pdf files",
+      "merge pdf no upload",
+      "combine multiple pdfs"
+    ],
+    "meta": "Merge PDF online free: combine two or more PDF files into one document in your order. No upload, no sign-up, no watermark — runs in your browser.",
+    "quick_answer_html": "<section class=\"section\"><h2>How to combine PDF files into one</h2><p>Add two or more PDFs above <strong>in the order you want them</strong> — files merge top to bottom in the order added, so add the cover first, then the body, then the appendix — and click Merge PDFs. One combined file, merged.pdf, downloads straight away, with every page of every file kept in sequence. Worked example: merging a 3-page cover letter, a 12-page report and a 10-page appendix produces a single <strong>25-page PDF</strong> (3 + 12 + 10), and the result line confirms the file count, page count and final size.</p><p>Pages are copied as they are — nothing is redrawn or recompressed, so text stays selectable and pages look exactly as they did in the originals. Merging runs entirely in your browser: your files are never uploaded, there is no sign-up and no watermark. Need pages in a different order inside one file first? Use <a href=\"/organize-pdf/\">organize PDF</a>; to pull a file apart again use <a href=\"/split-pdf/\">split PDF</a>, and if the combined file is too big to send, shrink it with <a href=\"/compress-pdf/\">compress PDF</a>.</p></section>",
+    "title": "Merge PDF Online — Combine PDF Files Into One | ToolPixi",
+    "truth": "Current: NO SEO_OVERRIDES, NO FAQ_TOPUPS, NO QUICK_ANSWER entries (all three would be new). Tool (pdf-tools.js): multiple PDFs, minimum 2, appended in add order, ALL pages of each copied via pdf-lib copyPages, downloads 'merged.pdf', result shows files/pages/size, in-browser. NO drag-reorder UI and NO per-file remove (only Clear list) — copy must say 'add in order', never 'drag to reorder' like competitors. Password/damaged file fails whole merge. 3+12+10=25 verified."
+  },
+  "meters-to-feet": {
+    "competitors": [
+      "calcist.com — title 'Meters to Feet Converter – m to ft Chart'; '1 meter = 3.28084 feet', chart with feet-and-inches (https://www.calcist.com/meters-to-feet/)",
+      "onlycalculators.com — title 'Meters to Feet Converter'; FAQ 'How many feet are in a meter?', decimal + feet/inches + fractional (https://www.onlycalculators.com/other/other/meters-to-feet-converter/)",
+      "calcenzo.com — title 'Meters to Feet'; H2s 'What is the meters to feet formula?', 'Meters to feet and inches', FAQs 'How many feet are in a meter?' (https://calcenzo.com/calculators/meters-to-feet/)",
+      "coolconversion.com — title 'Meters to Feet Converter | 1 m = 3.28084 ft'; FAQ 'How many feet are in 1 meter?' (https://coolconversion.com/length/meter-to-feet/)"
+    ],
+    "faqs": [
+      [
+        "How many feet are in 1 meter?",
+        "1 meter = 3.28084 feet, or 3 feet 3.37 inches. The exact definition runs the other way: 1 foot = 0.3048 meters exactly, so meters ÷ 0.3048 gives exact feet."
+      ],
+      [
+        "How do I convert meters to feet?",
+        "Multiply meters by 3.28084. For example, 1.8 m × 3.28084 = 5.906 ft (5 ft 10.9 in), and 10 m = 32.808 ft. The converter above works in both directions as you type."
+      ],
+      [
+        "Is metres to feet the same as meters to feet?",
+        "Yes — metre and meter are two spellings of the same SI unit, symbol m. The conversion is identical: 1 m = 3.28084 ft."
+      ]
+    ],
+    "keywords": [
+      "meters to feet",
+      "meters to feet converter",
+      "how many feet in a meter",
+      "1 meter in feet",
+      "m to ft",
+      "metres to feet",
+      "convert meters to feet"
+    ],
+    "meta": "Convert meters to feet instantly: 1 meter = 3.28084 feet. Free m to ft converter that also works feet to meters, with a common-lengths table.",
+    "quick_answer_html": "<section class=\"section\"><h2>How many feet are in a meter?</h2><p>One meter is <strong>3.28084 feet</strong> — 3 feet plus about 3.37 inches — because one foot is defined as exactly 0.3048 meters. To convert meters to feet, multiply by 3.28084 (or divide by 0.3048 for exact arithmetic). Worked examples: a height of 1.8 meters is 1.8 ÷ 0.3048 = <strong>5.906 feet</strong>, which is 5 feet 10.9 inches; a 10-meter room is <strong>32.808 feet</strong>; and a 100-meter sprint is <strong>328.084 feet</strong>. Type in either box above and the other side converts instantly, so feet to meters works here too.</p><p>For a quick mental estimate, multiply meters by 3.3 — it overshoots by only about 0.6%, so 10 meters ≈ 33 feet against the exact 32.81. Just do not read decimal feet as feet-and-inches: 5.906 feet is not 5 ft 9 in, because the 0.906 is a fraction of a foot (0.906 × 12 = 10.9 inches). For the reverse direction use <a href=\"/feet-to-meters/\">feet to meters</a>, for smaller lengths <a href=\"/cm-to-inches/\">cm to inches</a>, and for any length unit the <a href=\"/unit-converter/\">unit converter</a>.</p></section>",
+    "title": "Meters to Feet Converter — m to ft, Free Online | ToolPixi",
+    "truth": "Current: SEO_OVERRIDES + FAQ_TOPUPS entries exist, no QUICK_ANSWER. Tool (converters.js pair-converter, length m=1, feet=0.3048): bidirectional meters <-> decimal feet, 6-decimal rounding, formula line. Decimal feet ONLY — no feet-and-inches output field (competitors show it; our worked example explains the split in text only). Arithmetic verified: 1.8m=5.905512ft=5ft10.87in, 10m=32.808399ft, 100m=328.08399ft."
+  },
+  "pdf-to-word": {
+    "competitors": [
+      "freetoolsforweb.com — title 'PDF to Word Converter — Free, Batch, Text to .docx'; 'Text only, and honest about it', scanned PDFs yield nothing (https://freetoolsforweb.com/tools/pdf-to-word)",
+      "pdfmastery.net — title 'PDF to Word Converter Free'; limitations box: scanned PDFs cannot be converted, tables/images not preserved (https://pdfmastery.net/en/pdf-to-word)",
+      "utilitykit.tools — title 'PDF to Word — Free Online .docx Converter'; FAQ 'Will the Word document look identical to the PDF?' (https://utilitykit.tools/pdf-to-word)",
+      "mytools.com — title 'PDF to Word Converter — Free, In Your Browser, No Sign-Up'; FAQ 'Does it work on scanned PDFs?' (https://mytools.com/pdf/pdf-to-word)"
+    ],
+    "faqs": [
+      [
+        "Does it work on scanned PDFs?",
+        "No. Scanned PDFs are images with no text layer, so there is no text to convert. The tool detects this and tells you rather than downloading an empty document. Run the scan through OCR (image to text) first, then convert the searchable PDF."
+      ],
+      [
+        "Will the Word document look identical to the PDF?",
+        "No — it is a clean editable rebuild, not a layout copy. Paragraphs and headings (detected from font size) are preserved and each PDF page starts a new Word page, but images, tables, columns and exact fonts are not reproduced."
+      ],
+      [
+        "Is the PDF to Word converter free and private?",
+        "Yes. Conversion runs entirely in your browser with nothing uploaded, no sign-up and no watermark. The .docx opens in Microsoft Word, Google Docs and LibreOffice."
+      ]
+    ],
+    "keywords": [
+      "pdf to word",
+      "pdf to word converter",
+      "convert pdf to docx",
+      "pdf to editable word",
+      "pdf to word online free",
+      "extract text from pdf to word"
+    ],
+    "meta": "Free PDF to Word converter: turn a text-based PDF into an editable .docx in your browser — headings and paragraphs rebuilt, no upload, no sign-up.",
+    "quick_answer_html": "<section class=\"section\"><h2>How to convert a PDF to an editable Word document</h2><p>Add your PDF above and click Convert PDF to Word — an editable <strong>.docx</strong> with the same name downloads, ready to open in Microsoft Word, Google Docs or LibreOffice. The converter reads the PDF's own text layer page by page, joins wrapped lines back into paragraphs, recognises headings from their larger font size, and starts each PDF page on a new Word page. Worked example: a 10-page text report becomes a 10-page Word document whose headings you can restyle and whose paragraphs you can edit directly — no retyping.</p><p>Honest scope: this works on <strong>text-based PDFs</strong> (created by Word, Google Docs or similar). A scanned PDF is a picture of a page with no text layer, so there is nothing to extract and the tool will tell you instead of producing an empty file — run scans through <a href=\"/image-to-text/\">image to text (OCR)</a> first. Images, tables and exact layout are not reproduced; think clean editable text, not a pixel copy. Conversion runs in your browser, so contracts and reports are never uploaded. Going the other way, use <a href=\"/word-to-pdf/\">Word to PDF</a>; for page images, <a href=\"/pdf-to-jpg/\">PDF to JPG</a>.</p></section>",
+    "title": "PDF to Word Converter — PDF to DOCX Online Free | ToolPixi",
+    "truth": "Current: SEO_OVERRIDES entry exists, NO FAQ_TOPUPS, NO QUICK_ANSWER. Tool (pdf-to-word.js): ONE pdf at a time, PDF.js text-layer extraction, lines grouped into paragraphs, Heading1 at >=1.45x median font, Heading2 at >=1.18x, page break per page, downloads '<name>.docx', fails honestly if total text <20 chars (scanned). NO OCR, NO batch, NO images/tables/columns/fonts/bold-italic preservation. Copy must not claim batch or layout fidelity like codetap/mytools."
+  },
+  "word-counter": {
+    "competitors": [
+      "number-counter.com — title 'Word Counter: Free Online Word & Character Count Tool'; H2 'Character Counter: With and Without Spaces', limit presets Meta Desc 160 / X 280 / Essay 500 (https://www.number-counter.com/word-counter)",
+      "textlab.app — title 'Word Counter — Free Online Word Count Tool'; claims 'no word limit', 'counts as you type', reading + speaking time (https://textlab.app/)",
+      "usefulspot.com — title 'Word Counter — Count Words, Characters and Sentences Free'; FAQ 'Does the tool store or upload my text?' (https://www.usefulspot.com/word-counter/)",
+      "textbenchlab.com — title 'Word Counter: Count Words & Characters Online Free'; FAQ 'Does it count characters with and without spaces?' (https://textbenchlab.com/word-counter)"
+    ],
+    "faqs": [
+      [
+        "Does it count characters with and without spaces?",
+        "Yes, both at once. Characters is the full length including spaces and line breaks — the figure platform limits use. Characters without spaces removes all whitespace but keeps punctuation and digits."
+      ],
+      [
+        "How are words counted?",
+        "Text is split on whitespace (spaces, tabs, line breaks), so 'well-known', \"don't\" and '1,500' each count as one word. Counts update live on every keystroke as you type or paste."
+      ],
+      [
+        "How are reading and speaking time estimated?",
+        "Reading time assumes 200 words per minute of silent reading; speaking time assumes 130 words per minute aloud. A 1,500-word text is therefore about 7.5 minutes to read and 11.5 minutes to speak."
+      ]
+    ],
+    "keywords": [
+      "word counter",
+      "word count online",
+      "count words and characters",
+      "character counter with and without spaces",
+      "how many words is this",
+      "reading time calculator words",
+      "speaking time word count"
+    ],
+    "meta": "Free online word counter: paste text to count words, characters with and without spaces, sentences and paragraphs, plus reading and speaking time, live.",
+    "quick_answer_html": "<section class=\"section\"><h2>How many words is this? Count words and characters online</h2><p>Paste or type your text in the box above and every count updates as you type — there is no Count button to press. You get <strong>words</strong>, <strong>characters with spaces</strong>, <strong>characters without spaces</strong>, sentences, paragraphs, and estimated reading and speaking time. Worked example: a 1,500-word essay reads silently in about <strong>7.5 minutes</strong> at 200 words per minute (1,500 ÷ 200), and takes about <strong>11.5 minutes</strong> to read aloud at 130 words per minute (1,500 ÷ 130) — the two speeds this counter uses.</p><p>Words are split on spaces, tabs and line breaks, so hyphenated words and numbers like 1,500 each count as one word — the same rule essays and application forms are usually judged by. Character counts include punctuation; the without-spaces figure strips all whitespace, which is the number translation and typesetting quotes are priced on. Counting happens in your browser, so a private draft is never uploaded. For a character-only check use the <a href=\"/character-counter/\">character counter</a>, to fix capitalisation use the <a href=\"/case-converter/\">case converter</a>, and for speech length alone the <a href=\"/reading-time-calculator/\">reading time calculator</a>.</p></section>",
+    "title": "Word Counter — Count Words & Characters Online | ToolPixi",
+    "truth": "Current: SEO_OVERRIDES + FAQ_TOPUPS entries exist, no QUICK_ANSWER. Tool (text-tools.js tpCountText): live words (whitespace split), chars, chars-no-spaces, sentences (punctuation regex), paragraphs (blank-line split), reading words/200, speaking words/130; sample + clear buttons. NO keyword density, NO unique words, NO lines, NO file upload, NO limit presets/goals — competitors claim those, we must not."
+  }
+}

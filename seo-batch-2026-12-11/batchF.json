@@ -1,0 +1,338 @@
+{
+  "pdf-to-text": {
+    "competitors": [
+      "pdfbase.io",
+      "codanics.com",
+      "pdfbear.com",
+      "pdfedit.com",
+      "smallpdf.com"
+    ],
+    "keywords": [
+      "pdf to text",
+      "pdf to text converter",
+      "extract text from pdf",
+      "convert pdf to text online free",
+      "pdf to txt"
+    ],
+    "title": "PDF to Text Converter — Extract Text from PDF Free | ToolPixi",
+    "meta": "Extract text from a PDF free in your browser — copy it or download a .txt file, up to 200 pages. No upload, no sign-up. Scanned PDFs need OCR.",
+    "quick_answer_html": "<section class=\"section\"><h2>PDF to text converter — extract text from a PDF</h2><p>Drop in a PDF and this pdf to text converter pulls the words straight out of its text layer, page by page (up to 200 pages), ready to copy or download as a .txt file. It is the fast route when you need the words themselves — for notes, a quote, a search, or pasting into another document — without the fonts and layout a PDF carries. Everything runs in your browser, so the file is never uploaded.</p><p>One honest limit: a scanned PDF is a photograph of pages and has no text layer to extract, so it needs OCR first — run those pages through the <a href=\"/image-to-text/\">image to text converter</a>. If you want the document back in an editable form with headings and paragraphs instead of plain text, use the <a href=\"/pdf-to-word/\">PDF to Word converter</a>, and for tables the <a href=\"/pdf-to-excel/\">PDF to Excel converter</a> keeps rows and columns intact.</p></section>",
+    "faqs": [
+      [
+        "How do I extract text from a PDF for free?",
+        "Choose your PDF above and press Extract text. The words appear in the box with a page and word count — copy them straight away or download them as a .txt file. It is free, needs no sign-up, and the file never leaves your device."
+      ],
+      [
+        "Why does my PDF extract no text?",
+        "That almost always means it is a scanned-image PDF: the pages are pictures, so there is no text layer to pull out. This tool reads the text layer only and does not run OCR — convert the pages with an image to text (OCR) tool first."
+      ],
+      [
+        "Does PDF to text keep the formatting?",
+        "No — plain text is the point. You get the words in reading order, separated by page, but fonts, columns, tables and images are not carried over. For an editable document with structure, use PDF to Word instead."
+      ]
+    ],
+    "truth": "JS (pdf-render.js): pdf.js getTextContent, text layer only, NO OCR, max 200 pages, copy + .txt download, words joined with spaces (layout/formatting lost). Current title/meta already accurate; no QUICK_ANSWER/FAQ_TOPUPS existed."
+  },
+  "word-to-pdf": {
+    "competitors": [
+      "utilitykit.tools",
+      "useotools.com",
+      "foxit.com",
+      "smallpdf.com",
+      "adobe.com"
+    ],
+    "keywords": [
+      "word to pdf",
+      "word to pdf converter",
+      "docx to pdf",
+      "convert word to pdf online free",
+      "doc to pdf"
+    ],
+    "title": "Word to PDF Converter — Convert DOCX to PDF Free | ToolPixi",
+    "meta": "Convert a Word .docx to PDF free in your browser — headings, lists, tables and images kept, A4 or Letter. No upload, no sign-up, up to 30 MB.",
+    "quick_answer_html": "<section class=\"section\"><h2>Word to PDF converter — convert DOCX to PDF</h2><p>Choose a Word .docx file and this word to pdf converter renders it the way Word lays it out — headings, lists, tables and images in place — then saves it as a PDF on your own device. Pick the document’s own page size, A4 or US Letter, and download. Nothing is uploaded and there is no sign-up, which matters for CVs, contracts and assignments.</p><p>Two honest limits: only .docx is read, so an old binary .doc must be saved as .docx in Word, Google Docs or LibreOffice first; and because each page is rendered as a high-quality image, the text in the finished PDF is not selectable — if you need selectable text, export to PDF from Word itself. Going the other way, the <a href=\"/pdf-to-word/\">PDF to Word converter</a> turns a PDF back into an editable document, and the <a href=\"/protect-pdf/\">protect PDF tool</a> can password-lock the result before you send it.</p></section>",
+    "faqs": [
+      [
+        "How do I convert Word to PDF for free?",
+        "Choose your .docx file above, pick a page size (the document’s own size is recommended), and press Convert Word to PDF. The PDF downloads straight to your device — free, no sign-up and no upload."
+      ],
+      [
+        "Can I convert a .doc file to PDF here?",
+        "No — this converter reads .docx only, the format Word has saved by default since 2007. Open an old .doc in Word, Google Docs or LibreOffice, save it as .docx, and convert that file."
+      ],
+      [
+        "Will my formatting stay the same in the PDF?",
+        "Headings, lists, tables, images and page layout are rendered as Word lays them out, so the PDF looks like the document. One trade-off: pages are rendered as images, so the PDF text is not selectable or searchable."
+      ]
+    ],
+    "truth": "JS (word-to-pdf.js): .docx ONLY (.doc rejected with message), max 30MB, docx-preview render -> html2canvas JPEG per page -> jsPDF, so output text NOT selectable; page size auto/A4/Letter. Current meta 'headings, lists, tables and images carried over' is visually true; selectable-text claim must never be added. No QUICK_ANSWER/FAQ_TOPUPS existed."
+  },
+  "unlock-pdf": {
+    "competitors": [
+      "mytools.com",
+      "formoni.com",
+      "doblique.com",
+      "allinonetools.net",
+      "formatflow.online"
+    ],
+    "keywords": [
+      "unlock pdf",
+      "remove pdf password",
+      "pdf password remover",
+      "unlock pdf online free",
+      "remove password from pdf"
+    ],
+    "title": "Unlock PDF — Remove PDF Password Online Free | ToolPixi",
+    "meta": "Remove a PDF password you know, or lift print/copy/edit restrictions with no password at all. Free in your browser — file and password never uploaded.",
+    "quick_answer_html": "<section class=\"section\"><h2>Unlock PDF — remove a PDF password</h2><p>This unlock pdf tool removes the password and restrictions from a PDF you own and downloads a clean copy that opens anywhere. PDFs carry two different locks: an open password that stops the file being read at all, and owner restrictions that only block printing, copying or editing. If your file only has restrictions, leave the password box empty and they come off; if it asks for a password when it opens, type that password once and the unlocked copy never asks again.</p><p>The boundary, honestly: a forgotten open password cannot be recovered or cracked here — that is the encryption working as designed, so ask the sender for the password or an unprotected copy. The file and the password are processed entirely in your browser and never uploaded. To lock a file again afterwards use the <a href=\"/protect-pdf/\">protect PDF tool</a>, and if the file will not open because it is damaged rather than locked, try <a href=\"/repair-pdf/\">repair PDF</a> first.</p></section>",
+    "faqs": [
+      [
+        "How do I remove a password from a PDF?",
+        "Choose the PDF above, type the password that opens it, and press Unlock PDF & Download. The copy that downloads opens with no password and no restrictions. If the file opens fine but blocks printing or copying, leave the password box empty — restrictions alone need no password."
+      ],
+      [
+        "Can I unlock a PDF if I don’t know the password?",
+        "No. This tool removes a password you already know; it does not guess, crack or brute-force passwords. Without the open password the contents stay encrypted — ask whoever sent the file for the password or an unprotected copy."
+      ],
+      [
+        "Is it safe to type my PDF password here?",
+        "Yes — unlocking runs entirely in your browser. The file and the password are never uploaded, stored or logged, and closing the tab clears both."
+      ]
+    ],
+    "truth": "JS (pdf-pro.js qpdf WASM): password field passed to qpdf --decrypt; empty password removes owner restrictions only, known open password required otherwise (probe fails with 'password does not match'); no cracking. Existing QUICK_ANSWER already correct — this refresh adds exact-phrase H2 + internal links. No FAQ_TOPUPS existed."
+  },
+  "protect-pdf": {
+    "competitors": [
+      "smallpdf.me",
+      "propdftools.com",
+      "securepdfnow.com",
+      "tools.myutils.me",
+      "onlineconvertpdf.com"
+    ],
+    "keywords": [
+      "protect pdf",
+      "password protect pdf",
+      "add password to pdf",
+      "encrypt pdf online free",
+      "pdf password protection"
+    ],
+    "title": "Protect PDF — Add a Password to a PDF Online Free | ToolPixi",
+    "meta": "Password-protect a PDF with 256-bit AES encryption and choose who can print, copy or edit it. Free in your browser — file and password never uploaded.",
+    "quick_answer_html": "<section class=\"section\"><h2>Protect PDF — add a password to a PDF</h2><p>This protect pdf tool encrypts your file with 256-bit AES behind a password you set (at least 4 characters — longer is stronger), so it asks for that password before it opens in any reader. Separately, you choose what people who can open it are allowed to do: print it, copy its text, modify it, or add annotations. The encryption is the lock; the permission switches are the house rules, and readers like Adobe’s enforce both.</p><p>Two habits make it work: send the password by a different channel than the file, never in the same email, and keep an unprotected copy of your own — a forgotten password cannot be recovered. Everything runs in your browser, so neither the file nor the password is uploaded. To take protection off a file you own later, use <a href=\"/unlock-pdf/\">unlock PDF</a>, and to mark pages before locking, see <a href=\"/add-watermark-to-pdf/\">add watermark to PDF</a>.</p></section>",
+    "faqs": [
+      [
+        "How do I add a password to a PDF?",
+        "Choose your PDF above, type the password you want, tick what readers may do (print, copy, modify, annotate), and press Protect PDF & Download. The protected copy asks for your password before it opens."
+      ],
+      [
+        "What encryption does this PDF password protection use?",
+        "256-bit AES, the strongest standard PDF encryption, applied in your browser. The password and the file are never uploaded or stored."
+      ],
+      [
+        "Can I stop people printing or copying my PDF?",
+        "Yes — untick printing or copying before you protect the file and compliant readers will block both, even for people who know the open password. Keep your own unprotected copy, because a forgotten password cannot be recovered."
+      ]
+    ],
+    "truth": "JS (pdf-pro.js qpdf): --encrypt user-pw random-owner-pw 256, min 4 chars, toggles print(full/none) copy(extract y/n) modify(all/none) annotate(y/n); defaults print+copy on, modify+annotate off. Existing QUICK_ANSWER correct; refresh adds exact H2/links. No FAQ_TOPUPS existed."
+  },
+  "sign-pdf": {
+    "competitors": [
+      "selectpdf.com",
+      "onlinepdfedits.com",
+      "blendpdf.com",
+      "docutools.org",
+      "adobe.com"
+    ],
+    "keywords": [
+      "sign pdf",
+      "sign pdf online free",
+      "add signature to pdf",
+      "pdf signer",
+      "electronic signature pdf"
+    ],
+    "title": "Sign PDF Online Free — Add Your Signature | ToolPixi",
+    "meta": "Sign a PDF online free: draw your signature with mouse or finger, or type it, stamp it on any page and download. No upload, no sign-up.",
+    "quick_answer_html": "<section class=\"section\"><h2>Sign PDF online — add your signature to a PDF</h2><p>Choose the PDF, then draw your signature in the pad with your mouse or finger — or type your name and it is set in a handwriting style. Pick the page (the last page is preselected, where signatures usually go), choose a corner or the centre, set the size, and download the signed copy. It all runs in your browser, so the document and your signature never leave your device.</p><p>Honestly scoped: this stamps a picture of your signature onto one page per run, like signing on paper and scanning it — there is no signature-image upload, no date or initials stamp, and it is not a certificate-based digital signature with an audit trail, so check what your recipient requires for formal contracts. For everyday paperwork — a lease, an offer letter, a permission slip — it is exactly the job. Need the pages in order first? <a href=\"/organize-pdf/\">Organize PDF</a> reorders them, and <a href=\"/protect-pdf/\">protect PDF</a> can lock the signed copy before you send it.</p></section>",
+    "faqs": [
+      [
+        "How do I sign a PDF online for free?",
+        "Choose your PDF above, draw your signature with your mouse or finger (or type your name instead), pick the page, position and size, then press Sign PDF & Download. Free, no sign-up, and nothing is uploaded."
+      ],
+      [
+        "Can I upload an image of my signature?",
+        "Not here — you draw it in the pad or type your name in a handwriting style. Drawing with a finger on a phone or tablet gives the most natural result."
+      ],
+      [
+        "Is this a legally binding digital signature?",
+        "It is a visual electronic signature — a picture of your signature stamped on the page, like signing paper and scanning it. It carries no certificate or audit trail, so for documents that require a certified digital signature, use a dedicated e-signature service."
+      ]
+    ],
+    "truth": "JS (sign-pdf.js): draw (canvas pad) or type (cursive font) ONLY, no image upload, one page per run, position presets bottom-right/bottom-left/top-right/top-left/centre (no free drag), size 10-45% of page width, pdf-lib drawImage PNG; not certificate/PKI e-sign. No QUICK_ANSWER/FAQ_TOPUPS existed."
+  },
+  "add-page-numbers-to-pdf": {
+    "competitors": [
+      "pdfree.io",
+      "thepdfninja.com",
+      "filehook.app",
+      "oneclickpdf.net"
+    ],
+    "keywords": [
+      "add page numbers to pdf",
+      "page numbers pdf",
+      "number pdf pages",
+      "paginate pdf online free",
+      "pdf page numbering"
+    ],
+    "title": "Add Page Numbers to PDF Online Free | ToolPixi",
+    "meta": "Add page numbers to a PDF free in your browser: 6 positions, formats like Page 1 or 1 of 12, any start number, skip the cover. No upload, no sign-up.",
+    "quick_answer_html": "<section class=\"section\"><h2>Add page numbers to PDF — number every page</h2><p>Choose a PDF and this tool stamps a page number on every page in the position you pick — top or bottom, left, centre or right — in the format you pick: plain 1, Page 1, 1 of 12, or – 1 –. Set the starting number if the document is one chapter of something bigger, and tick skip first page to keep a cover or title page clean while numbering starts after it. The numbered PDF downloads straight from your browser; the file is never uploaded.</p><p>Page numbers are drawn as real text, so they stay sharp at any zoom and print exactly where you placed them. They suit reports, theses, legal bundles and printouts that get shuffled. If the pages themselves are in the wrong order, fix that first with <a href=\"/organize-pdf/\">organize PDF</a>; to combine chapters before numbering, use <a href=\"/merge-pdf/\">merge PDF</a>, and to pull a section out afterwards, <a href=\"/split-pdf/\">split PDF</a>.</p></section>",
+    "faqs": [
+      [
+        "How do I add page numbers to a PDF for free?",
+        "Choose your PDF above, pick a position (six choices, top or bottom) and a format such as 1, Page 1 or 1 of 12, set the starting number, then press Add page numbers and download. Free, no sign-up, no upload."
+      ],
+      [
+        "Can I skip the first page when numbering a PDF?",
+        "Yes — tick the skip-first-page option and the cover or title page stays unnumbered while numbering begins on the next page, at whatever start number you set."
+      ],
+      [
+        "Can I start page numbering from a number other than 1?",
+        "Yes. Set any starting number — useful when this PDF is a later chapter or appendix of a larger document — and the sequence counts up from there."
+      ]
+    ],
+    "truth": "JS (pdf-tools.js): 6 positions, 4 formats (n, Page n, n of total, - n -), start number, skip-first checkbox; no Roman numerals/font/size controls (competitors offer those — not claimed). Was the only slug of the 10 with NO SEO_OVERRIDES entry; no QUICK_ANSWER/FAQ_TOPUPS."
+  },
+  "organize-pdf": {
+    "competitors": [
+      "rahakit.com",
+      "microtoolstack.com",
+      "aimerger.com",
+      "combinepost.com",
+      "adobe.com"
+    ],
+    "keywords": [
+      "organize pdf",
+      "rearrange pdf pages",
+      "reorder pdf pages online free",
+      "delete pdf pages",
+      "rotate pdf pages"
+    ],
+    "title": "Organize PDF — Rearrange, Rotate & Delete Pages | ToolPixi",
+    "meta": "Organize a PDF free in your browser: rearrange pages with arrow buttons, rotate sideways pages, delete pages you don’t need. No upload, no sign-up.",
+    "quick_answer_html": "<section class=\"section\"><h2>Organize PDF — rearrange, rotate and delete PDF pages</h2><p>Open a PDF and every page appears as a thumbnail with its original page number. Move pages earlier or later with the arrow buttons, rotate a sideways scan 90° at a time, and mark pages for deletion (or restore them if you change your mind) — the counter always shows how many pages the new file will have. Press Build PDF and the reorganized copy downloads, built entirely in your browser.</p><p>The rebuild is lossless: pages are copied into the new file, never re-rendered, so text stays selectable and images stay sharp. Everyday jobs are putting a signed last page back at the end, straightening a scanned bundle, and pulling a short extract out of a long report by deleting the rest. For whole-file jobs around it, <a href=\"/merge-pdf/\">merge PDF</a> joins documents, <a href=\"/split-pdf/\">split PDF</a> cuts one into parts, and <a href=\"/add-page-numbers-to-pdf/\">add page numbers</a> numbers the result.</p></section>",
+    "faqs": [
+      [
+        "How do I rearrange pages in a PDF?",
+        "Open your PDF above so the page thumbnails appear, then use the left and right arrow buttons on a page to move it earlier or later. When the order is right, press Build PDF & Download — free, with no upload."
+      ],
+      [
+        "Can I delete and rotate PDF pages in the same tool?",
+        "Yes. Each thumbnail has a rotate button (90° per click) and a delete button you can undo with restore before building, so reordering, rotating and removing pages happen in one pass."
+      ],
+      [
+        "Will organizing a PDF reduce its quality?",
+        "No. Pages are copied into the new file exactly as they are — text stays selectable and nothing is re-rendered or compressed — so quality is identical to the original."
+      ]
+    ],
+    "truth": "JS (pdf-pro.js): thumbnails, arrow-button reorder (NOT drag-and-drop — current live meta falsely says 'dragging thumbnails', this batch fixes it), rotate 90deg steps, delete/restore, pdf-lib copyPages lossless; no duplicate/insert pages. Existing QUICK_ANSWER says 'drag pages' — also false, replaced here. No FAQ_TOPUPS existed."
+  },
+  "pdf-to-excel": {
+    "competitors": [
+      "pdf-toexcel.com",
+      "excelmaster.ai",
+      "mytools.com",
+      "smallpdf.com"
+    ],
+    "keywords": [
+      "pdf to excel",
+      "pdf to excel converter",
+      "convert pdf to xlsx",
+      "pdf table to excel",
+      "pdf to spreadsheet"
+    ],
+    "title": "PDF to Excel Converter — Convert PDF to XLSX Free | ToolPixi",
+    "meta": "Convert a PDF to Excel free: tables rebuilt as a real .xlsx with numbers stored as numbers, one sheet per page, OCR for scans. No upload, no sign-up.",
+    "quick_answer_html": "<section class=\"section\"><h2>PDF to Excel converter — convert PDF tables to XLSX</h2><p>Drop in a bank statement, invoice or report and this pdf to excel converter rebuilds its tables as a real .xlsx spreadsheet — rows and columns in the right cells, one sheet per page, and numbers stored as numbers so totals, sorts and formulas work the moment the file opens in Excel, Google Sheets or LibreOffice. Everything runs in your browser, so statements and invoices are never uploaded.</p><p>Scanned pages are handled too: a page with no text layer is read with OCR automatically before its table is rebuilt, though OCR results are worth a quick check against the original. If you only need the words rather than the grid, <a href=\"/pdf-to-text/\">PDF to text</a> is faster, and for an editable document instead of a spreadsheet, use <a href=\"/pdf-to-word/\">PDF to Word</a>.</p></section>",
+    "faqs": [
+      [
+        "How do I convert a PDF to Excel for free?",
+        "Choose your PDF above and press Convert to Excel & Download. You get an .xlsx file with one sheet per page and numbers stored as real numbers — free, no sign-up, and the file never leaves your device."
+      ],
+      [
+        "Does PDF to Excel work on scanned PDFs?",
+        "Yes — a page with no readable text layer is run through OCR automatically, then rebuilt as spreadsheet cells. Check OCR’d figures against the original before relying on them, as scans can misread digits."
+      ],
+      [
+        "Will the numbers in Excel be usable in formulas?",
+        "Yes. Values are typed as numbers (including percentages), not left as text, so SUM, sorting and filtering work straight away."
+      ]
+    ],
+    "truth": "JS (pdf-pro.js): pdf.js text items + grid-line detection, Tesseract OCR fallback for pages with <20 chars, SheetJS xlsx, one sheet per page (Page N), typeCell stores numbers/percents as numbers. Existing QUICK_ANSWER wrongly implies scans need external OCR — corrected here. No FAQ_TOPUPS existed."
+  },
+  "compare-pdf": {
+    "competitors": [
+      "diffchecker.com",
+      "textdiff.io",
+      "devbrainiac.com",
+      "jasperbernaers.com"
+    ],
+    "keywords": [
+      "compare pdf",
+      "compare two pdf files",
+      "pdf diff",
+      "find differences between pdfs",
+      "compare pdf online free"
+    ],
+    "title": "Compare PDF Files — Find Differences Free | ToolPixi",
+    "meta": "Compare two PDF files free in your browser and see every word added, removed or changed, highlighted side by side. No upload, no sign-up.",
+    "quick_answer_html": "<section class=\"section\"><h2>Compare PDF files — find the differences between two PDFs</h2><p>Put the original PDF on the left and the new version on the right, and this compare pdf tool diffs their text line by line and word by word: removed words highlighted in red on the left, added words in green on the right, with a count of words removed, words added and lines changed at the top. It answers the question every contract, manuscript and policy revision raises — what actually changed between draft three and draft four?</p><p>Honest limits: it compares the text layer, so scanned PDFs with no readable text cannot be compared, and images or layout changes are not diffed; a moved paragraph can also read as a deletion plus an addition. Both files are read in your browser and never uploaded. To pull one file’s words out on their own, use <a href=\"/pdf-to-text/\">PDF to text</a>, and to fix page order before comparing, see <a href=\"/organize-pdf/\">organize PDF</a>.</p></section>",
+    "faqs": [
+      [
+        "Can I compare two PDF files to see what changed?",
+        "Yes — load the original on the left and the revised version on the right, then press Compare PDFs. Added words show green, removed words red, with totals for words added, removed and lines changed."
+      ],
+      [
+        "Does compare PDF work with scanned documents?",
+        "No. The tool diffs each file’s text layer, and a scanned PDF is a picture of pages with no text to compare, so it will report no readable text. Run scans through OCR first, or compare text-based PDFs."
+      ],
+      [
+        "Are my PDFs uploaded when I compare them?",
+        "No. Both files are read and diffed entirely in your browser — nothing is uploaded, stored or shared, which suits contracts and drafts."
+      ]
+    ],
+    "truth": "JS (pdf-pro.js): pdf.js text lines, LCS diff line-level then word-level, red/green side-by-side + counts; text only, scanned PDFs fail explicitly, no OCR/visual diff. Existing FAQ_TOPUPS (How do I compare.../Can I compare PDFs online for free?) not duplicated; existing QUICK_ANSWER broadly correct, refreshed with exact H2/links."
+  },
+  "repair-pdf": {
+    "competitors": [
+      "blendpdf.com",
+      "filoraio.com",
+      "onlineconvertpdf.com",
+      "doc-inspector.com"
+    ],
+    "keywords": [
+      "repair pdf",
+      "fix corrupted pdf",
+      "pdf repair online free",
+      "damaged pdf recovery",
+      "pdf won't open"
+    ],
+    "title": "Repair PDF — Fix a Corrupted PDF Online Free | ToolPixi",
+    "meta": "Repair a corrupted PDF free in your browser: rebuild its broken internal structure and download a clean copy that opens again. No upload, no sign-up.",
+    "quick_answer_html": "<section class=\"section\"><h2>Repair PDF — fix a corrupted or damaged PDF</h2><p>Most PDFs that refuse to open are not damaged in their pages at all: the cross-reference table — the internal map that tells a reader where every object sits — is broken, usually by an interrupted download, a bad email transfer or a file that was never closed properly when saved. This repair pdf tool rebuilds that structure from the objects themselves and downloads a clean, freshly written copy, all inside your browser so the file is never uploaded.</p><p>What repair cannot do is invent content that is not there: a file truncated mid-download can lose its final pages, and a password-locked file still needs its password — that is <a href=\"/unlock-pdf/\">unlock PDF</a>’s job, not repair’s. If the repaired copy opens but pages are out of order, <a href=\"/organize-pdf/\">organize PDF</a> fixes the sequence, and <a href=\"/compress-pdf/\">compress PDF</a> shrinks it for sending on.</p></section>",
+    "faqs": [
+      [
+        "How do I repair a corrupted PDF online for free?",
+        "Choose the damaged PDF above and press Repair PDF & Download. The tool rebuilds the file’s internal structure in your browser and downloads a clean copy — free, no sign-up, no upload."
+      ],
+      [
+        "Why won’t my PDF open, and can it be fixed?",
+        "Usually its cross-reference table is broken by an interrupted download or transfer, while the pages themselves survive — that is exactly what repair rebuilds. If data is genuinely missing, such as a truncated file, those pages cannot be recreated."
+      ],
+      [
+        "Can repair PDF remove a password or recover missing pages?",
+        "No. Repair fixes structure, not encryption or missing content: a locked file needs its password in unlock PDF, and pages that never arrived in the file cannot be brought back."
+      ]
+    ],
+    "truth": "JS (pdf-pro.js qpdf WASM): plain qpdf rewrite /in.pdf -> /out.pdf rebuilds xref/structure, reports damage-found vs clean copy; no rasterize fallback, no OCR, cannot recover truncated/missing content or bypass passwords. Existing QUICK_ANSWER correct; refresh adds exact H2/links. No FAQ_TOPUPS existed."
+  }
+}
