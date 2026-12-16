@@ -72,6 +72,7 @@
   var rateEl = document.getElementById("pp-rate");
   var fixedEl = document.getElementById("pp-fixed");
   var bigEl = document.getElementById("pp-big");
+  var resultEl = document.getElementById("pp-result");
   var bigLabel = document.getElementById("pp-big-label");
   var feeEl = document.getElementById("pp-fee");
   var noteEl = document.getElementById("pp-note");
@@ -106,6 +107,7 @@
   }
   function run() {
     tpHideError("pp-err");
+    if (resultEl) resultEl.classList.remove("show");
     var code = curEl.value, tk = typeEl.value;
     var isCustom = tk === "custom";
     customBox.style.display = isCustom ? "" : "none";
@@ -127,6 +129,7 @@
       return;
     }
     var rateTxt = (Math.round(rate * 100) / 100) + "%";
+    if (resultEl) resultEl.classList.add("show");
     if (mode === "fwd") {
       var r = forward(amt, rate, fixed);
       bigEl.textContent = money(r.net, code);

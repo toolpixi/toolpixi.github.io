@@ -89,6 +89,7 @@
   var multEl = document.getElementById("cg-mult");
   var subEl = document.getElementById("cg-sub");
   var bigEl = document.getElementById("cg-big");
+  var resultEl = document.getElementById("cg-result");
   var noteEl = document.getElementById("cg-note");
 
   Object.keys(PRESETS).forEach(function (k) {
@@ -112,6 +113,7 @@
   }
   function run() {
     tpHideError("cg-err");
+    if (resultEl) resultEl.classList.remove("show");
     var key = presetEl.value;
     var P = PRESETS[key];
     customBox.style.display = P.custom ? "" : "none";
@@ -133,6 +135,7 @@
     }
     var r = convert(mode, key, v, isNaN(mult) ? 9.5 : mult, isNaN(sub) ? 0 : sub);
     if (!r) { bigEl.textContent = "—"; noteEl.textContent = ""; return; }
+    if (resultEl) resultEl.classList.add("show");
     if (mode === "fwd") {
       if (r.band) {
         bigEl.textContent = fmt(r.lo, 0) + "–" + fmt(r.hi, 0) + "%";
